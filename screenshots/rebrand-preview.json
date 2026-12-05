@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Intercity Law",
+      "hasCanvas": false,
+      "bodyTextLen": 2249,
+      "bodyTextHash": "084c186c10fdd9bb38f1b6c474ec141163b792afaaeb74008395a194281a78b7",
+      "bodyTextPrefix": "Skip to content Part of Gerber Enterprises FormuLaw Check Instru",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/rebrand-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Intercity Law",
+      "hasCanvas": false,
+      "bodyTextLen": 2480,
+      "bodyTextHash": "f4106fbfe71ec6ee2f1836fb8dbc04d9e564d405a7df56d4b38abc20942a417f",
+      "bodyTextPrefix": "Skip to content Part of Gerber Enterprises FormuLaw Check Instru",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/rebrand-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/rebrand-preview.json"
+}

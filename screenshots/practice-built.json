@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Intercity Law",
+      "hasCanvas": false,
+      "bodyTextLen": 3964,
+      "bodyTextHash": "f50c0966c8985b4c46115ecb6c567acb7a69c9bb2c9476ff93e04da4149aa2a9",
+      "bodyTextPrefix": "Skip to content LAW AND FINANCE ENGLAND AND WALES PART OF GERBER",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/practice-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Intercity Law",
+      "hasCanvas": false,
+      "bodyTextLen": 3964,
+      "bodyTextHash": "f50c0966c8985b4c46115ecb6c567acb7a69c9bb2c9476ff93e04da4149aa2a9",
+      "bodyTextPrefix": "Skip to content LAW AND FINANCE ENGLAND AND WALES PART OF GERBER",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/practice-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/practice-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

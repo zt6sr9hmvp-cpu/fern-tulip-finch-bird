@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Intercity Law",
+      "hasCanvas": false,
+      "bodyTextLen": 2107,
+      "bodyTextHash": "4aea1c6b5a71a1bbfecb70036afc256d05f87a335bacf64883c1d2ffc4e65c1a",
+      "bodyTextPrefix": "Skip to content Intercity LAW Check Instruments The Grove Pocket",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Intercity Law",
+      "hasCanvas": false,
+      "bodyTextLen": 2107,
+      "bodyTextHash": "4aea1c6b5a71a1bbfecb70036afc256d05f87a335bacf64883c1d2ffc4e65c1a",
+      "bodyTextPrefix": "Skip to content Intercity LAW Check Instruments The Grove Pocket",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

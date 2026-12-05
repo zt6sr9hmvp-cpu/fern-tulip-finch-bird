@@ -1,0 +1,1 @@
+function e(){return[{urls:[`stun:stun.l.google.com:19302`,`stun:stun.cloudflare.com:3478`]}]}export{e as t};

@@ -1,0 +1,42 @@
+{
+  "url": "http://127.0.0.1:8081/formulaw",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "FormuLaw — Intercity Law",
+      "hasCanvas": false,
+      "bodyTextLen": 2042,
+      "bodyTextHash": "3ec1fbf7110cfe214e6353ec0dabb74b58752ce817d52bb3a1a123a1aaf44ae4",
+      "bodyTextPrefix": "Skip to content Part of Gerber Enterprises FormuLaw Check Instru",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/formulaw-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "FormuLaw — Intercity Law",
+      "hasCanvas": false,
+      "bodyTextLen": 2042,
+      "bodyTextHash": "3ec1fbf7110cfe214e6353ec0dabb74b58752ce817d52bb3a1a123a1aaf44ae4",
+      "bodyTextPrefix": "Skip to content Part of Gerber Enterprises FormuLaw Check Instru",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/formulaw-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/formulaw-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "desktop: title changed (\"Intercity Law\" -> \"FormuLaw — Intercity Law\")",
+    "mobile: title changed (\"Intercity Law\" -> \"FormuLaw — Intercity Law\")",
+    "mobile: body text changed (2480 -> 2042 chars, hash mismatch)"
+  ]
+}
