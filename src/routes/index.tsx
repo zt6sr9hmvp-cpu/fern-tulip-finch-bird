@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { LocationCheck } from "@/components/location-check";
+import { useEffect, useState } from "react";
 import { ProductIndex } from "@/components/product-index";
 import { Button } from "@/components/ui/button";
 
@@ -11,6 +11,11 @@ const LAW = ["formulaw", "grove", "lawyer-in-pocket", "mutual-nda", "letter-befo
 const FINANCE = ["late-payment", "term-sheet", "share-options", "settlement-range"];
 
 function Home() {
+  const [note, setNote] = useState("");
+  useEffect(() => {
+    setNote(sessionStorage.getItem("intercity-entry-note") ?? "");
+  }, []);
+
   return (
     <div className="flex flex-col gap-16 sm:gap-20">
       <section className="grid items-end gap-10 border-b border-line pb-12 lg:grid-cols-[1.4fr_0.8fr]">
@@ -20,11 +25,28 @@ function Home() {
             Law and finance, drawn before the dispute.
           </h1>
         </div>
-        <p className="max-w-md text-base text-muted">
-          FormuLaw covers a business, warns of threats inside it and threats in the market, and
-          builds the case before a report exists. The Grove locks a room. Lawyer in Pocket speaks
-          when a client is stopped. The rest of the register does the documents and the arithmetic.
-        </p>
+        <div className="max-w-md">
+          <p className="text-base text-muted">
+            The opening is £0, on one current legal issue. We approach the business, or the business
+            approaches us. Size sets the fee only after the work is proved. Until then the private
+            desk is covered.
+          </p>
+          {note ? <p className="mt-4 text-sm text-accent">{note}</p> : null}
+        </div>
+      </section>
+
+      <section className="flex flex-col gap-6 border border-line bg-elevated p-6 sm:flex-row sm:items-end sm:justify-between sm:p-8">
+        <div>
+          <p className="text-xs font-medium tracking-widest text-accent">THE OPENING</p>
+          <h2 className="mt-3 font-display text-4xl">£0</h2>
+          <p className="mt-3 max-w-lg text-sm text-muted">
+            Sole, small, mid, or large. The band is recorded now. The price of continuing cover waits
+            until this issue has been held.
+          </p>
+        </div>
+        <Button asChild size="lg">
+          <Link to="/cover">Take the issue</Link>
+        </Button>
       </section>
 
       <section className="grid border border-line lg:grid-cols-3">
@@ -38,7 +60,7 @@ function Home() {
         />
         <Bay
           number="01"
-          kicker="Chambers · free"
+          kicker="Chambers"
           title="The Grove"
           body="A locked room for chat, voice, or video. The key stays in the link. The desk stores ciphertext only."
           to="/grove"
@@ -70,8 +92,6 @@ function Home() {
           </div>
         </div>
       </section>
-
-      <LocationCheck />
 
       <section>
         <div className="mb-6 flex items-end justify-between gap-4">

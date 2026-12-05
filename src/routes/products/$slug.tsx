@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { CoverGate } from "@/components/cover-gate";
 import {
   DirectorDuties,
   LatePaymentDesk,
@@ -20,6 +21,22 @@ export const Route = createFileRoute("/products/$slug")({
 
 function ProductPage() {
   const { slug } = Route.useParams();
+  const desk = deskFor(slug);
+  if (!desk) {
+    return (
+      <div className="max-w-xl">
+        <h1 className="font-display text-4xl">That instrument is not here</h1>
+        <p className="mt-3 text-sm text-muted">The Grove and Lawyer in Pocket have their own doors.</p>
+        <Link to="/products" className="mt-4 inline-flex min-h-11 items-center text-sm text-accent">
+          All instruments
+        </Link>
+      </div>
+    );
+  }
+  return <CoverGate>{desk}</CoverGate>;
+}
+
+function deskFor(slug: string) {
   switch (slug) {
     case "late-payment":
       return <LatePaymentDesk />;
@@ -38,16 +55,6 @@ function ProductPage() {
     case "director-duties":
       return <DirectorDuties />;
     default:
-      return (
-        <div className="max-w-xl">
-          <h1 className="font-display text-4xl">That instrument is not here</h1>
-          <p className="mt-3 text-sm text-muted">
-            The Grove and Lawyer in Pocket have their own doors.
-          </p>
-          <Link to="/products" className="mt-4 inline-flex min-h-11 items-center text-sm text-accent">
-            All instruments
-          </Link>
-        </div>
-      );
+      return null;
   }
 }

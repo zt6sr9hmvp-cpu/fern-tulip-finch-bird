@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-Dk72oS4N.js";import{r as t}from"./index-DkdWJGFy.js";var n=e();function r({className:e,...r}){return(0,n.jsx)(`textarea`,{className:t(`min-h-28 w-full rounded-xs border border-line bg-elevated px-3 py-3 text-sm text-ink placeholder:text-muted`,e),...r})}export{r as t};

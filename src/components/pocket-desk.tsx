@@ -141,9 +141,9 @@ export function PocketDesk() {
       ) : null}
 
       {live ? (
-        <div className="fixed inset-0 z-50 flex flex-col bg-ink text-paper" role="dialog" aria-modal="true" aria-labelledby="officer-line">
-          <div className="flex items-center justify-between px-4 py-3">
-            <p className="text-xs tracking-widest">INTERCITY LAW · FOR THE OFFICER</p>
+        <div className="fixed inset-0 z-50 flex flex-col bg-paper text-ink" role="dialog" aria-modal="true" aria-labelledby="officer-line">
+          <div className="flex items-center justify-between border-b border-line px-4 py-3">
+            <p className="text-xs tracking-widest text-accent">INTERCITY LAW · FOR THE OFFICER</p>
             <button
               type="button"
               className="min-h-11 px-3 text-sm"
@@ -166,7 +166,7 @@ export function PocketDesk() {
               <Button
                 type="button"
                 variant="ghost"
-                className="text-paper hover:bg-paper/10"
+                className="text-ink"
                 onClick={stopSpeaking}
               >
                 Stop the voice

@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Intercity Law",
+      "hasCanvas": false,
+      "bodyTextLen": 4034,
+      "bodyTextHash": "2b77a3285290106e0edfe667f1c2a5eb51be035545bd70fb6de27b076a04c9ee",
+      "bodyTextPrefix": "Skip to content LAW AND FINANCE OPENING £0 PART OF GERBER ENTERP",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/black-home.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Intercity Law",
+      "hasCanvas": false,
+      "bodyTextLen": 4273,
+      "bodyTextHash": "c1e35eacf96cdfe38e0424caead898e4a4b9afe4d523e6091f326585c9b7fcb6",
+      "bodyTextPrefix": "Skip to content LAW AND FINANCE OPENING £0 PART OF GERBER ENTERP",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/black-home-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/black-home.json"
+}

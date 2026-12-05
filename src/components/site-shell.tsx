@@ -1,17 +1,49 @@
-import { Link, useRouterState } from "@tanstack/react-router";
-import type { ReactNode } from "react";
+import { Link, useNavigate, useRouterState } from "@tanstack/react-router";
+import { useState, type ReactNode } from "react";
+import { LocationCheck } from "@/components/location-check";
+import { useCover } from "@/lib/cover";
 import { cn } from "@/lib/utils";
 
+const ENTRY_KEY = "intercity-entry";
+const NOTE_KEY = "intercity-entry-note";
+
 const NAV = [
+  { href: "/cover", label: "Opening", match: (path: string) => path.startsWith("/cover") },
   { href: "/formulaw", label: "FormuLaw", match: (path: string) => path.startsWith("/formulaw") },
-  { href: "/", label: "Check", match: (path: string) => path === "/" },
+  { href: "/", label: "Home", match: (path: string) => path === "/" },
   { href: "/products", label: "Register", match: (path: string) => path.startsWith("/products") },
   { href: "/grove", label: "The Grove", match: (path: string) => path.startsWith("/grove") },
   { href: "/pocket", label: "Pocket", match: (path: string) => path.startsWith("/pocket") },
 ] as const;
 
+function isChamber(pathname: string) {
+  return /^\/grove\/[^/]+/.test(pathname);
+}
+
 export function SiteShell({ children }: { children: ReactNode }) {
   const pathname = useRouterState({ select: (state) => state.location.pathname });
+  const navigate = useNavigate();
+  const cover = useCover();
+  const [entered, setEntered] = useState(false);
+
+  if (!entered) {
+    return (
+      <div className="min-h-screen bg-paper text-ink">
+        <div className="mx-auto flex w-full max-w-6xl flex-col gap-8 px-4 py-8">
+          <img src="/intercity-mark.jpg" alt="Intercity Law" className="h-12 w-auto" />
+          <LocationCheck
+            continueLabel={isChamber(pathname) ? "Continue into the chamber" : "Continue to the homepage"}
+            onContinue={(note) => {
+              sessionStorage.setItem(ENTRY_KEY, "1");
+              sessionStorage.setItem(NOTE_KEY, note);
+              setEntered(true);
+              if (!isChamber(pathname)) void navigate({ to: "/" });
+            }}
+          />
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="flex min-h-screen flex-col">
@@ -24,7 +56,9 @@ export function SiteShell({ children }: { children: ReactNode }) {
       <div className="border-b border-line">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-1 px-4 py-2">
           <p className="text-xs font-medium tracking-widest text-muted">LAW AND FINANCE</p>
-          <p className="text-xs font-medium tracking-widest text-muted">ENGLAND AND WALES</p>
+          <p className="text-xs font-medium tracking-widest text-muted">
+            {cover ? `${cover.business} · £0` : "OPENING £0"}
+          </p>
         </div>
       </div>
       <header className="sticky top-0 z-40 border-b border-line bg-paper/92 backdrop-blur-sm">
@@ -62,9 +96,9 @@ export function SiteShell({ children }: { children: ReactNode }) {
             <p className="blue-print mt-2">Part of Gerber Enterprises</p>
           </div>
           <p className="text-xs text-muted sm:text-right">
-            A working desk for checks, coverage, and documents. It does not create a solicitor-client
-            relationship. Confirm anything that matters with a lawyer admitted in the right
-            jurisdiction. Nothing typed into the visitor check or a witness note is stored on the desk.
+            A working desk. The opening is £0 on one current issue. Continuing cover is priced to the
+            size of the business after that issue is held. It does not create a solicitor-client
+            relationship. Nothing typed into the visitor check or a witness note is stored on the desk.
           </p>
         </div>
       </footer>

@@ -13,9 +13,9 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "Intercity Law, part of Gerber Enterprises. A law and finance desk: visitor check, FormuLaw coverage, The Grove, Lawyer in Pocket, and the register of instruments.",
+          "Intercity Law, part of Gerber Enterprises. The opening is £0 on one current legal issue. Size sets the fee after the work is proved.",
       },
-      { name: "theme-color", content: "#070708" },
+      { name: "theme-color", content: "#000000" },
     ],
     links: [
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },

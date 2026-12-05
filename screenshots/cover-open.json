@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/cover",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Opening — Intercity Law",
+      "hasCanvas": false,
+      "bodyTextLen": 1041,
+      "bodyTextHash": "c4639abb10171289d670459235d790ec483dd28d1581945abad757df10db75f6",
+      "bodyTextPrefix": "Skip to content LAW AND FINANCE OPENING £0 PART OF GERBER ENTERP",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/cover-open.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Opening — Intercity Law",
+      "hasCanvas": false,
+      "bodyTextLen": 1041,
+      "bodyTextHash": "c4639abb10171289d670459235d790ec483dd28d1581945abad757df10db75f6",
+      "bodyTextPrefix": "Skip to content LAW AND FINANCE OPENING £0 PART OF GERBER ENTERP",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/cover-open-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/cover-open.json"
+}

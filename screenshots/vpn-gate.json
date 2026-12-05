@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Intercity Law",
+      "hasCanvas": false,
+      "bodyTextLen": 687,
+      "bodyTextHash": "ff8c8c273e368d786cb444a58ac156fb6f05dbd87e68dbeb87e6814f81563956",
+      "bodyTextPrefix": "VISITOR CHECK Real network position is visible No privacy networ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/vpn-gate.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Intercity Law",
+      "hasCanvas": false,
+      "bodyTextLen": 687,
+      "bodyTextHash": "ff8c8c273e368d786cb444a58ac156fb6f05dbd87e68dbeb87e6814f81563956",
+      "bodyTextPrefix": "VISITOR CHECK Real network position is visible No privacy networ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/vpn-gate-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/vpn-gate.json"
+}

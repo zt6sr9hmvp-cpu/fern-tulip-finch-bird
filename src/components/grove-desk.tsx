@@ -52,7 +52,7 @@ export function GroveDesk() {
   return (
     <div className="flex flex-col gap-8">
       <header className="max-w-2xl">
-        <p className="text-xs font-medium tracking-widest text-accent">FREE · 01</p>
+        <p className="text-xs font-medium tracking-widest text-accent">CHAMBERS · 01</p>
         <h1 className="mt-3 font-display text-4xl text-ink sm:text-5xl">The Grove</h1>
         <p className="mt-4 text-base text-muted">
           A chamber for two desks. You get a link. The key sits after the # and is never sent to
@@ -71,12 +71,12 @@ export function GroveDesk() {
               onClick={() => setMode(item.id)}
               className={
                 selected
-                  ? "bg-ink px-4 py-5 text-left text-paper"
+                  ? "border border-accent bg-paper px-4 py-5 text-left text-ink"
                   : "bg-elevated px-4 py-5 text-left text-ink"
               }
             >
               <span className="block font-display text-2xl">{item.title}</span>
-              <span className={selected ? "mt-2 block text-sm text-paper/80" : "mt-2 block text-sm text-muted"}>
+              <span className={selected ? "mt-2 block text-sm text-accent" : "mt-2 block text-sm text-muted"}>
                 {item.copy}
               </span>
             </button>

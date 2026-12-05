@@ -220,12 +220,12 @@ export function GroveRoom({ roomId }: { roomId: string }) {
       ) : null}
 
       {call && mode !== "chat" ? (
-        <section className="border border-line bg-ink p-4 text-paper">
+        <section className="border border-accent bg-paper p-4 text-ink">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <p className="text-xs tracking-widest text-paper/70">{mode === "video" ? "VIDEO" : "VOICE"}</p>
+              <p className="text-xs tracking-widest text-accent">{mode === "video" ? "VIDEO" : "VOICE"}</p>
               <p className="mt-1 font-display text-2xl">{phase ? PHASE_LABEL[phase] : "Starting"}</p>
-              {call.reason ? <p className="mt-1 text-sm text-paper/75">{call.reason}</p> : null}
+              {call.reason ? <p className="mt-1 text-sm text-muted">{call.reason}</p> : null}
             </div>
             <Button
               type="button"
@@ -259,7 +259,7 @@ export function GroveRoom({ roomId }: { roomId: string }) {
               }}
             />
           </div>
-          <p className="mt-3 text-xs text-paper/70">
+          <p className="mt-3 text-xs text-muted">
             This call connects the two browsers directly. The other person can learn your network
             address from it. The text below does not travel that way.
           </p>
@@ -280,7 +280,7 @@ export function GroveRoom({ roomId }: { roomId: string }) {
                   key={line.id}
                   className={
                     line.mine
-                      ? "max-w-[85%] self-end bg-ink px-3 py-2 text-sm text-paper"
+                      ? "max-w-[85%] self-end border border-accent bg-paper px-3 py-2 text-sm text-ink"
                       : "max-w-[85%] self-start border border-line bg-paper px-3 py-2 text-sm text-ink"
                   }
                 >

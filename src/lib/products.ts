@@ -25,7 +25,6 @@ export const PRODUCTS: Product[] = [
     number: "01",
     name: "The Grove",
     group: "Chambers",
-    free: true,
     summary: "A locked room for chat, voice, or video. The key never leaves the link.",
     detail:
       "Open a chamber and send the full link. Text is encrypted in the browser before it is stored. Voice and video connect the two people directly.",

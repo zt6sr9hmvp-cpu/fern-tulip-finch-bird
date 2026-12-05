@@ -144,7 +144,13 @@ function verdictOf(state: CheckState): { kind: Verdict; status: string; title: s
   };
 }
 
-export function LocationCheck() {
+export function LocationCheck({
+  onContinue,
+  continueLabel = "Continue to the homepage",
+}: {
+  onContinue?: (note: string) => void;
+  continueLabel?: string;
+}) {
   const [state, setState] = useState<CheckState>(INITIAL);
 
   useEffect(() => {
@@ -277,10 +283,17 @@ export function LocationCheck() {
         />
       </dl>
 
-      <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
-        <Button type="button" onClick={compareDevice} disabled={state.comparing || state.status === "checking"}>
-          {state.comparing ? "Asking the device" : "Compare device position"}
-        </Button>
+      <div className="mt-6 flex flex-col gap-3">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
+          <Button type="button" onClick={compareDevice} disabled={state.comparing || state.status === "checking"} variant="secondary">
+            {state.comparing ? "Asking the device" : "Compare device position"}
+          </Button>
+          {onContinue ? (
+            <Button type="button" size="lg" onClick={() => onContinue(verdict.status)} disabled={state.status !== "ready"}>
+              {continueLabel}
+            </Button>
+          ) : null}
+        </div>
         <p className="text-sm text-muted">
           {state.gps
             ? `Device ${state.gps.latitude.toFixed(2)}, ${state.gps.longitude.toFixed(2)}${

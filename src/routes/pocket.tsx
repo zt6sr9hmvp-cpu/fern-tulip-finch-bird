@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { CoverGate } from "@/components/cover-gate";
 import { PocketDesk } from "@/components/pocket-desk";
 
 export const Route = createFileRoute("/pocket")({
@@ -7,5 +8,9 @@ export const Route = createFileRoute("/pocket")({
 });
 
 function PocketPage() {
-  return <PocketDesk />;
+  return (
+    <CoverGate>
+      <PocketDesk />
+    </CoverGate>
+  );
 }

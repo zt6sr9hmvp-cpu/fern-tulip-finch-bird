@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as CoverRouteImport } from './routes/cover'
 import { Route as FormulawRouteImport } from './routes/formulaw'
 import { Route as PocketRouteImport } from './routes/pocket'
 import { Route as GroveIndexRouteImport } from './routes/grove/index'
@@ -20,6 +21,11 @@ import { Route as ProductsSlugRouteImport } from './routes/products/$slug'
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CoverRoute = CoverRouteImport.update({
+  id: '/cover',
+  path: '/cover',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FormulawRoute = FormulawRouteImport.update({
@@ -55,6 +61,7 @@ const ProductsSlugRoute = ProductsSlugRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/cover': typeof CoverRoute
   '/formulaw': typeof FormulawRoute
   '/pocket': typeof PocketRoute
   '/grove/$roomId': typeof GroveRoomIdRoute
@@ -64,6 +71,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/cover': typeof CoverRoute
   '/formulaw': typeof FormulawRoute
   '/pocket': typeof PocketRoute
   '/grove/$roomId': typeof GroveRoomIdRoute
@@ -74,6 +82,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/cover': typeof CoverRoute
   '/formulaw': typeof FormulawRoute
   '/pocket': typeof PocketRoute
   '/grove/$roomId': typeof GroveRoomIdRoute
@@ -85,6 +94,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/cover'
     | '/formulaw'
     | '/pocket'
     | '/grove/$roomId'
@@ -94,6 +104,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/cover'
     | '/formulaw'
     | '/pocket'
     | '/grove/$roomId'
@@ -103,6 +114,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/cover'
     | '/formulaw'
     | '/pocket'
     | '/grove/$roomId'
@@ -113,6 +125,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  CoverRoute: typeof CoverRoute
   FormulawRoute: typeof FormulawRoute
   PocketRoute: typeof PocketRoute
   GroveRoomIdRoute: typeof GroveRoomIdRoute
@@ -128,6 +141,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cover': {
+      id: '/cover'
+      path: '/cover'
+      fullPath: '/cover'
+      preLoaderRoute: typeof CoverRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/formulaw': {
@@ -177,6 +197,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  CoverRoute: CoverRoute,
   FormulawRoute: FormulawRoute,
   PocketRoute: PocketRoute,
   GroveRoomIdRoute: GroveRoomIdRoute,

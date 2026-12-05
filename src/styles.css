@@ -4,13 +4,13 @@
 @import "tailwindcss";
 
 @theme {
-  --color-paper: #070708;
-  --color-elevated: #12110f;
-  --color-ink: #f4f1ea;
-  --color-muted: #9c978e;
-  --color-line: #2a2824;
-  --color-accent: #d4bc8a;
-  --color-accent-fg: #070708;
+  --color-paper: #000000;
+  --color-elevated: #0a0a0a;
+  --color-ink: #f7f6f3;
+  --color-muted: #8a877f;
+  --color-line: #1c1c1c;
+  --color-accent: #ddc084;
+  --color-accent-fg: #000000;
   --color-blueprint: #7eb6ff;
   --color-hold: #8dcea8;
   --color-open: #e09a8c;
@@ -31,10 +31,6 @@
 
   body {
     background-color: var(--color-paper);
-    background-image:
-      linear-gradient(to right, color-mix(in oklab, var(--color-ink) 5%, transparent) 1px, transparent 1px),
-      linear-gradient(to bottom, color-mix(in oklab, var(--color-ink) 5%, transparent) 1px, transparent 1px);
-    background-size: 96px 96px;
     color: var(--color-ink);
     font-family: var(--font-sans);
     line-height: 1.5;

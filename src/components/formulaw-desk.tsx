@@ -216,7 +216,7 @@ function Threats({
                 onClick={() => onToggle(item.id)}
                 className={
                   on
-                    ? "min-h-11 w-full border border-accent bg-ink px-3 py-3 text-left text-sm text-paper"
+                    ? "min-h-11 w-full border border-accent bg-paper px-3 py-3 text-left text-sm text-accent"
                     : "min-h-11 w-full border border-line bg-elevated px-3 py-3 text-left text-sm text-ink"
                 }
               >
