@@ -6,6 +6,7 @@ Every item carries the short disclaimer and must never describe Intercity Law as
 
 | Date | Title | Type | Status | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-06 | Instrument of the Day: Director Duties | brief | draft | [2026-12-06-director-duties.md](./2026-12-06-director-duties.md) |
 | 2026-12-05 | Instrument of the Day: Late Payment Desk | brief | draft | [2026-12-05-late-payment-desk.md](./2026-12-05-late-payment-desk.md) |
 | 2026-12-05 | Instrument of the Day: Late Payment Desk (brief 001) | brief | superseded | [2026-12-05-late-payment-desk-v1-superseded.md](./2026-12-05-late-payment-desk-v1-superseded.md) |
 

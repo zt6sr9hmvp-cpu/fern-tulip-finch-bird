@@ -12,6 +12,26 @@
   ],
   "items": [
     {
+      "id": "2026-12-06-director-duties",
+      "url": "./2026-12-06-director-duties.md",
+      "title": "Instrument of the Day: Director Duties",
+      "summary": "Director Duties is a checklist tool built on Companies Act 2006 ss.171-177. Companies House says around 90% of live companies have completed ID verification one year on. Tools, not advice.",
+      "content_text": "Director Duties is a business tool: a checklist and board-note builder built around the general duties of directors in the Companies Act 2006, ss.171-177. Companies House reported on 18 November 2026 that around 90% of live companies have complied with mandatory identity verification. Intercity Law is an unregulated platform of business tools and information. It is not a law firm, is not regulated by the SRA or any other legal services regulator, and does not give legal advice. Using this site does not create a solicitor-client relationship. The tools are general information only. For advice on your situation, take it from a qualified, regulated lawyer. Liability is excluded or limited to the fullest extent the law allows.",
+      "date_published": "2026-12-06T07:00:00+00:00",
+      "tags": [
+        "director-duties",
+        "instrument-of-the-day",
+        "companies-house-id-verification"
+      ],
+      "authors": [
+        {
+          "name": "Intercity Law Desk"
+        }
+      ],
+      "_type": "brief",
+      "_status": "draft"
+    },
+    {
       "id": "2026-12-05-late-payment-desk",
       "url": "./2026-12-05-late-payment-desk.md",
       "title": "Instrument of the Day: Late Payment Desk",
