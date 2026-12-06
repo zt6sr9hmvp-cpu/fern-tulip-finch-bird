@@ -14,7 +14,8 @@ export const Route = createFileRoute("/privacy")({
       <p>
         Stripe, to take payment. Our hosting and database providers, to run the service. Nothing is sold. The
         visitor check does not send your address to any third party unless you press the lookup button, in
-        which case your public address is sent to ipwho.is for that one lookup.
+        which case your public address is sent to ipwho.is and public STUN servers (Google, Cloudflare) are
+        asked for your public address, for that one lookup.
       </p>
       <h2>Newsfeed</h2>
       <p>

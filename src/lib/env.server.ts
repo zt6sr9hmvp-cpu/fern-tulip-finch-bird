@@ -30,3 +30,8 @@ export function stripeWebhookSecret(): string | undefined {
 export function appOrigin(): string | undefined {
   return env("APP_ORIGIN")?.replace(/\/+$/, "");
 }
+
+/** Shared secret a Grok bot signs feed items with (HMAC-SHA256). Unset disables `/api/newsfeed/ingest`. */
+export function grokFeedSecret(): string | undefined {
+  return env("GROK_FEED_SECRET");
+}

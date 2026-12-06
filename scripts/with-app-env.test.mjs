@@ -124,5 +124,6 @@ test("the CLI still runs when invoked through a symlinked path", async () => {
     "-e",
     PRINT_FLAG,
   ]);
-  assert.equal(stdout, "false");
+  // this app ships auth on, so the key is absent (see the test above)
+  assert.equal(stdout, "undefined");
 });

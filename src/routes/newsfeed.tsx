@@ -46,7 +46,9 @@ function NewsfeedPage() {
                   <p className="text-xs tracking-wide text-muted">
                     {kindLabel(item.kind)}
                     {item.country ? ` · ${item.country}` : ""}
-                    {item.placeholder ? " · sample" : ` · ${new Date(item.publishedAt).toLocaleDateString("en-GB")}`}
+                    {item.placeholder
+                      ? " · sample"
+                      : ` · ${new Date(item.publishedAt).toLocaleDateString("en-GB")}${item.source ? ` · via ${item.source}` : ""}`}
                   </p>
                   <p className="mt-1 text-sm text-ink">
                     {item.url ? (

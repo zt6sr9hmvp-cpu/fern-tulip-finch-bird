@@ -52,7 +52,8 @@ export const createCheckoutSession = createServerFn({ method: "POST" })
     await sql`
       insert into payments (id, user_id, matter_id, stripe_session_id, amount, currency, status, product_slug)
       values (${crypto.randomUUID()}, ${context.userId}, ${matter.id}, ${session.id},
-              ${tier.amount}, ${tier.currency}, 'pending', ${tier.id})`;
+              ${tier.amount}, ${tier.currency}, 'pending', ${tier.id})
+      on conflict (stripe_session_id) do nothing`;
     return { url: session.url };
   });
 
