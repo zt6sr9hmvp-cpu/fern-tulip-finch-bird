@@ -21,6 +21,11 @@ import { renderInstallPage } from "./grok-pwa-plugin.mjs";
 
 const TEMPLATE_ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
+// The injector reads src/lib/og/site.json and public/og.* from the cwd. These
+// tests assert the unbranded template defaults, so run them from an empty dir
+// instead of this app's own brand (title, custom card).
+process.chdir(mkdtempSync(join(tmpdir(), "grok-pwa-cwd-")));
+
 test("injects before </head>", () => {
   const out = injectGrokPwaHead("<html><head><title>x</title></head><body></body></html>");
   assert.match(out, /rel="manifest"/);
