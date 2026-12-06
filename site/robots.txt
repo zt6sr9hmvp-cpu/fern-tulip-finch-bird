@@ -1,0 +1,14 @@
+# robots.txt for https://intercitylaw.com
+# Revised 2026-12-05. Deploy at the ROOT of the production domain (https://intercitylaw.com/robots.txt).
+# IMPORTANT: on 2026-12-05 intercitylaw.com 301-redirected to a grok.me preview host that sent
+# "X-Robots-Tag: noindex". This file does nothing until the live domain serves the site itself
+# and that header is removed. See audit-findings.md #1.
+
+User-agent: *
+Allow: /
+
+# The Grove: private chambers live under /grove/<roomId>. Keep them out of search.
+# (The /grove landing page, without the trailing slash, stays crawlable.)
+Disallow: /grove/
+
+Sitemap: https://intercitylaw.com/sitemap.xml

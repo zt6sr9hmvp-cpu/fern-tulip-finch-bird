@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  sitemap.xml for https://intercitylaw.com  (revised 2026-12-05)
+  VERIFIED URLs: every <loc> below returned HTTP 200 on the grok.me preview host on 2026-12-05
+  (route list also confirmed from the site's JavaScript route table).
+  ASSUMPTION: production host is https://intercitylaw.com (the apex currently 301s to the preview host).
+  No <lastmod> is set because real modification dates are unknown; add them from your CMS/deploy log.
+  Excluded on purpose: /grove/<roomId> (private chambers, also Disallowed in robots.txt).
+  GUESSED / PROPOSED URLs (do NOT exist yet; they returned 404 or are only planned) are commented out at the bottom.
+  /disclaimer, /terms and /privacy should be added to the live set as soon as they return 200
+  (see audit-findings.md: publish disclaimer, terms and regulatory-status statement).
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://intercitylaw.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://intercitylaw.com/cover</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://intercitylaw.com/products</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://intercitylaw.com/products/late-payment</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://intercitylaw.com/products/director-duties</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://intercitylaw.com/products/letter-before-action</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://intercitylaw.com/products/mutual-nda</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://intercitylaw.com/products/term-sheet</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://intercitylaw.com/products/share-options</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://intercitylaw.com/products/settlement-range</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://intercitylaw.com/products/witness-note</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://intercitylaw.com/formulaw</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://intercitylaw.com/grove</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://intercitylaw.com/pocket</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+
+  <!-- GUESSED / PLANNED (not live; uncomment only once the pages exist and return 200):
+  <url><loc>https://intercitylaw.com/disclaimer</loc></url>
+  <url><loc>https://intercitylaw.com/terms</loc></url>
+  <url><loc>https://intercitylaw.com/privacy</loc></url>
+  <url><loc>https://intercitylaw.com/about</loc></url>
+  <url><loc>https://intercitylaw.com/contact</loc></url>
+  <url><loc>https://intercitylaw.com/insights/english-law-strategy-2026</loc></url>
+  <url><loc>https://intercitylaw.com/insights/commercial-payments-bill-late-payment</loc></url>
+  <url><loc>https://intercitylaw.com/insights/ai-in-legal-work-sra-warning-notice</loc></url>
+  -->
+</urlset>

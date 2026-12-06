@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://intercitylaw.com/#organization",
+      "name": "Intercity Law",
+      "url": "https://intercitylaw.com/",
+      "logo": "https://intercitylaw.com/intercity-mark.jpg",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Gerber Enterprises"
+      },
+      "description": "An unregulated platform of business tools and instruments, inspired by and modelled on recognised best practice. Not a law firm. Not regulated by the Solicitors Regulation Authority or any other legal services regulator."
+    },
+    {
+      "@type": [
+        "WebApplication",
+        "SoftwareApplication"
+      ],
+      "@id": "https://intercitylaw.com/#app",
+      "name": "Intercity Law",
+      "url": "https://intercitylaw.com/",
+      "image": "https://intercitylaw.com/og.jpg",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "en-GB",
+      "isAccessibleForFree": true,
+      "description": "Unregulated business tools for late payment, director duties, letters before action, NDAs, term sheets, share options and settlement analysis. The opening is £0. Not legal advice.",
+      "publisher": {
+        "@id": "https://intercitylaw.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "name": "Opening",
+        "price": "0",
+        "priceCurrency": "GBP",
+        "url": "https://intercitylaw.com/cover",
+        "description": "The opening is £0 on one current issue. These are business tools, not legal services."
+      },
+      "featureList": [
+        "FormuLaw",
+        "The Grove",
+        "Lawyer in Pocket",
+        "Late Payment Desk",
+        "Letter Before Action",
+        "Mutual NDA",
+        "Director Duties",
+        "Term Sheet Desk",
+        "Share Option Sketch",
+        "Settlement Range",
+        "Witness Note"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://intercitylaw.com/#website",
+      "url": "https://intercitylaw.com/",
+      "name": "Intercity Law",
+      "inLanguage": "en-GB",
+      "description": "A great lawyer is priceless and a good one is just expensive.",
+      "publisher": {
+        "@id": "https://intercitylaw.com/#organization"
+      }
+    }
+  ]
+}
