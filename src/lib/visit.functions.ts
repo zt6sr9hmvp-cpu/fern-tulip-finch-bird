@@ -2,7 +2,7 @@ import { createServerFn } from "@tanstack/react-start";
 import { getRequest } from "@tanstack/react-start/server";
 import { z } from "zod";
 import { isPublicIp } from "@/lib/utils";
-import { normalizeIntel, type VisitIntel } from "@/lib/visit-intel";
+import type { VisitIntel } from "@/lib/visit-intel";
 
 export type VisitReport = {
   observedIp: string | null;
@@ -12,6 +12,7 @@ export type VisitReport = {
 
 const inputSchema = z.object({
   hintedIps: z.array(z.string().max(80)).max(8),
+  lookup: z.boolean().default(false),
 });
 
 function headerIps(request: Request) {
@@ -23,17 +24,6 @@ function headerIps(request: Request) {
   ]
     .map((value) => value?.trim() ?? "")
     .filter(Boolean);
-}
-
-async function lookupIp(ip: string): Promise<VisitIntel | null> {
-  const response = await fetch(`https://ipwho.is/${encodeURIComponent(ip)}`, {
-    signal: AbortSignal.timeout(6000),
-    headers: { accept: "application/json" },
-  });
-  if (!response.ok) return null;
-  const data = (await response.json()) as Record<string, unknown>;
-  if (data.success === false) return null;
-  return normalizeIntel(data, ip);
 }
 
 export const inspectVisit = createServerFn({ method: "POST" })
@@ -51,6 +41,9 @@ export const inspectVisit = createServerFn({ method: "POST" })
     }
     const hinted = data.hintedIps.filter((ip) => isPublicIp(ip));
     const primary = observedIp ?? hinted[0] ?? null;
+    if (!data.lookup) {
+      return { observedIp, intel: null, note: "The optional position lookup was not requested." };
+    }
     if (!primary) {
       return {
         observedIp: null,
@@ -61,7 +54,8 @@ export const inspectVisit = createServerFn({ method: "POST" })
       };
     }
     try {
-      const intel = await lookupIp(primary);
+      const { lookupIp } = await import("@/lib/visit-lookup.server");
+      const intel = await lookupIp(primary, data.lookup);
       return {
         observedIp,
         intel,
