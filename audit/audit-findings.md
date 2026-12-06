@@ -1,0 +1,43 @@
+# Audit findings: intercitylaw.com (prioritised top 10)
+
+Audit date: 5 Dec 2026; positioning revised the same day after the owner confirmed Intercity Law is **not regulated by the SRA or anyone else**. Method: `curl` and WebFetch on the apex and the preview host; read the site's static JavaScript route and page bundles. **I have no browser, so I could not render JavaScript or see the live homepage as a person does.** Homepage content below comes from the shipped code. No Search Console, analytics, or ranking data was available. The earlier pack is in `/workspace/intercitylaw/v1/`.
+
+## What I found
+- `https://intercitylaw.com/` returns **301 to `https://fern-tulip-finch-bird.grok.me/`** (the Grok.me preview host). All responses there carry **`X-Robots-Tag: noindex`**, including 404s.
+- `/robots.txt` and `/sitemap.xml` return 404 on both hosts. Confirmed.
+- **Every URL's server HTML (including the homepage and 404s) shows the same "Visitor check" screen:** H1 "Reading the network in front of this visit", fields for IP location, WebRTC addresses and a "Compare device position" button, and a "Continue to the homepage" button. Real page content only appears after JavaScript runs. A crawler or any AI summariser that does not run the full flow sees no product content.
+- 17 URLs resolve with 200: `/`, `/cover`, `/products`, `/formulaw`, `/grove`, `/pocket` and 8 instruments: `/products/late-payment`, `/mutual-nda`, `/term-sheet`, `/letter-before-action`, `/share-options`, `/witness-note`, `/settlement-range`, `/director-duties`. `/about`, `/privacy`, `/terms` and `/contact` return 404. There is no `/disclaimer` page.
+- Per-page `<title>` is already distinct (e.g. "Late Payment Desk — Intercity Law"). Homepage title: "Intercity Law". **Meta description is identical on every page**: "Intercity Law, part of Gerber Enterprises. The opening is £0 on one current legal issue. Size sets the fee after the work is proved."
+- Open Graph: only `og:title` ("Intercity Law", the same on every page), `og:image` (1200x630) and `twitter:card`. No `og:description`, `og:url`, `og:type`, canonical, JSON-LD, or `twitter:title`.
+- Homepage H1 (from code): "Law and finance, drawn before the dispute." Instrument pages are calculators and templates with a line or two of intro text.
+- Real instrument names: FormuLaw, The Grove, Lawyer in Pocket, Late Payment Desk, Mutual NDA, Term Sheet Desk, Letter Before Action, Share Option Sketch, Witness Note, Settlement Range, Director Duties.
+- Positives: HTTPS with HSTS, mobile viewport, favicon, manifest, clean URL structure, unique per-route titles, 404s return a real 404.
+- **Regulatory status (owner-confirmed):** Intercity Law is not regulated by the SRA or anyone else. It is an unregulated platform of business tools. Schema must not use LegalService. Copy must not describe the platform as a law firm or as a solicitor.
+
+## Prioritised fix list
+
+| # | Priority | Fix | Why / evidence |
+|---|---|---|---|
+| 1 | **Critical** | **Serve the site on `intercitylaw.com` itself (no redirect to the preview host) and remove the `noindex` header.** Then confirm the canonical host and add the www-to-apex redirect. | Unchanged from the first audit. Today the apex 301s to a host sending `X-Robots-Tag: noindex`. Nothing else here can rank while that is true. Confirm with whoever manages the Grok.me deployment. |
+| 2 | **Critical** | **Remove or bypass the "Visitor check" interstitial for crawlers and first-time visitors; render real content in the HTML.** | Unchanged from the first audit, and still priority 2. Every URL's HTML is this screen. Google can run JavaScript, but a gate that asks for network and device data before content is a large crawl and conversion risk. The screen also reads IP, WebRTC and optional device location: get privacy advice (UK GDPR/PECR notice and lawful basis) before keeping it. |
+| 3 | **High** | **Deploy `robots.txt` and `sitemap.xml`** (files in this folder) at the domain root; submit the sitemap in Search Console. | Both 404. Files exclude private `/grove/<roomId>`. Once `/disclaimer`, `/terms` and `/privacy` return 200, uncomment them in the sitemap. |
+| 4 | **High** | **Unique `<title>`, meta description, canonical, `og:url` and `og:description` for every page; use `homepage-meta.html` for `/`.** | One description repeated across 17 URLs; no canonical. The revised homepage meta uses tools framing, not legal-services framing. Outlines supply copy for the top 3 instrument pages. |
+| 5 | **High** | **Add Organization + WebSite + WebApplication/SoftwareApplication JSON-LD** (`schema.json`, `applicationCategory` BusinessApplication, opening offer price 0 GBP). | No structured data today. Do **not** use LegalService schema. Do **not** add an SRA number. |
+| 6 | **High** | **Add crawlable body copy to instrument pages** (how the tool works, statute explanation, worked example, FAQ, last-checked date, short disclaimer) per `instrument-outlines.md`. | The pages are tools with a line or two of text; little for a search engine to match. |
+| 7 | **High** | **Publish a disclaimer, terms, and a clear regulatory-status statement.** Use `disclaimer.md` (short footer + long page). State, in plain words, that Intercity Law is not a law firm, is not regulated by the SRA or any other legal services regulator, does not give legal advice, and does not create a solicitor-client relationship. Link the long version from every footer. Have a lawyer check the text before it goes live. `/about`, `/privacy`, `/terms` and `/contact` currently 404. | Owner-confirmed status must be public. This is now a standing high-priority item, not a "confirm later" item. |
+| 8 | **High (compliance)** | **Stop any copy that could be read as holding out as a solicitor, and have a lawyer review the opening and Lawyer in Pocket.** | Pretending to be a solicitor is an offence under the Solicitors Act 1974 s.21. The Pocket script speaks in the first person as if the user is the client's lawyer. The opening ("one current legal issue"; "size sets the fee after the work is proved"; "we approach the business") reads like a professional engagement. If a person reviews someone's specific legal matter, the owner should check reserved legal activities under the Legal Services Act 2007. "Mirror" means inspired by and modelled on best practice — never affiliation or endorsement (DMCC Act 2024; passing off). Do not use an absolute "no responsibility whatsoever" line (UCTA 1977; Consumer Rights Act 2015). |
+| 9 | **Medium** | **Fix Late Payment Desk guidance.** The field says "Confirm the Bank Rate"; the 2002 Order uses the official dealing rate in force on 30 June or 31 December before interest starts. Add that hint, or the page may mislead. | Fixed-sum bands (£40/£70/£100) in the code match s.5A. Misleading price or figure tools can also be a problem under the DMCC Act 2024. |
+| 10 | **Medium** | **Content and keyword layer:** publish `/insights` explainers (English law strategy, Commercial Payments Bill, ERA 2025 dates) with last-checked dates; retarget to the tool keywords in `keywords.md`; add heading keywords to the homepage; set `og:image` to the production host. Do not target "commercial solicitor London" or describe the current instruments as AI unless they actually use AI. | Gives topical authority without holding out as a law firm. |
+
+## Compliance flags for the owner (brief)
+- **Reserved activities (Legal Services Act 2007):** if the £0 opening involves a person reviewing someone's specific legal matter, or if anyone at Intercity Law sends or runs a letter before action, have a lawyer check whether reserved legal activities (in particular the conduct of litigation) are engaged.
+- **Holding out (Solicitors Act 1974 s.21):** never describe Intercity Law as a solicitor. Review Lawyer in Pocket and any "we act" wording before those pages are promoted.
+- **Misleading affiliation (DMCC Act 2024; passing off):** "mirror" is "inspired by and modelled on recognised best practice". Do not name, imply or borrow the identity of a real firm or solicitor.
+- **Liability wording:** use the limited exclusion in `disclaimer.md`, not "no responsibility whatsoever".
+- **Have the disclaimer and terms checked by a qualified, regulated lawyer before publication.**
+
+## What I could not check
+- Rendered homepage, Core Web Vitals, accessibility, mobile screenshots (no browser).
+- Rankings, backlinks, indexation status, search volume.
+- Whether the preview host's noindex is intentional or a platform default.
+- Whether any person behind the opening currently reviews specific matters (the reserved-activity flag depends on that fact).
