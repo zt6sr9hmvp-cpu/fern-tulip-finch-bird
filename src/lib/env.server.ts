@@ -12,3 +12,21 @@ export function env(key: string): string | undefined {
 export function isWorkspacePreview(): boolean {
   return !env("GROK_PROJECT_ID");
 }
+
+/** Stripe secret API key (`sk_test_…` / `sk_live_…`). Server-only; never `VITE_`-prefixed. */
+export function stripeSecretKey(): string | undefined {
+  return env("STRIPE_SECRET_KEY");
+}
+
+/** Stripe webhook signing secret (`whsec_…`) for `/api/stripe/webhook`. */
+export function stripeWebhookSecret(): string | undefined {
+  return env("STRIPE_WEBHOOK_SECRET");
+}
+
+/**
+ * Public origin used for Stripe return URLs, e.g. `https://intercitylaw.com`.
+ * Falls back to the request origin when unset (preview / local).
+ */
+export function appOrigin(): string | undefined {
+  return env("APP_ORIGIN")?.replace(/\/+$/, "");
+}

@@ -1,11 +1,7 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { CoverDesk } from "@/components/cover-desk";
+import { createFileRoute, redirect } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/cover")({
-  head: () => ({ meta: [{ title: "Opening — Intercity Law" }] }),
-  component: CoverPage,
+  beforeLoad: () => {
+    throw redirect({ to: "/matters/new" });
+  },
 });
-
-function CoverPage() {
-  return <CoverDesk />;
-}

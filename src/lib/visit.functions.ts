@@ -12,6 +12,8 @@ export type VisitReport = {
 
 const inputSchema = z.object({
   hintedIps: z.array(z.string().max(80)).max(8),
+  // The third-party position lookup (ipwho.is) only runs when the visitor opts in.
+  lookup: z.boolean().default(false),
 });
 
 function headerIps(request: Request) {
@@ -51,6 +53,13 @@ export const inspectVisit = createServerFn({ method: "POST" })
     }
     const hinted = data.hintedIps.filter((ip) => isPublicIp(ip));
     const primary = observedIp ?? hinted[0] ?? null;
+    if (!data.lookup) {
+      return {
+        observedIp,
+        intel: null,
+        note: "Position lookup is off. No address was sent to a third party.",
+      };
+    }
     if (!primary) {
       return {
         observedIp: null,

@@ -11,12 +11,25 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as CoverRouteImport } from './routes/cover'
+import { Route as DashboardRouteImport } from './routes/dashboard'
 import { Route as FormulawRouteImport } from './routes/formulaw'
+import { Route as LoginRouteImport } from './routes/login'
+import { Route as NewsfeedRouteImport } from './routes/newsfeed'
 import { Route as PocketRouteImport } from './routes/pocket'
+import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as RefundsRouteImport } from './routes/refunds'
+import { Route as RegisterRouteImport } from './routes/register'
+import { Route as TermsRouteImport } from './routes/terms'
 import { Route as GroveIndexRouteImport } from './routes/grove/index'
 import { Route as GroveRoomIdRouteImport } from './routes/grove/$roomId'
+import { Route as MattersIdRouteImport } from './routes/matters/$id'
+import { Route as MattersNewRouteImport } from './routes/matters/new'
+import { Route as PayCancelRouteImport } from './routes/pay/cancel'
+import { Route as PaySuccessRouteImport } from './routes/pay/success'
 import { Route as ProductsIndexRouteImport } from './routes/products/index'
 import { Route as ProductsSlugRouteImport } from './routes/products/$slug'
+import { Route as ApiAuthSplatRouteImport } from './routes/api/auth/$'
+import { Route as ApiStripeWebhookRouteImport } from './routes/api/stripe/webhook'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -28,14 +41,49 @@ const CoverRoute = CoverRouteImport.update({
   path: '/cover',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DashboardRoute = DashboardRouteImport.update({
+  id: '/dashboard',
+  path: '/dashboard',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FormulawRoute = FormulawRouteImport.update({
   id: '/formulaw',
   path: '/formulaw',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NewsfeedRoute = NewsfeedRouteImport.update({
+  id: '/newsfeed',
+  path: '/newsfeed',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PocketRoute = PocketRouteImport.update({
   id: '/pocket',
   path: '/pocket',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RefundsRoute = RefundsRouteImport.update({
+  id: '/refunds',
+  path: '/refunds',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RegisterRoute = RegisterRouteImport.update({
+  id: '/register',
+  path: '/register',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
   getParentRoute: () => rootRouteImport,
 } as any)
 const GroveIndexRoute = GroveIndexRouteImport.update({
@@ -48,6 +96,26 @@ const GroveRoomIdRoute = GroveRoomIdRouteImport.update({
   path: '/grove/$roomId',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MattersIdRoute = MattersIdRouteImport.update({
+  id: '/matters/$id',
+  path: '/matters/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MattersNewRoute = MattersNewRouteImport.update({
+  id: '/matters/new',
+  path: '/matters/new',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PayCancelRoute = PayCancelRouteImport.update({
+  id: '/pay/cancel',
+  path: '/pay/cancel',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PaySuccessRoute = PaySuccessRouteImport.update({
+  id: '/pay/success',
+  path: '/pay/success',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ProductsIndexRoute = ProductsIndexRouteImport.update({
   id: '/products/',
   path: '/products/',
@@ -58,80 +126,181 @@ const ProductsSlugRoute = ProductsSlugRouteImport.update({
   path: '/products/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiAuthSplatRoute = ApiAuthSplatRouteImport.update({
+  id: '/api/auth/$',
+  path: '/api/auth/$',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiStripeWebhookRoute = ApiStripeWebhookRouteImport.update({
+  id: '/api/stripe/webhook',
+  path: '/api/stripe/webhook',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/cover': typeof CoverRoute
+  '/dashboard': typeof DashboardRoute
   '/formulaw': typeof FormulawRoute
+  '/login': typeof LoginRoute
+  '/newsfeed': typeof NewsfeedRoute
   '/pocket': typeof PocketRoute
+  '/privacy': typeof PrivacyRoute
+  '/refunds': typeof RefundsRoute
+  '/register': typeof RegisterRoute
+  '/terms': typeof TermsRoute
   '/grove/$roomId': typeof GroveRoomIdRoute
+  '/matters/$id': typeof MattersIdRoute
+  '/matters/new': typeof MattersNewRoute
+  '/pay/cancel': typeof PayCancelRoute
+  '/pay/success': typeof PaySuccessRoute
   '/products/$slug': typeof ProductsSlugRoute
   '/grove/': typeof GroveIndexRoute
   '/products/': typeof ProductsIndexRoute
+  '/api/auth/$': typeof ApiAuthSplatRoute
+  '/api/stripe/webhook': typeof ApiStripeWebhookRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/cover': typeof CoverRoute
+  '/dashboard': typeof DashboardRoute
   '/formulaw': typeof FormulawRoute
+  '/login': typeof LoginRoute
+  '/newsfeed': typeof NewsfeedRoute
   '/pocket': typeof PocketRoute
+  '/privacy': typeof PrivacyRoute
+  '/refunds': typeof RefundsRoute
+  '/register': typeof RegisterRoute
+  '/terms': typeof TermsRoute
   '/grove/$roomId': typeof GroveRoomIdRoute
+  '/matters/$id': typeof MattersIdRoute
+  '/matters/new': typeof MattersNewRoute
+  '/pay/cancel': typeof PayCancelRoute
+  '/pay/success': typeof PaySuccessRoute
   '/products/$slug': typeof ProductsSlugRoute
   '/grove': typeof GroveIndexRoute
   '/products': typeof ProductsIndexRoute
+  '/api/auth/$': typeof ApiAuthSplatRoute
+  '/api/stripe/webhook': typeof ApiStripeWebhookRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/cover': typeof CoverRoute
+  '/dashboard': typeof DashboardRoute
   '/formulaw': typeof FormulawRoute
+  '/login': typeof LoginRoute
+  '/newsfeed': typeof NewsfeedRoute
   '/pocket': typeof PocketRoute
+  '/privacy': typeof PrivacyRoute
+  '/refunds': typeof RefundsRoute
+  '/register': typeof RegisterRoute
+  '/terms': typeof TermsRoute
   '/grove/$roomId': typeof GroveRoomIdRoute
+  '/matters/$id': typeof MattersIdRoute
+  '/matters/new': typeof MattersNewRoute
+  '/pay/cancel': typeof PayCancelRoute
+  '/pay/success': typeof PaySuccessRoute
   '/products/$slug': typeof ProductsSlugRoute
   '/grove/': typeof GroveIndexRoute
   '/products/': typeof ProductsIndexRoute
+  '/api/auth/$': typeof ApiAuthSplatRoute
+  '/api/stripe/webhook': typeof ApiStripeWebhookRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
     | '/cover'
+    | '/dashboard'
     | '/formulaw'
+    | '/login'
+    | '/newsfeed'
     | '/pocket'
+    | '/privacy'
+    | '/refunds'
+    | '/register'
+    | '/terms'
     | '/grove/$roomId'
+    | '/matters/$id'
+    | '/matters/new'
+    | '/pay/cancel'
+    | '/pay/success'
     | '/products/$slug'
     | '/grove/'
     | '/products/'
+    | '/api/auth/$'
+    | '/api/stripe/webhook'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/cover'
+    | '/dashboard'
     | '/formulaw'
+    | '/login'
+    | '/newsfeed'
     | '/pocket'
+    | '/privacy'
+    | '/refunds'
+    | '/register'
+    | '/terms'
     | '/grove/$roomId'
+    | '/matters/$id'
+    | '/matters/new'
+    | '/pay/cancel'
+    | '/pay/success'
     | '/products/$slug'
     | '/grove'
     | '/products'
+    | '/api/auth/$'
+    | '/api/stripe/webhook'
   id:
     | '__root__'
     | '/'
     | '/cover'
+    | '/dashboard'
     | '/formulaw'
+    | '/login'
+    | '/newsfeed'
     | '/pocket'
+    | '/privacy'
+    | '/refunds'
+    | '/register'
+    | '/terms'
     | '/grove/$roomId'
+    | '/matters/$id'
+    | '/matters/new'
+    | '/pay/cancel'
+    | '/pay/success'
     | '/products/$slug'
     | '/grove/'
     | '/products/'
+    | '/api/auth/$'
+    | '/api/stripe/webhook'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CoverRoute: typeof CoverRoute
+  DashboardRoute: typeof DashboardRoute
   FormulawRoute: typeof FormulawRoute
+  LoginRoute: typeof LoginRoute
+  NewsfeedRoute: typeof NewsfeedRoute
   PocketRoute: typeof PocketRoute
+  PrivacyRoute: typeof PrivacyRoute
+  RefundsRoute: typeof RefundsRoute
+  RegisterRoute: typeof RegisterRoute
+  TermsRoute: typeof TermsRoute
   GroveRoomIdRoute: typeof GroveRoomIdRoute
+  MattersIdRoute: typeof MattersIdRoute
+  MattersNewRoute: typeof MattersNewRoute
+  PayCancelRoute: typeof PayCancelRoute
+  PaySuccessRoute: typeof PaySuccessRoute
   ProductsSlugRoute: typeof ProductsSlugRoute
   GroveIndexRoute: typeof GroveIndexRoute
   ProductsIndexRoute: typeof ProductsIndexRoute
+  ApiAuthSplatRoute: typeof ApiAuthSplatRoute
+  ApiStripeWebhookRoute: typeof ApiStripeWebhookRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -150,6 +319,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CoverRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/dashboard': {
+      id: '/dashboard'
+      path: '/dashboard'
+      fullPath: '/dashboard'
+      preLoaderRoute: typeof DashboardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/formulaw': {
       id: '/formulaw'
       path: '/formulaw'
@@ -157,11 +333,53 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FormulawRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/newsfeed': {
+      id: '/newsfeed'
+      path: '/newsfeed'
+      fullPath: '/newsfeed'
+      preLoaderRoute: typeof NewsfeedRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/pocket': {
       id: '/pocket'
       path: '/pocket'
       fullPath: '/pocket'
       preLoaderRoute: typeof PocketRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/refunds': {
+      id: '/refunds'
+      path: '/refunds'
+      fullPath: '/refunds'
+      preLoaderRoute: typeof RefundsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/register': {
+      id: '/register'
+      path: '/register'
+      fullPath: '/register'
+      preLoaderRoute: typeof RegisterRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/grove/': {
@@ -178,6 +396,34 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof GroveRoomIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/matters/$id': {
+      id: '/matters/$id'
+      path: '/matters/$id'
+      fullPath: '/matters/$id'
+      preLoaderRoute: typeof MattersIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/matters/new': {
+      id: '/matters/new'
+      path: '/matters/new'
+      fullPath: '/matters/new'
+      preLoaderRoute: typeof MattersNewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pay/cancel': {
+      id: '/pay/cancel'
+      path: '/pay/cancel'
+      fullPath: '/pay/cancel'
+      preLoaderRoute: typeof PayCancelRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pay/success': {
+      id: '/pay/success'
+      path: '/pay/success'
+      fullPath: '/pay/success'
+      preLoaderRoute: typeof PaySuccessRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/products/': {
       id: '/products/'
       path: '/products'
@@ -192,18 +438,45 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProductsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/auth/$': {
+      id: '/api/auth/$'
+      path: '/api/auth/$'
+      fullPath: '/api/auth/$'
+      preLoaderRoute: typeof ApiAuthSplatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/stripe/webhook': {
+      id: '/api/stripe/webhook'
+      path: '/api/stripe/webhook'
+      fullPath: '/api/stripe/webhook'
+      preLoaderRoute: typeof ApiStripeWebhookRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CoverRoute: CoverRoute,
+  DashboardRoute: DashboardRoute,
   FormulawRoute: FormulawRoute,
+  LoginRoute: LoginRoute,
+  NewsfeedRoute: NewsfeedRoute,
   PocketRoute: PocketRoute,
+  PrivacyRoute: PrivacyRoute,
+  RefundsRoute: RefundsRoute,
+  RegisterRoute: RegisterRoute,
+  TermsRoute: TermsRoute,
   GroveRoomIdRoute: GroveRoomIdRoute,
+  MattersIdRoute: MattersIdRoute,
+  MattersNewRoute: MattersNewRoute,
+  PayCancelRoute: PayCancelRoute,
+  PaySuccessRoute: PaySuccessRoute,
   ProductsSlugRoute: ProductsSlugRoute,
   GroveIndexRoute: GroveIndexRoute,
   ProductsIndexRoute: ProductsIndexRoute,
+  ApiAuthSplatRoute: ApiAuthSplatRoute,
+  ApiStripeWebhookRoute: ApiStripeWebhookRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
