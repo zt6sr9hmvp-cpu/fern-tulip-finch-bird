@@ -1,0 +1,1 @@
+import{r as e}from"./useRouter-BOAPZDg1.js";import{h as t}from"./index-DH60xxiF.js";var n=e();function r({className:e,...r}){return(0,n.jsx)(`textarea`,{className:t(`min-h-28 w-full rounded-xs border border-line bg-elevated px-3 py-3 text-sm text-ink placeholder:text-muted`,e),...r})}export{r as t};
