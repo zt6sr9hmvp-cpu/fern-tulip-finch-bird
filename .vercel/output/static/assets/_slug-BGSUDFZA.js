@@ -1,0 +1,1 @@
+import{r as e}from"./useRouter-BOAPZDg1.js";import{t}from"./link-CZjQONK7.js";var n=e(),r=()=>(0,n.jsxs)(`div`,{children:[(0,n.jsx)(`p`,{className:`text-base text-muted`,children:`That item is not available.`}),(0,n.jsx)(t,{to:`/news`,className:`mt-4 inline-block text-accent underline`,children:`Back to news`})]});export{r as notFoundComponent};
