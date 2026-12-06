@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { inspectVisit } from "@/lib/visit.functions";
 import { privacyOn, type VisitIntel } from "@/lib/visit-intel";
@@ -10,7 +10,7 @@ type Gps = { latitude: number; longitude: number } | null;
 type Verdict = "masked" | "leaking" | "exposed" | "unknown";
 
 type CheckState = {
-  status: "checking" | "ready";
+  status: "idle" | "checking" | "ready";
   intel: VisitIntel | null;
   serverIp: string | null;
   serverNote: string | null;
@@ -23,7 +23,7 @@ type CheckState = {
 };
 
 const INITIAL: CheckState = {
-  status: "checking",
+  status: "idle",
   intel: null,
   serverIp: null,
   serverNote: null,
@@ -68,23 +68,29 @@ function candidateIps(timeoutMs: number) {
     };
     try {
       pc.createDataChannel("check");
-      void pc.createOffer().then((offer) => pc.setLocalDescription(offer)).catch(() => finish());
+      void pc
+        .createOffer()
+        .then((offer) => pc.setLocalDescription(offer))
+        .catch(() => finish());
     } catch {
       finish();
     }
   });
 }
 
-function verdictOf(state: CheckState): { kind: Verdict; status: string; title: string; body: string } {
+function verdictOf(state: CheckState): {
+  kind: Verdict;
+  status: string;
+  title: string;
+  body: string;
+} {
   const intel = state.intel;
   if (!intel) {
     return {
       kind: "unknown",
       status: "Unreadable",
       title: "No public position came back",
-      body:
-        state.serverNote ??
-        "The lookup did not return a city. Nothing was stored.",
+      body: state.serverNote ?? "The lookup did not return a city. Nothing was stored.",
     };
   }
   const privacy = privacyOn(intel);
@@ -153,32 +159,27 @@ export function LocationCheck({
 }) {
   const [state, setState] = useState<CheckState>(INITIAL);
 
-  useEffect(() => {
-    let cancelled = false;
-    async function run() {
-      const addresses = await candidateIps(3500);
-      const webrtcPublic = addresses.filter((ip) => isPublicIp(ip));
-      const webrtcPrivate = addresses.filter((ip) => !isPublicIp(ip) && !ip.endsWith(".local"));
-      const server = await inspectVisit({ data: { hintedIps: webrtcPublic.slice(0, 4) } }).catch(() => null);
-      if (cancelled) return;
-      setState({
-        status: "ready",
-        intel: server?.intel ?? null,
-        serverIp: server?.observedIp ?? null,
-        serverNote: server?.note ?? null,
-        browserNote: null,
-        webrtcPublic,
-        webrtcPrivate,
-        gps: null,
-        gpsError: null,
-        comparing: false,
-      });
-    }
-    void run();
-    return () => {
-      cancelled = true;
-    };
-  }, []);
+  async function runCheck() {
+    setState((current) => ({ ...current, status: "checking" }));
+    const addresses = await candidateIps(3500);
+    const webrtcPublic = addresses.filter((ip) => isPublicIp(ip));
+    const webrtcPrivate = addresses.filter((ip) => !isPublicIp(ip) && !ip.endsWith(".local"));
+    const server = await inspectVisit({
+      data: { hintedIps: webrtcPublic.slice(0, 4), lookup: true },
+    }).catch(() => null);
+    setState({
+      status: "ready",
+      intel: server?.intel ?? null,
+      serverIp: server?.observedIp ?? null,
+      serverNote: server?.note ?? null,
+      browserNote: null,
+      webrtcPublic,
+      webrtcPrivate,
+      gps: null,
+      gpsError: null,
+      comparing: false,
+    });
+  }
 
   function compareDevice() {
     if (!navigator.geolocation) {
@@ -212,15 +213,24 @@ export function LocationCheck({
   const intel = state.intel;
 
   return (
-    <section className="rise border border-line bg-elevated p-5 sm:p-8" aria-labelledby="visit-check">
+    <section
+      className="rise border border-line bg-elevated p-5 sm:p-8"
+      aria-labelledby="visit-check"
+    >
       <p className="text-xs font-medium tracking-widest text-muted">VISITOR CHECK</p>
       <h1 id="visit-check" className="mt-3 max-w-xl font-display text-4xl text-ink sm:text-5xl">
-        {state.status === "checking" ? "Reading the network in front of this visit" : verdict.title}
+        {state.status === "idle"
+          ? "Your privacy, your choice"
+          : state.status === "checking"
+            ? "Reading the network in front of this visit"
+            : verdict.title}
       </h1>
       <p className="mt-4 max-w-2xl text-base text-muted">
-        {state.status === "checking"
-          ? "Looking up the address your browser presents, the address this site was given, and whether WebRTC is showing a second one."
-          : verdict.body}
+        {state.status === "idle"
+          ? "You can continue without a network check. If you choose to run it, your IP address is sent to ipwho.is and third-party STUN servers to estimate your network position and check WebRTC exposure."
+          : state.status === "checking"
+            ? "Looking up the address your browser presents, the address this site was given, and whether WebRTC is showing a second one."
+            : verdict.body}
       </p>
       {state.status === "ready" ? (
         <p className="mt-4 flex items-center gap-2 text-sm font-medium text-ink">
@@ -238,69 +248,95 @@ export function LocationCheck({
         </p>
       ) : null}
 
-      <dl className="mt-8 grid gap-px border border-line bg-line sm:grid-cols-2">
-        <Fact label="City" value={intel?.city || "—"} />
-        <Fact label="Region" value={intel?.region || "—"} />
-        <Fact label="Country" value={intel?.country || "—"} />
-        <Fact
-          label="Coordinates"
-          value={
-            intel ? `${intel.latitude.toFixed(2)}, ${intel.longitude.toFixed(2)}` : "—"
-          }
-        />
-        <Fact label="Network" value={intel?.isp || "—"} />
-        <Fact label="Presented address" value={intel?.ip || "—"} />
-        <Fact label="Address this site was given" value={state.serverIp || "None public"} />
-        <Fact
-          label="Privacy flags"
-          value={
-            intel
-              ? [
-                  intel.vpn ? "VPN" : null,
-                  intel.proxy ? "Proxy" : null,
-                  intel.tor ? "Tor" : null,
-                  intel.hosting ? "Hosting" : null,
-                  !privacyOn(intel) && !intel.hosting ? "None" : null,
-                ]
-                  .filter(Boolean)
-                  .join(" · ")
-              : "—"
-          }
-        />
-        <Fact
-          label="WebRTC public"
-          value={state.status === "checking" ? "Checking" : state.webrtcPublic.join(", ") || "No second public address"}
-        />
-        <Fact
-          label="WebRTC local"
-          value={
-            state.status === "checking"
-              ? "Checking"
-              : state.webrtcPrivate.length
-                ? state.webrtcPrivate.join(", ")
-                : "No private address exposed"
-          }
-        />
-      </dl>
+      {state.status !== "idle" ? (
+        <dl className="mt-8 grid gap-px border border-line bg-line sm:grid-cols-2">
+          <Fact label="City" value={intel?.city || "—"} />
+          <Fact label="Region" value={intel?.region || "—"} />
+          <Fact label="Country" value={intel?.country || "—"} />
+          <Fact
+            label="Coordinates"
+            value={intel ? `${intel.latitude.toFixed(2)}, ${intel.longitude.toFixed(2)}` : "—"}
+          />
+          <Fact label="Network" value={intel?.isp || "—"} />
+          <Fact label="Presented address" value={intel?.ip || "—"} />
+          <Fact label="Address this site was given" value={state.serverIp || "None public"} />
+          <Fact
+            label="Privacy flags"
+            value={
+              intel
+                ? [
+                    intel.vpn ? "VPN" : null,
+                    intel.proxy ? "Proxy" : null,
+                    intel.tor ? "Tor" : null,
+                    intel.hosting ? "Hosting" : null,
+                    !privacyOn(intel) && !intel.hosting ? "None" : null,
+                  ]
+                    .filter(Boolean)
+                    .join(" · ")
+                : "—"
+            }
+          />
+          <Fact
+            label="WebRTC public"
+            value={
+              state.status === "checking"
+                ? "Checking"
+                : state.webrtcPublic.join(", ") || "No second public address"
+            }
+          />
+          <Fact
+            label="WebRTC local"
+            value={
+              state.status === "checking"
+                ? "Checking"
+                : state.webrtcPrivate.length
+                  ? state.webrtcPrivate.join(", ")
+                  : "No private address exposed"
+            }
+          />
+        </dl>
+      ) : null}
 
       <div className="mt-6 flex flex-col gap-3">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
-          <Button type="button" onClick={compareDevice} disabled={state.comparing || state.status === "checking"} variant="secondary">
-            {state.comparing ? "Asking the device" : "Compare device position"}
-          </Button>
+          {state.status === "idle" ? (
+            <Button type="button" onClick={() => void runCheck()} variant="secondary">
+              Run optional network check
+            </Button>
+          ) : state.status === "ready" ? (
+            <Button
+              type="button"
+              onClick={compareDevice}
+              disabled={state.comparing}
+              variant="secondary"
+            >
+              {state.comparing ? "Asking the device" : "Compare device position"}
+            </Button>
+          ) : null}
           {onContinue ? (
-            <Button type="button" size="lg" onClick={() => onContinue(verdict.status)} disabled={state.status !== "ready"}>
+            <Button
+              type="button"
+              size="lg"
+              onClick={() =>
+                onContinue(state.status === "idle" ? "Network check skipped" : verdict.status)
+              }
+              disabled={state.status === "checking"}
+            >
               {continueLabel}
             </Button>
           ) : null}
         </div>
-        <p className="text-sm text-muted">
-          {state.gps
-            ? `Device ${state.gps.latitude.toFixed(2)}, ${state.gps.longitude.toFixed(2)}${
-                intel ? ` · ${Math.round(haversineKm(state.gps, intel))} km from the network position` : ""
-              }. Not stored.`
-            : (state.gpsError ?? "Optional. Used once, on this page, then dropped.")}
-        </p>
+        {state.status === "ready" ? (
+          <p className="text-sm text-muted">
+            {state.gps
+              ? `Device ${state.gps.latitude.toFixed(2)}, ${state.gps.longitude.toFixed(2)}${
+                  intel
+                    ? ` · ${Math.round(haversineKm(state.gps, intel))} km from the network position`
+                    : ""
+                }. Not stored.`
+              : (state.gpsError ?? "Optional. Used once, on this page, then dropped.")}
+          </p>
+        ) : null}
       </div>
       {state.serverNote && state.status === "ready" ? (
         <p className="mt-4 text-xs text-muted">{state.serverNote}</p>
