@@ -1,3 +1,5 @@
+import type { CountryId, SizeId } from "./matters.ts";
+
 export type Product = {
   slug: string;
   number: string;
@@ -117,4 +119,88 @@ export const PRODUCTS: Product[] = [
 
 export function findProduct(slug: string) {
   return PRODUCTS.find((product) => product.slug === slug);
+}
+
+/**
+ * Service tiers sold through Stripe. Amounts are minor units (pence / cents) and
+ * are launch placeholders to be confirmed before going live. When the env var
+ * named by `priceIdEnv` holds a Stripe Price ID the checkout uses that Price;
+ * otherwise it falls back to inline price data built from `amount`.
+ * Add a country by extending `COUNTRIES` in `matters.ts` and `BASE_PRICES` here.
+ */
+export type TierKind = "opening" | "cover";
+
+export type ServiceTier = {
+  id: string;
+  kind: TierKind;
+  size: SizeId;
+  country: CountryId;
+  name: string;
+  currency: "gbp" | "usd";
+  amount: number;
+  mode: "payment" | "subscription";
+  interval?: "month";
+  priceIdEnv: string;
+};
+
+const SIZE_IDS: SizeId[] = ["sole", "small", "mid", "large"];
+
+const BASE_PRICES: Record<
+  CountryId,
+  { currency: "gbp" | "usd"; opening: Record<SizeId, number>; cover: Record<SizeId, number> }
+> = {
+  GB: {
+    currency: "gbp",
+    opening: { sole: 15000, small: 45000, mid: 95000, large: 245000 },
+    cover: { sole: 9900, small: 29900, mid: 69900, large: 149900 },
+  },
+  US: {
+    currency: "usd",
+    opening: { sole: 19500, small: 57500, mid: 119500, large: 299500 },
+    cover: { sole: 12900, small: 37900, mid: 89900, large: 189900 },
+  },
+};
+
+export const SERVICE_TIERS: ServiceTier[] = (Object.keys(BASE_PRICES) as CountryId[]).flatMap(
+  (country) =>
+    SIZE_IDS.flatMap((size) => {
+      const base = BASE_PRICES[country];
+      return (["opening", "cover"] as const).map((kind): ServiceTier => {
+        const id = `${kind}-${size}-${country.toLowerCase()}`;
+        return {
+          id,
+          kind,
+          size,
+          country,
+          name: `${kind === "opening" ? "Matter opening" : "Continuing cover"} · ${size}`,
+          currency: base.currency,
+          amount: base[kind][size],
+          mode: kind === "opening" ? "payment" : "subscription",
+          ...(kind === "cover" ? { interval: "month" as const } : {}),
+          priceIdEnv: `STRIPE_PRICE_${id.toUpperCase().replace(/-/g, "_")}`,
+        };
+      });
+    }),
+);
+
+export function findTier(id: string) {
+  return SERVICE_TIERS.find((tier) => tier.id === id);
+}
+
+export function openingTier(size: SizeId, country: CountryId) {
+  return SERVICE_TIERS.find(
+    (tier) => tier.kind === "opening" && tier.size === size && tier.country === country,
+  );
+}
+
+export function coverTier(size: SizeId, country: CountryId) {
+  return SERVICE_TIERS.find(
+    (tier) => tier.kind === "cover" && tier.size === size && tier.country === country,
+  );
+}
+
+export function formatMoney(amount: number, currency: string) {
+  return new Intl.NumberFormat("en-GB", { style: "currency", currency: currency.toUpperCase() }).format(
+    amount / 100,
+  );
 }

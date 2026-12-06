@@ -153,13 +153,15 @@ export function LocationCheck({
 }) {
   const [state, setState] = useState<CheckState>(INITIAL);
 
+  const [lookup, setLookup] = useState(false);
+
   useEffect(() => {
     let cancelled = false;
     async function run() {
       const addresses = await candidateIps(3500);
       const webrtcPublic = addresses.filter((ip) => isPublicIp(ip));
       const webrtcPrivate = addresses.filter((ip) => !isPublicIp(ip) && !ip.endsWith(".local"));
-      const server = await inspectVisit({ data: { hintedIps: webrtcPublic.slice(0, 4) } }).catch(() => null);
+      const server = await inspectVisit({ data: { hintedIps: webrtcPublic.slice(0, 4), lookup } }).catch(() => null);
       if (cancelled) return;
       setState({
         status: "ready",
@@ -178,7 +180,12 @@ export function LocationCheck({
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [lookup]);
+
+  function lookupPosition() {
+    setState(INITIAL);
+    setLookup(true);
+  }
 
   function compareDevice() {
     if (!navigator.geolocation) {
@@ -285,6 +292,11 @@ export function LocationCheck({
 
       <div className="mt-6 flex flex-col gap-3">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
+          {!lookup ? (
+            <Button type="button" variant="secondary" onClick={lookupPosition} disabled={state.status === "checking"}>
+              Look up my network position
+            </Button>
+          ) : null}
           <Button type="button" onClick={compareDevice} disabled={state.comparing || state.status === "checking"} variant="secondary">
             {state.comparing ? "Asking the device" : "Compare device position"}
           </Button>
@@ -294,6 +306,10 @@ export function LocationCheck({
             </Button>
           ) : null}
         </div>
+        <p className="text-xs text-muted">
+          Looking up the position sends your public address to ipwho.is, a third party. It only happens if you
+          press the button, and nothing is stored here.
+        </p>
         <p className="text-sm text-muted">
           {state.gps
             ? `Device ${state.gps.latitude.toFixed(2)}, ${state.gps.longitude.toFixed(2)}${

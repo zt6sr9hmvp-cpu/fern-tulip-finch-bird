@@ -1,19 +1,20 @@
 import { Link, useNavigate, useRouterState } from "@tanstack/react-router";
 import { useState, type ReactNode } from "react";
 import { LocationCheck } from "@/components/location-check";
-import { useCover } from "@/lib/cover";
+import { useCurrentUserState } from "@/lib/auth/use-current-user";
 import { cn } from "@/lib/utils";
 
 const ENTRY_KEY = "intercity-entry";
 const NOTE_KEY = "intercity-entry-note";
 
 const NAV = [
-  { href: "/cover", label: "Opening", match: (path: string) => path.startsWith("/cover") },
+  { href: "/dashboard", label: "Dashboard", match: (path: string) => path.startsWith("/dashboard") || path.startsWith("/matters") },
   { href: "/formulaw", label: "FormuLaw", match: (path: string) => path.startsWith("/formulaw") },
   { href: "/", label: "Home", match: (path: string) => path === "/" },
   { href: "/products", label: "Register", match: (path: string) => path.startsWith("/products") },
   { href: "/grove", label: "The Grove", match: (path: string) => path.startsWith("/grove") },
   { href: "/pocket", label: "Pocket", match: (path: string) => path.startsWith("/pocket") },
+  { href: "/newsfeed", label: "Newsfeed", match: (path: string) => path.startsWith("/newsfeed") },
 ] as const;
 
 function isChamber(pathname: string) {
@@ -23,7 +24,7 @@ function isChamber(pathname: string) {
 export function SiteShell({ children }: { children: ReactNode }) {
   const pathname = useRouterState({ select: (state) => state.location.pathname });
   const navigate = useNavigate();
-  const cover = useCover();
+  const { user } = useCurrentUserState();
   const [entered, setEntered] = useState(false);
 
   if (!entered) {
@@ -57,7 +58,13 @@ export function SiteShell({ children }: { children: ReactNode }) {
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-1 px-4 py-2">
           <p className="text-xs font-medium tracking-widest text-muted">LAW AND FINANCE</p>
           <p className="text-xs font-medium tracking-widest text-muted">
-            {cover ? `${cover.business} · £0` : "OPENING £0"}
+            {user ? (
+              <Link to="/dashboard">Dashboard</Link>
+            ) : (
+              <>
+                <Link to="/login">Sign in</Link> · <Link to="/register">Register</Link>
+              </>
+            )}
           </p>
         </div>
       </div>
@@ -96,10 +103,15 @@ export function SiteShell({ children }: { children: ReactNode }) {
             <p className="blue-print mt-2">Part of Gerber Enterprises</p>
           </div>
           <p className="text-xs text-muted sm:text-right">
-            A working desk. The opening is £0 on one current issue. Continuing cover is priced to the
-            size of the business after that issue is held. It does not create a solicitor-client
-            relationship. Nothing typed into the visitor check or a witness note is stored on the desk.
+            A working desk. Matters need an account and an opening fee priced to the size of the business,
+            paid by card through Stripe. Using the site does not create a solicitor-client relationship.
+            Nothing typed into the visitor check or a witness note is stored on the desk.
           </p>
+          <nav className="flex gap-4 text-xs text-muted sm:col-span-2 sm:justify-end">
+            <Link to="/privacy">Privacy</Link>
+            <Link to="/terms">Terms</Link>
+            <Link to="/refunds">Refunds</Link>
+          </nav>
         </div>
       </footer>
     </div>

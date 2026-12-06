@@ -13,7 +13,7 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "Intercity Law, part of Gerber Enterprises. The opening is £0 on one current legal issue. Size sets the fee after the work is proved.",
+          "Intercity Law, part of Gerber Enterprises. Open a matter on one current legal issue. The opening fee is set by the size of the business and paid by card.",
       },
       { name: "theme-color", content: "#000000" },
     ],
