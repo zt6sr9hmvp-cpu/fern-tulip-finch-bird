@@ -15,6 +15,8 @@ import { Route as FormulawRouteImport } from './routes/formulaw'
 import { Route as PocketRouteImport } from './routes/pocket'
 import { Route as GroveIndexRouteImport } from './routes/grove/index'
 import { Route as GroveRoomIdRouteImport } from './routes/grove/$roomId'
+import { Route as NewsIndexRouteImport } from './routes/news/index'
+import { Route as NewsSlugRouteImport } from './routes/news/$slug'
 import { Route as ProductsIndexRouteImport } from './routes/products/index'
 import { Route as ProductsSlugRouteImport } from './routes/products/$slug'
 
@@ -48,6 +50,16 @@ const GroveRoomIdRoute = GroveRoomIdRouteImport.update({
   path: '/grove/$roomId',
   getParentRoute: () => rootRouteImport,
 } as any)
+const NewsIndexRoute = NewsIndexRouteImport.update({
+  id: '/news/',
+  path: '/news/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NewsSlugRoute = NewsSlugRouteImport.update({
+  id: '/news/$slug',
+  path: '/news/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ProductsIndexRoute = ProductsIndexRouteImport.update({
   id: '/products/',
   path: '/products/',
@@ -65,8 +77,10 @@ export interface FileRoutesByFullPath {
   '/formulaw': typeof FormulawRoute
   '/pocket': typeof PocketRoute
   '/grove/$roomId': typeof GroveRoomIdRoute
+  '/news/$slug': typeof NewsSlugRoute
   '/products/$slug': typeof ProductsSlugRoute
   '/grove/': typeof GroveIndexRoute
+  '/news/': typeof NewsIndexRoute
   '/products/': typeof ProductsIndexRoute
 }
 export interface FileRoutesByTo {
@@ -75,8 +89,10 @@ export interface FileRoutesByTo {
   '/formulaw': typeof FormulawRoute
   '/pocket': typeof PocketRoute
   '/grove/$roomId': typeof GroveRoomIdRoute
+  '/news/$slug': typeof NewsSlugRoute
   '/products/$slug': typeof ProductsSlugRoute
   '/grove': typeof GroveIndexRoute
+  '/news': typeof NewsIndexRoute
   '/products': typeof ProductsIndexRoute
 }
 export interface FileRoutesById {
@@ -86,8 +102,10 @@ export interface FileRoutesById {
   '/formulaw': typeof FormulawRoute
   '/pocket': typeof PocketRoute
   '/grove/$roomId': typeof GroveRoomIdRoute
+  '/news/$slug': typeof NewsSlugRoute
   '/products/$slug': typeof ProductsSlugRoute
   '/grove/': typeof GroveIndexRoute
+  '/news/': typeof NewsIndexRoute
   '/products/': typeof ProductsIndexRoute
 }
 export interface FileRouteTypes {
@@ -98,8 +116,10 @@ export interface FileRouteTypes {
     | '/formulaw'
     | '/pocket'
     | '/grove/$roomId'
+    | '/news/$slug'
     | '/products/$slug'
     | '/grove/'
+    | '/news/'
     | '/products/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -108,8 +128,10 @@ export interface FileRouteTypes {
     | '/formulaw'
     | '/pocket'
     | '/grove/$roomId'
+    | '/news/$slug'
     | '/products/$slug'
     | '/grove'
+    | '/news'
     | '/products'
   id:
     | '__root__'
@@ -118,8 +140,10 @@ export interface FileRouteTypes {
     | '/formulaw'
     | '/pocket'
     | '/grove/$roomId'
+    | '/news/$slug'
     | '/products/$slug'
     | '/grove/'
+    | '/news/'
     | '/products/'
   fileRoutesById: FileRoutesById
 }
@@ -129,8 +153,10 @@ export interface RootRouteChildren {
   FormulawRoute: typeof FormulawRoute
   PocketRoute: typeof PocketRoute
   GroveRoomIdRoute: typeof GroveRoomIdRoute
+  NewsSlugRoute: typeof NewsSlugRoute
   ProductsSlugRoute: typeof ProductsSlugRoute
   GroveIndexRoute: typeof GroveIndexRoute
+  NewsIndexRoute: typeof NewsIndexRoute
   ProductsIndexRoute: typeof ProductsIndexRoute
 }
 
@@ -178,6 +204,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof GroveRoomIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/news/': {
+      id: '/news/'
+      path: '/news'
+      fullPath: '/news/'
+      preLoaderRoute: typeof NewsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/news/$slug': {
+      id: '/news/$slug'
+      path: '/news/$slug'
+      fullPath: '/news/$slug'
+      preLoaderRoute: typeof NewsSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/products/': {
       id: '/products/'
       path: '/products'
@@ -201,8 +241,10 @@ const rootRouteChildren: RootRouteChildren = {
   FormulawRoute: FormulawRoute,
   PocketRoute: PocketRoute,
   GroveRoomIdRoute: GroveRoomIdRoute,
+  NewsSlugRoute: NewsSlugRoute,
   ProductsSlugRoute: ProductsSlugRoute,
   GroveIndexRoute: GroveIndexRoute,
+  NewsIndexRoute: NewsIndexRoute,
   ProductsIndexRoute: ProductsIndexRoute,
 }
 export const routeTree = rootRouteImport

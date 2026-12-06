@@ -11,6 +11,7 @@ const NAV = [
   { href: "/cover", label: "Opening", match: (path: string) => path.startsWith("/cover") },
   { href: "/formulaw", label: "FormuLaw", match: (path: string) => path.startsWith("/formulaw") },
   { href: "/", label: "Home", match: (path: string) => path === "/" },
+  { href: "/news", label: "News", match: (path: string) => path.startsWith("/news") },
   { href: "/products", label: "Register", match: (path: string) => path.startsWith("/products") },
   { href: "/grove", label: "The Grove", match: (path: string) => path.startsWith("/grove") },
   { href: "/pocket", label: "Pocket", match: (path: string) => path.startsWith("/pocket") },
@@ -26,7 +27,10 @@ export function SiteShell({ children }: { children: ReactNode }) {
   const cover = useCover();
   const [entered, setEntered] = useState(false);
 
-  if (!entered) {
+  // News pages are public reading: skip the visitor-check screen so the text is in the server HTML.
+  const publicPage = pathname === "/news" || pathname.startsWith("/news/");
+
+  if (!entered && !publicPage) {
     return (
       <div className="min-h-screen bg-paper text-ink">
         <div className="mx-auto flex w-full max-w-6xl flex-col gap-8 px-4 py-8">
