@@ -1,0 +1,14 @@
+# Intercity Law newsfeed
+
+Newest first. Items with `status: draft` are not approved for publication. Superseded items are listed here for the record but are omitted from `feed.json`.
+
+Every item carries the short disclaimer and must never describe Intercity Law as a law firm or as solicitors. Path conventions for adding an item are in the root `README.md`.
+
+| Date | Title | Type | Status | File |
+| --- | --- | --- | --- | --- |
+| 2026-12-05 | Instrument of the Day: Late Payment Desk | brief | draft | [2026-12-05-late-payment-desk.md](./2026-12-05-late-payment-desk.md) |
+| 2026-12-05 | Instrument of the Day: Late Payment Desk (brief 001) | brief | superseded | [2026-12-05-late-payment-desk-v1-superseded.md](./2026-12-05-late-payment-desk-v1-superseded.md) |
+
+Machine feed: [feed.json](./feed.json) (JSON Feed 1.1, newest first, superseded items omitted).
+
+Intercity Law is an unregulated platform of business tools and information. It is not a law firm, is not regulated by the SRA or any other legal services regulator, and does not give legal advice. Using this site does not create a solicitor-client relationship. For advice on your situation, take it from a qualified, regulated lawyer. Liability is excluded or limited to the fullest extent the law allows.
