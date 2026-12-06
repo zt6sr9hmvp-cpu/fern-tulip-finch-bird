@@ -1,5 +1,5 @@
-import { t as PRODUCTS } from "./products-DunIxNIE.mjs";
-import { S as require_jsx_runtime, b as Link } from "../_libs/@tanstack/react-router+[...].mjs";
+import { C as require_jsx_runtime, b as Link } from "../_libs/@tanstack/react-router+[...].mjs";
+import { h as PRODUCTS } from "./router-BBKfvzgm.mjs";
 import { t as ArrowUpRight } from "../_libs/lucide-react.mjs";
 //#region node_modules/.nitro/vite/services/ssr/assets/product-index-Bg103so4.js
 var import_jsx_runtime = require_jsx_runtime();
