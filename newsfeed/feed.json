@@ -1,0 +1,35 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Intercity Law Newsfeed",
+  "home_page_url": "https://intercitylaw.com/",
+  "feed_url": "https://raw.githubusercontent.com/zt6sr9hmvp-cpu/fern-tulip-finch-bird/intercity-law-desk/newsfeed/feed.json",
+  "description": "Draft briefs, SEO checks and trend notes for intercitylaw.com. Intercity Law is an unregulated platform of business tools, not a law firm, and this feed is not legal advice.",
+  "language": "en-GB",
+  "authors": [
+    {
+      "name": "Intercity Law Desk"
+    }
+  ],
+  "items": [
+    {
+      "id": "2026-12-05-late-payment-desk",
+      "url": "./2026-12-05-late-payment-desk.md",
+      "title": "Instrument of the Day: Late Payment Desk",
+      "summary": "Late Payment Desk estimates statutory interest at 8% over base plus a fixed sum under the 1998 Act. The Commercial Payments Bill is not law yet. Tools, not advice.",
+      "content_text": "Late Payment Desk is a business tool that estimates statutory interest at 8% over the relevant Bank of England base rate, plus a fixed sum, under the Late Payment of Commercial Debts (Interest) Act 1998. The Commercial Payments Bill is not law yet. Intercity Law is an unregulated platform of business tools. It is not a law firm, is not regulated by the SRA or any other legal services regulator, and does not give legal advice. Using this site does not create a solicitor-client relationship. For advice on your situation, take it from a qualified, regulated lawyer. Liability is excluded or limited to the fullest extent the law allows.",
+      "date_published": "2026-12-05T00:00:00+00:00",
+      "tags": [
+        "late-payment",
+        "instrument-of-the-day",
+        "commercial-payments-bill"
+      ],
+      "authors": [
+        {
+          "name": "Intercity Law Desk"
+        }
+      ],
+      "_type": "brief",
+      "_status": "draft"
+    }
+  ]
+}
