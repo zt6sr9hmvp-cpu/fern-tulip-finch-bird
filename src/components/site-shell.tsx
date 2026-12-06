@@ -1,5 +1,5 @@
 import { Link, useNavigate, useRouterState } from "@tanstack/react-router";
-import { useState, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { LocationCheck } from "@/components/location-check";
 import { useCurrentUserState } from "@/lib/auth/use-current-user";
 import { cn } from "@/lib/utils";
@@ -25,7 +25,18 @@ export function SiteShell({ children }: { children: ReactNode }) {
   const pathname = useRouterState({ select: (state) => state.location.pathname });
   const navigate = useNavigate();
   const { user } = useCurrentUserState();
-  const [entered, setEntered] = useState(false);
+  // null until sessionStorage is read, so the visitor check never starts for a
+  // visitor who has already passed it this session.
+  const [entered, setEntered] = useState<boolean | null>(null);
+  useEffect(() => {
+    try {
+      setEntered(sessionStorage.getItem(ENTRY_KEY) === "1");
+    } catch {
+      setEntered(false);
+    }
+  }, []);
+
+  if (entered === null) return <div className="min-h-screen bg-paper" />;
 
   if (!entered) {
     return (

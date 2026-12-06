@@ -35,11 +35,12 @@ const INITIAL: CheckState = {
   comparing: false,
 };
 
-function candidateIps(timeoutMs: number) {
+/** STUN servers are third parties: only contact them when the visitor has opted in. */
+function candidateIps(timeoutMs: number, useStun: boolean) {
   return new Promise<string[]>((resolve) => {
     let pc: RTCPeerConnection;
     try {
-      pc = new RTCPeerConnection({ iceServers: defaultIceServers() });
+      pc = new RTCPeerConnection({ iceServers: useStun ? defaultIceServers() : [] });
     } catch {
       resolve([]);
       return;
@@ -158,7 +159,7 @@ export function LocationCheck({
   useEffect(() => {
     let cancelled = false;
     async function run() {
-      const addresses = await candidateIps(3500);
+      const addresses = await candidateIps(3500, lookup);
       const webrtcPublic = addresses.filter((ip) => isPublicIp(ip));
       const webrtcPrivate = addresses.filter((ip) => !isPublicIp(ip) && !ip.endsWith(".local"));
       const server = await inspectVisit({ data: { hintedIps: webrtcPublic.slice(0, 4), lookup } }).catch(() => null);
@@ -276,7 +277,13 @@ export function LocationCheck({
         />
         <Fact
           label="WebRTC public"
-          value={state.status === "checking" ? "Checking" : state.webrtcPublic.join(", ") || "No second public address"}
+          value={
+            state.status === "checking"
+              ? "Checking"
+              : !lookup
+                ? "Not checked until you look up your position"
+                : state.webrtcPublic.join(", ") || "No second public address"
+          }
         />
         <Fact
           label="WebRTC local"
@@ -307,8 +314,9 @@ export function LocationCheck({
           ) : null}
         </div>
         <p className="text-xs text-muted">
-          Looking up the position sends your public address to ipwho.is, a third party. It only happens if you
-          press the button, and nothing is stored here.
+          Looking up the position sends your public address to ipwho.is and asks public STUN servers (Google,
+          Cloudflare) for your public address, both third parties. It only happens if you press the button, and
+          nothing is stored here.
         </p>
         <p className="text-sm text-muted">
           {state.gps

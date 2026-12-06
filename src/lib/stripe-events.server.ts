@@ -54,6 +54,20 @@ async function onCheckoutExpired(sql: Sql, session: Stripe.Checkout.Session) {
     where stripe_session_id = ${session.id} and status = 'pending'`;
 }
 
+async function onCheckoutFailed(sql: Sql, session: Stripe.Checkout.Session) {
+  await sql`
+    update payments set status = 'failed'
+    where stripe_session_id = ${session.id} and status = 'pending'`;
+}
+
+async function onChargeRefunded(sql: Sql, charge: Stripe.Charge) {
+  const paymentIntentId = idOf(charge.payment_intent);
+  if (!paymentIntentId || !charge.refunded) return;
+  await sql`
+    update payments set status = 'refunded'
+    where stripe_payment_intent_id = ${paymentIntentId}`;
+}
+
 async function onInvoicePaid(sql: Sql, invoice: Stripe.Invoice) {
   // The first invoice of a subscription is already recorded from its checkout session.
   if (invoice.billing_reason === "subscription_create") return;
@@ -104,6 +118,10 @@ async function dispatch(sql: Sql, event: Stripe.Event) {
       return onCheckoutPaid(sql, event.data.object);
     case "checkout.session.expired":
       return onCheckoutExpired(sql, event.data.object);
+    case "checkout.session.async_payment_failed":
+      return onCheckoutFailed(sql, event.data.object);
+    case "charge.refunded":
+      return onChargeRefunded(sql, event.data.object);
     case "invoice.paid":
       return onInvoicePaid(sql, event.data.object);
     case "customer.subscription.created":

@@ -29,6 +29,7 @@ import { Route as PaySuccessRouteImport } from './routes/pay/success'
 import { Route as ProductsIndexRouteImport } from './routes/products/index'
 import { Route as ProductsSlugRouteImport } from './routes/products/$slug'
 import { Route as ApiAuthSplatRouteImport } from './routes/api/auth/$'
+import { Route as ApiNewsfeedIngestRouteImport } from './routes/api/newsfeed/ingest'
 import { Route as ApiStripeWebhookRouteImport } from './routes/api/stripe/webhook'
 
 const IndexRoute = IndexRouteImport.update({
@@ -131,6 +132,11 @@ const ApiAuthSplatRoute = ApiAuthSplatRouteImport.update({
   path: '/api/auth/$',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiNewsfeedIngestRoute = ApiNewsfeedIngestRouteImport.update({
+  id: '/api/newsfeed/ingest',
+  path: '/api/newsfeed/ingest',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiStripeWebhookRoute = ApiStripeWebhookRouteImport.update({
   id: '/api/stripe/webhook',
   path: '/api/stripe/webhook',
@@ -158,6 +164,7 @@ export interface FileRoutesByFullPath {
   '/grove/': typeof GroveIndexRoute
   '/products/': typeof ProductsIndexRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
+  '/api/newsfeed/ingest': typeof ApiNewsfeedIngestRoute
   '/api/stripe/webhook': typeof ApiStripeWebhookRoute
 }
 export interface FileRoutesByTo {
@@ -181,6 +188,7 @@ export interface FileRoutesByTo {
   '/grove': typeof GroveIndexRoute
   '/products': typeof ProductsIndexRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
+  '/api/newsfeed/ingest': typeof ApiNewsfeedIngestRoute
   '/api/stripe/webhook': typeof ApiStripeWebhookRoute
 }
 export interface FileRoutesById {
@@ -205,6 +213,7 @@ export interface FileRoutesById {
   '/grove/': typeof GroveIndexRoute
   '/products/': typeof ProductsIndexRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
+  '/api/newsfeed/ingest': typeof ApiNewsfeedIngestRoute
   '/api/stripe/webhook': typeof ApiStripeWebhookRoute
 }
 export interface FileRouteTypes {
@@ -230,6 +239,7 @@ export interface FileRouteTypes {
     | '/grove/'
     | '/products/'
     | '/api/auth/$'
+    | '/api/newsfeed/ingest'
     | '/api/stripe/webhook'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -253,6 +263,7 @@ export interface FileRouteTypes {
     | '/grove'
     | '/products'
     | '/api/auth/$'
+    | '/api/newsfeed/ingest'
     | '/api/stripe/webhook'
   id:
     | '__root__'
@@ -276,6 +287,7 @@ export interface FileRouteTypes {
     | '/grove/'
     | '/products/'
     | '/api/auth/$'
+    | '/api/newsfeed/ingest'
     | '/api/stripe/webhook'
   fileRoutesById: FileRoutesById
 }
@@ -300,6 +312,7 @@ export interface RootRouteChildren {
   GroveIndexRoute: typeof GroveIndexRoute
   ProductsIndexRoute: typeof ProductsIndexRoute
   ApiAuthSplatRoute: typeof ApiAuthSplatRoute
+  ApiNewsfeedIngestRoute: typeof ApiNewsfeedIngestRoute
   ApiStripeWebhookRoute: typeof ApiStripeWebhookRoute
 }
 
@@ -445,6 +458,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiAuthSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/newsfeed/ingest': {
+      id: '/api/newsfeed/ingest'
+      path: '/api/newsfeed/ingest'
+      fullPath: '/api/newsfeed/ingest'
+      preLoaderRoute: typeof ApiNewsfeedIngestRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/stripe/webhook': {
       id: '/api/stripe/webhook'
       path: '/api/stripe/webhook'
@@ -476,6 +496,7 @@ const rootRouteChildren: RootRouteChildren = {
   GroveIndexRoute: GroveIndexRoute,
   ProductsIndexRoute: ProductsIndexRoute,
   ApiAuthSplatRoute: ApiAuthSplatRoute,
+  ApiNewsfeedIngestRoute: ApiNewsfeedIngestRoute,
   ApiStripeWebhookRoute: ApiStripeWebhookRoute,
 }
 export const routeTree = rootRouteImport

@@ -95,4 +95,23 @@ describe("handleStripeEvent", () => {
     const invoices = (await pg.query("select stripe_invoice_id, product_slug from payments where stripe_invoice_id is not null")).rows;
     assert.deepEqual(invoices, [{ stripe_invoice_id: "in_2", product_slug: "cover-small-gb" }]);
   });
+
+  it("marks async failures and full refunds, and never revives a refunded payment", async () => {
+    const sql = toSql();
+    await handleStripeEvent(sql, event("evt_7", "checkout.session.completed", session({ id: "cs_3", payment_status: "unpaid", payment_intent: "pi_3" })));
+    await handleStripeEvent(sql, event("evt_8", "checkout.session.async_payment_failed", { id: "cs_3" }));
+    assert.deepEqual((await pg.query("select status from payments where stripe_session_id='cs_3'")).rows, [{ status: "failed" }]);
+
+    await handleStripeEvent(sql, event("evt_9", "charge.refunded", { payment_intent: "pi_1", refunded: false }));
+    assert.deepEqual((await pg.query("select status from payments where stripe_session_id='cs_1'")).rows, [{ status: "paid" }]);
+    await handleStripeEvent(sql, event("evt_10", "charge.refunded", { payment_intent: "pi_1", refunded: true }));
+    await handleStripeEvent(sql, event("evt_11", "checkout.session.completed", session()));
+    assert.deepEqual((await pg.query("select status from payments where stripe_session_id='cs_1'")).rows, [{ status: "refunded" }]);
+  });
+
+  it("migration 0003 can be applied twice without error", async () => {
+    const text = await readFile(new URL("../../migrations/0003_payments.sql", import.meta.url), "utf8");
+    await pg.exec(text);
+    await pg.exec(text);
+  });
 });
