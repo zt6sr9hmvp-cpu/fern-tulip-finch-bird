@@ -2,12 +2,14 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { ProductIndex } from "@/components/product-index";
 import { Button } from "@/components/ui/button";
+import { formatMoney, openingTier } from "@/lib/products";
 
 export const Route = createFileRoute("/")({
   component: Home,
 });
 
 const LAW = ["formulaw", "grove", "lawyer-in-pocket", "mutual-nda", "letter-before-action", "witness-note", "director-duties"];
+const sole = openingTier("sole", "GB");
 const FINANCE = ["late-payment", "term-sheet", "share-options", "settlement-range"];
 
 function Home() {
@@ -27,9 +29,9 @@ function Home() {
         </div>
         <div className="max-w-md">
           <p className="text-base text-muted">
-            The opening is £0, on one current legal issue. We approach the business, or the business
-            approaches us. Size sets the fee only after the work is proved. Until then the private
-            desk is covered.
+            Open a matter on one current legal issue. We approach the business, or the business
+            approaches us. The opening fee is set by the size of the business and paid by card. An
+            account is needed to open a matter.
           </p>
           {note ? <p className="mt-4 text-sm text-accent">{note}</p> : null}
         </div>
@@ -38,14 +40,16 @@ function Home() {
       <section className="flex flex-col gap-6 border border-line bg-elevated p-6 sm:flex-row sm:items-end sm:justify-between sm:p-8">
         <div>
           <p className="text-xs font-medium tracking-widest text-accent">THE OPENING</p>
-          <h2 className="mt-3 font-display text-4xl">£0</h2>
+          <h2 className="mt-3 font-display text-4xl">
+            From {sole ? formatMoney(sole.amount, sole.currency) : ""}
+          </h2>
           <p className="mt-3 max-w-lg text-sm text-muted">
-            Sole, small, mid, or large. The band is recorded now. The price of continuing cover waits
-            until this issue has been held.
+            Sole, small, mid, or large. The fee follows the size and the country, UK or US, and is shown
+            before you pay. Continuing cover is optional and monthly.
           </p>
         </div>
         <Button asChild size="lg">
-          <Link to="/cover">Take the issue</Link>
+          <Link to="/matters/new">Open a matter</Link>
         </Button>
       </section>
 
