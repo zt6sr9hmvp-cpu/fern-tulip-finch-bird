@@ -1,0 +1,1476 @@
+[
+  {
+    "country": "United States",
+    "rank": 1,
+    "firm": "Kirkland & Ellis",
+    "slug": "kirkland-ellis",
+    "hq": "Chicago, IL, USA",
+    "revenue_or_headcount": "USD 10.556bn gross revenue (FY2025, +19.93%)",
+    "ranking_basis": "Am Law 100 2026 (The American Lawyer, published 14 Apr 2026), gross revenue for FY2025",
+    "ranking_source_url": "https://abovethelaw.com/2026/04/the-2026-am-law-100-is-out-and-surprise-the-rich-law-firms-got-richer/",
+    "website": "https://www.kirkland.com",
+    "key_practices": [
+      "Private equity",
+      "M&A",
+      "Debt finance",
+      "Restructuring",
+      "Litigation",
+      "Investment funds"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "United States",
+    "rank": 2,
+    "firm": "Latham & Watkins",
+    "slug": "latham-watkins",
+    "hq": "Los Angeles, CA, USA (firm describes itself as having no headquarters)",
+    "revenue_or_headcount": "USD 8.300bn gross revenue (FY2025, +18.57%)",
+    "ranking_basis": "Am Law 100 2026 (The American Lawyer, published 14 Apr 2026), gross revenue for FY2025",
+    "ranking_source_url": "https://abovethelaw.com/2026/04/the-2026-am-law-100-is-out-and-surprise-the-rich-law-firms-got-richer/",
+    "website": "https://www.lw.com",
+    "key_practices": [
+      "M&A",
+      "Capital markets",
+      "Finance",
+      "Litigation",
+      "Private equity",
+      "Investment funds"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "United States",
+    "rank": 3,
+    "firm": "DLA Piper",
+    "slug": "dla-piper",
+    "hq": "London, UK (global office; Am Law ranks DLA Piper among US firms)",
+    "revenue_or_headcount": "USD 4.583bn gross revenue (FY2025, +8.10%)",
+    "ranking_basis": "Am Law 100 2026 (The American Lawyer, published 14 Apr 2026), gross revenue for FY2025",
+    "ranking_source_url": "https://abovethelaw.com/2026/04/the-2026-am-law-100-is-out-and-surprise-the-rich-law-firms-got-richer/",
+    "website": "https://www.dlapiper.com",
+    "key_practices": [
+      "Corporate",
+      "Finance",
+      "Litigation and arbitration",
+      "Real estate",
+      "Intellectual property",
+      "Regulatory"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "United States",
+    "rank": 4,
+    "firm": "Gibson, Dunn & Crutcher",
+    "slug": "gibson-dunn",
+    "hq": "Los Angeles, CA, USA",
+    "revenue_or_headcount": "USD 4.211bn gross revenue (FY2025, +18.37%)",
+    "ranking_basis": "Am Law 100 2026 (The American Lawyer, published 14 Apr 2026), gross revenue for FY2025",
+    "ranking_source_url": "https://abovethelaw.com/2026/04/the-2026-am-law-100-is-out-and-surprise-the-rich-law-firms-got-richer/",
+    "website": "https://www.gibsondunn.com",
+    "key_practices": [
+      "Litigation",
+      "M&A",
+      "Private equity",
+      "Private funds",
+      "Real estate",
+      "Regulatory"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "United States",
+    "rank": 5,
+    "firm": "Skadden, Arps, Slate, Meagher & Flom",
+    "slug": "skadden",
+    "hq": "New York, NY, USA",
+    "revenue_or_headcount": "USD 4.073bn gross revenue (FY2025, +11.00%)",
+    "ranking_basis": "Am Law 100 2026 (The American Lawyer, published 14 Apr 2026), gross revenue for FY2025",
+    "ranking_source_url": "https://abovethelaw.com/2026/04/the-2026-am-law-100-is-out-and-surprise-the-rich-law-firms-got-richer/",
+    "website": "https://www.skadden.com",
+    "key_practices": [
+      "M&A",
+      "Litigation",
+      "Capital markets",
+      "Restructuring",
+      "Tax",
+      "Banking"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "United States",
+    "rank": 6,
+    "firm": "Sidley Austin",
+    "slug": "sidley-austin",
+    "hq": "Chicago, IL, USA",
+    "revenue_or_headcount": "USD 3.738bn gross revenue (FY2025, +8.68%)",
+    "ranking_basis": "Am Law 100 2026 (The American Lawyer, published 14 Apr 2026), gross revenue for FY2025",
+    "ranking_source_url": "https://abovethelaw.com/2026/04/the-2026-am-law-100-is-out-and-surprise-the-rich-law-firms-got-richer/",
+    "website": "https://www.sidley.com",
+    "key_practices": [
+      "Corporate",
+      "Litigation",
+      "Regulatory",
+      "Investment funds",
+      "Life sciences"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "United States",
+    "rank": 7,
+    "firm": "Ropes & Gray",
+    "slug": "ropes-gray",
+    "hq": "Boston, MA, USA",
+    "revenue_or_headcount": "USD 3.737bn gross revenue (FY2025, +9.39%)",
+    "ranking_basis": "Am Law 100 2026 (The American Lawyer, published 14 Apr 2026), gross revenue for FY2025",
+    "ranking_source_url": "https://abovethelaw.com/2026/04/the-2026-am-law-100-is-out-and-surprise-the-rich-law-firms-got-richer/",
+    "website": "https://www.ropesgray.com",
+    "key_practices": [
+      "Private equity",
+      "Asset management",
+      "Healthcare and life sciences",
+      "Litigation"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "United States",
+    "rank": 8,
+    "firm": "Baker McKenzie",
+    "slug": "baker-mckenzie",
+    "hq": "Chicago, IL, USA",
+    "revenue_or_headcount": "USD 3.640bn gross revenue (FY2025, +7.24%)",
+    "ranking_basis": "Am Law 100 2026 (The American Lawyer, published 14 Apr 2026), gross revenue for FY2025",
+    "ranking_source_url": "https://abovethelaw.com/2026/04/the-2026-am-law-100-is-out-and-surprise-the-rich-law-firms-got-richer/",
+    "website": "https://www.bakermckenzie.com",
+    "key_practices": [
+      "Cross-border M&A",
+      "Tax",
+      "Employment",
+      "Dispute resolution",
+      "Trade and competition"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "United States",
+    "rank": 9,
+    "firm": "White & Case",
+    "slug": "white-case",
+    "hq": "New York, NY, USA",
+    "revenue_or_headcount": "USD 3.594bn gross revenue (FY2025, +8.36%)",
+    "ranking_basis": "Am Law 100 2026 (The American Lawyer, published 14 Apr 2026), gross revenue for FY2025",
+    "ranking_source_url": "https://abovethelaw.com/2026/04/the-2026-am-law-100-is-out-and-surprise-the-rich-law-firms-got-richer/",
+    "website": "https://www.whitecase.com",
+    "key_practices": [
+      "M&A",
+      "Capital markets",
+      "Project finance",
+      "International arbitration"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "United States",
+    "rank": 10,
+    "firm": "Simpson Thacher & Bartlett",
+    "slug": "simpson-thacher",
+    "hq": "New York, NY, USA",
+    "revenue_or_headcount": "USD 3.553bn gross revenue (FY2025, +22.66%)",
+    "ranking_basis": "Am Law 100 2026 (The American Lawyer, published 14 Apr 2026), gross revenue for FY2025",
+    "ranking_source_url": "https://abovethelaw.com/2026/04/the-2026-am-law-100-is-out-and-surprise-the-rich-law-firms-got-richer/",
+    "website": "https://www.stblaw.com",
+    "key_practices": [
+      "M&A",
+      "Private equity",
+      "Capital markets",
+      "Litigation",
+      "Investment funds"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "United Kingdom",
+    "rank": 1,
+    "firm": "Allen Overy Shearman Sterling (A&O Shearman)",
+    "slug": "ao-shearman",
+    "hq": "London, UK",
+    "revenue_or_headcount": "GBP 2.8bn revenue (FY to 30 Apr 2026; USD 3.7bn, flat in USD)",
+    "ranking_basis": "Law Gazette Top-50 financial results table 2026 (live; 2025/26 results, read 7 Dec 2026), revenue",
+    "ranking_source_url": "https://www.lawgazette.co.uk/news/top-50-financial-results-table-2026-updated-live/5127221.article",
+    "website": "https://www.aoshearman.com",
+    "key_practices": [
+      "M&A",
+      "Banking and finance",
+      "Capital markets",
+      "Litigation",
+      "Regulatory",
+      "Legal AI products"
+    ],
+    "last_checked": "2026-12-07",
+    "magic_circle": true
+  },
+  {
+    "country": "United Kingdom",
+    "rank": 2,
+    "firm": "Clifford Chance",
+    "slug": "clifford-chance",
+    "hq": "London, UK",
+    "revenue_or_headcount": "GBP 2.6bn revenue (FY to 30 Apr 2026, +9%)",
+    "ranking_basis": "Law Gazette Top-50 financial results table 2026 (live; 2025/26 results, read 7 Dec 2026), revenue",
+    "ranking_source_url": "https://www.lawgazette.co.uk/news/top-50-financial-results-table-2026-updated-live/5127221.article",
+    "website": "https://www.cliffordchance.com",
+    "key_practices": [
+      "Banking and finance",
+      "M&A",
+      "Capital markets",
+      "Litigation and arbitration",
+      "Private capital"
+    ],
+    "last_checked": "2026-12-07",
+    "magic_circle": true
+  },
+  {
+    "country": "United Kingdom",
+    "rank": 3,
+    "firm": "Linklaters",
+    "slug": "linklaters",
+    "hq": "London, UK",
+    "revenue_or_headcount": "GBP 2.47bn revenue (FY to 30 Apr 2026, +6.8%)",
+    "ranking_basis": "Law Gazette Top-50 financial results table 2026 (live; 2025/26 results, read 7 Dec 2026), revenue",
+    "ranking_source_url": "https://www.lawgazette.co.uk/news/top-50-financial-results-table-2026-updated-live/5127221.article",
+    "website": "https://www.linklaters.com",
+    "key_practices": [
+      "Corporate and M&A",
+      "Banking",
+      "Capital markets",
+      "Litigation and arbitration",
+      "Projects and energy"
+    ],
+    "last_checked": "2026-12-07",
+    "magic_circle": true
+  },
+  {
+    "country": "United Kingdom",
+    "rank": 4,
+    "firm": "Freshfields (Freshfields Bruckhaus Deringer)",
+    "slug": "freshfields",
+    "hq": "London, UK",
+    "revenue_or_headcount": "GBP 2.248bn turnover (year to 30 Apr 2025, latest filed accounts; FY2026 accounts due 31 Jan 2027)",
+    "ranking_basis": "Law Gazette Top-50 financial results table 2026 (live; 2025/26 results, read 7 Dec 2026), revenue; Freshfields is absent from the Gazette table, figure is from its filed accounts (year to 30 Apr 2025)",
+    "ranking_source_url": "https://theaccounts.uk/company/OC334789/freshfields-llp/",
+    "website": "https://www.freshfields.com",
+    "key_practices": [
+      "M&A",
+      "Private capital",
+      "Antitrust and competition",
+      "Disputes",
+      "Finance"
+    ],
+    "last_checked": "2026-12-07",
+    "magic_circle": true
+  },
+  {
+    "country": "United Kingdom",
+    "rank": 5,
+    "firm": "Herbert Smith Freehills Kramer",
+    "slug": "hsf-kramer",
+    "hq": "London, UK (and Sydney, Australia)",
+    "revenue_or_headcount": "GBP 1.8bn revenue (FY to 30 Apr 2026, first merged year)",
+    "ranking_basis": "Law Gazette Top-50 financial results table 2026 (live; 2025/26 results, read 7 Dec 2026), revenue",
+    "ranking_source_url": "https://www.lawgazette.co.uk/news/top-50-financial-results-table-2026-updated-live/5127221.article",
+    "website": "https://www.hsfkramer.com",
+    "key_practices": [
+      "Disputes",
+      "Corporate",
+      "Energy and infrastructure",
+      "Finance"
+    ],
+    "last_checked": "2026-12-07",
+    "magic_circle": false
+  },
+  {
+    "country": "United Kingdom",
+    "rank": 6,
+    "firm": "Ashurst (Ashurst Perkins Coie from June 2026)",
+    "slug": "ashurst",
+    "hq": "London, UK",
+    "revenue_or_headcount": "GBP 1.152bn revenue (FY to 30 Apr 2026, +11%; last year before combination with Perkins Coie)",
+    "ranking_basis": "Law Gazette Top-50 financial results table 2026 (live; 2025/26 results, read 7 Dec 2026), revenue",
+    "ranking_source_url": "https://www.lawgazette.co.uk/news/top-50-financial-results-table-2026-updated-live/5127221.article",
+    "website": "https://www.ashurstperkinscoie.com",
+    "key_practices": [
+      "Corporate",
+      "Finance",
+      "Projects and energy",
+      "Disputes"
+    ],
+    "last_checked": "2026-12-07",
+    "magic_circle": false
+  },
+  {
+    "country": "United Kingdom",
+    "rank": 7,
+    "firm": "Clyde & Co",
+    "slug": "clyde-co",
+    "hq": "London, UK",
+    "revenue_or_headcount": "GBP 857m revenue (FY to 30 Apr 2026, +2%)",
+    "ranking_basis": "Law Gazette Top-50 financial results table 2026 (live; 2025/26 results, read 7 Dec 2026), revenue",
+    "ranking_source_url": "https://www.lawgazette.co.uk/news/top-50-financial-results-table-2026-updated-live/5127221.article",
+    "website": "https://www.clydeco.com",
+    "key_practices": [
+      "Insurance and reinsurance",
+      "Aviation",
+      "Shipping",
+      "Trade",
+      "Professional liability"
+    ],
+    "last_checked": "2026-12-07",
+    "magic_circle": false
+  },
+  {
+    "country": "United Kingdom",
+    "rank": 8,
+    "firm": "CMS",
+    "slug": "cms",
+    "hq": "London, UK (CMS UK LLP; CMS operates as an international organisation)",
+    "revenue_or_headcount": "GBP 839m revenue (UK LLP, year to 31 Dec 2025, +7.7%)",
+    "ranking_basis": "Law Gazette Top-50 financial results table 2026 (live; 2025/26 results, read 7 Dec 2026), revenue",
+    "ranking_source_url": "https://www.lawgazette.co.uk/news/top-50-financial-results-table-2026-updated-live/5127221.article",
+    "website": "https://cms.law",
+    "key_practices": [
+      "Corporate",
+      "Real estate",
+      "Tax",
+      "Employment",
+      "Technology"
+    ],
+    "last_checked": "2026-12-07",
+    "magic_circle": false
+  },
+  {
+    "country": "United Kingdom",
+    "rank": 9,
+    "firm": "Eversheds Sutherland",
+    "slug": "eversheds-sutherland",
+    "hq": "London, UK",
+    "revenue_or_headcount": "GBP 827.1m revenue (FY to 30 Apr 2026, +8%)",
+    "ranking_basis": "Law Gazette Top-50 financial results table 2026 (live; 2025/26 results, read 7 Dec 2026), revenue",
+    "ranking_source_url": "https://www.lawgazette.co.uk/news/top-50-financial-results-table-2026-updated-live/5127221.article",
+    "website": "https://www.eversheds-sutherland.com",
+    "key_practices": [
+      "Corporate",
+      "Litigation",
+      "Real estate",
+      "Employment",
+      "Financial services"
+    ],
+    "last_checked": "2026-12-07",
+    "magic_circle": false
+  },
+  {
+    "country": "United Kingdom",
+    "rank": 10,
+    "firm": "Slaughter and May",
+    "slug": "slaughter-and-may",
+    "hq": "London, UK",
+    "revenue_or_headcount": "Not published (firm does not publish results); press estimate c. GBP 650m, unverified",
+    "ranking_basis": "Included for Magic Circle coverage; Slaughter and May does not publish figures, so its rank by revenue is unverified (would likely sit outside a pure top 10 by revenue)",
+    "ranking_source_url": "https://www.lawfuel.com/the-largest-uk-law-firms-2026/",
+    "website": "https://www.slaughterandmay.com",
+    "key_practices": [
+      "M&A",
+      "Corporate",
+      "Competition",
+      "Financing",
+      "Tax",
+      "Dispute resolution"
+    ],
+    "last_checked": "2026-12-07",
+    "magic_circle": true
+  },
+  {
+    "country": "Canada",
+    "rank": 1,
+    "firm": "Borden Ladner Gervais (BLG)",
+    "slug": "blg",
+    "hq": "Toronto, ON, Canada",
+    "revenue_or_headcount": "877 lawyers (Lexpert)",
+    "ranking_basis": "Lexpert 'Largest Firms' in Canada, total lawyers (edition year not stated on page; read 7 Dec 2026)",
+    "ranking_source_url": "https://www.lexpert.ca/canadas-largest-law-firms",
+    "website": "https://www.blg.com",
+    "key_practices": [
+      "Corporate",
+      "Litigation",
+      "Banking",
+      "Real estate",
+      "Labour and employment"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Canada",
+    "rank": 2,
+    "firm": "Fasken",
+    "slug": "fasken",
+    "hq": "Toronto, ON and Montreal, QC, Canada",
+    "revenue_or_headcount": "863 lawyers (Lexpert)",
+    "ranking_basis": "Lexpert 'Largest Firms' in Canada, total lawyers (edition year not stated on page; read 7 Dec 2026)",
+    "ranking_source_url": "https://www.lexpert.ca/canadas-largest-law-firms",
+    "website": "https://www.fasken.com",
+    "key_practices": [
+      "Mining",
+      "Corporate and M&A",
+      "Litigation",
+      "Energy",
+      "Tax"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Canada",
+    "rank": 3,
+    "firm": "McCarthy Tetrault",
+    "slug": "mccarthy-tetrault",
+    "hq": "Toronto, ON, Canada",
+    "revenue_or_headcount": "828 lawyers (Lexpert)",
+    "ranking_basis": "Lexpert 'Largest Firms' in Canada, total lawyers (edition year not stated on page; read 7 Dec 2026)",
+    "ranking_source_url": "https://www.lexpert.ca/canadas-largest-law-firms",
+    "website": "https://www.mccarthy.ca",
+    "key_practices": [
+      "M&A",
+      "Litigation",
+      "Tax",
+      "Real estate",
+      "Labour and employment"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Canada",
+    "rank": 4,
+    "firm": "Gowling WLG",
+    "slug": "gowling-wlg",
+    "hq": "Toronto, ON and Ottawa, ON, Canada",
+    "revenue_or_headcount": "792 lawyers (Lexpert)",
+    "ranking_basis": "Lexpert 'Largest Firms' in Canada, total lawyers (edition year not stated on page; read 7 Dec 2026)",
+    "ranking_source_url": "https://www.lexpert.ca/canadas-largest-law-firms",
+    "website": "https://gowlingwlg.com",
+    "key_practices": [
+      "Intellectual property",
+      "Corporate",
+      "Litigation",
+      "Real estate"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Canada",
+    "rank": 5,
+    "firm": "Blake, Cassels & Graydon (Blakes)",
+    "slug": "blakes",
+    "hq": "Toronto, ON, Canada",
+    "revenue_or_headcount": "680 lawyers (Lexpert)",
+    "ranking_basis": "Lexpert 'Largest Firms' in Canada, total lawyers (edition year not stated on page; read 7 Dec 2026)",
+    "ranking_source_url": "https://www.lexpert.ca/canadas-largest-law-firms",
+    "website": "https://www.blakes.com",
+    "key_practices": [
+      "M&A",
+      "Private equity",
+      "Litigation",
+      "Tax",
+      "Competition"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Canada",
+    "rank": 6,
+    "firm": "Osler, Hoskin & Harcourt",
+    "slug": "osler",
+    "hq": "Toronto, ON, Canada",
+    "revenue_or_headcount": "617 lawyers (Lexpert)",
+    "ranking_basis": "Lexpert 'Largest Firms' in Canada, total lawyers (edition year not stated on page; read 7 Dec 2026)",
+    "ranking_source_url": "https://www.lexpert.ca/canadas-largest-law-firms",
+    "website": "https://www.osler.com",
+    "key_practices": [
+      "M&A",
+      "Tax",
+      "Litigation",
+      "Employment",
+      "Regulatory"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Canada",
+    "rank": 7,
+    "firm": "Norton Rose Fulbright Canada",
+    "slug": "nrf-canada",
+    "hq": "Toronto, ON, Canada",
+    "revenue_or_headcount": "613 lawyers (Lexpert)",
+    "ranking_basis": "Lexpert 'Largest Firms' in Canada, total lawyers (edition year not stated on page; read 7 Dec 2026)",
+    "ranking_source_url": "https://www.lexpert.ca/canadas-largest-law-firms",
+    "website": "https://www.nortonrosefulbright.com/en-ca",
+    "key_practices": [
+      "Banking",
+      "Energy",
+      "Litigation",
+      "Insurance"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Canada",
+    "rank": 8,
+    "firm": "Dentons Canada",
+    "slug": "dentons-canada",
+    "hq": "Toronto, ON, Canada",
+    "revenue_or_headcount": "575 lawyers (Lexpert)",
+    "ranking_basis": "Lexpert 'Largest Firms' in Canada, total lawyers (edition year not stated on page; read 7 Dec 2026)",
+    "ranking_source_url": "https://www.lexpert.ca/canadas-largest-law-firms",
+    "website": "https://www.dentons.com/en/global-presence/canada",
+    "key_practices": [
+      "Corporate",
+      "Litigation",
+      "Real estate",
+      "Insolvency"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Canada",
+    "rank": 9,
+    "firm": "Stikeman Elliott",
+    "slug": "stikeman-elliott",
+    "hq": "Toronto, ON and Montreal, QC, Canada",
+    "revenue_or_headcount": "562 lawyers (Lexpert)",
+    "ranking_basis": "Lexpert 'Largest Firms' in Canada, total lawyers (edition year not stated on page; read 7 Dec 2026)",
+    "ranking_source_url": "https://www.lexpert.ca/canadas-largest-law-firms",
+    "website": "https://www.stikeman.com",
+    "key_practices": [
+      "M&A",
+      "Securities",
+      "Tax",
+      "Litigation"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Canada",
+    "rank": 10,
+    "firm": "Miller Thomson",
+    "slug": "miller-thomson",
+    "hq": "Toronto, ON, Canada",
+    "revenue_or_headcount": "514 lawyers (Lexpert)",
+    "ranking_basis": "Lexpert 'Largest Firms' in Canada, total lawyers (edition year not stated on page; read 7 Dec 2026)",
+    "ranking_source_url": "https://www.lexpert.ca/canadas-largest-law-firms",
+    "website": "https://www.millerthomson.com",
+    "key_practices": [
+      "Corporate",
+      "Litigation",
+      "Insolvency",
+      "Real estate",
+      "Labour and employment"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Australia",
+    "rank": 1,
+    "firm": "HWL Ebsworth Lawyers",
+    "slug": "hwl-ebsworth",
+    "hq": "Sydney, NSW, Australia",
+    "revenue_or_headcount": "280 partners (AFR H1 2026)",
+    "ranking_basis": "AFR Law Partnership Survey, first half 2026 (partner numbers), as tabulated by Point Blank (5 Jul 2026), partnership size",
+    "ranking_source_url": "https://www.pointblank.law/p/the-firms-with-the-best-and-worst-odds-of-making-partner-in-2026",
+    "website": "https://hwlebsworth.com.au",
+    "key_practices": [
+      "Insurance",
+      "Government",
+      "Commercial litigation",
+      "Property"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Australia",
+    "rank": 2,
+    "firm": "MinterEllison",
+    "slug": "minterellison",
+    "hq": "Sydney, NSW, Australia",
+    "revenue_or_headcount": "239 partners (AFR H1 2026)",
+    "ranking_basis": "AFR Law Partnership Survey, first half 2026 (partner numbers), as tabulated by Point Blank (5 Jul 2026), partnership size",
+    "ranking_source_url": "https://www.pointblank.law/p/the-firms-with-the-best-and-worst-odds-of-making-partner-in-2026",
+    "website": "https://www.minterellison.com",
+    "key_practices": [
+      "Corporate",
+      "Government",
+      "Disputes",
+      "Real estate",
+      "Financial services"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Australia",
+    "rank": 3,
+    "firm": "Ashurst Perkins Coie (Australia)",
+    "slug": "ashurst-perkins-coie-australia",
+    "hq": "Sydney, NSW, Australia (global: London)",
+    "revenue_or_headcount": "196 partners (AFR H1 2026)",
+    "ranking_basis": "AFR Law Partnership Survey, first half 2026 (partner numbers), as tabulated by Point Blank (5 Jul 2026), partnership size",
+    "ranking_source_url": "https://www.pointblank.law/p/the-firms-with-the-best-and-worst-odds-of-making-partner-in-2026",
+    "website": "https://www.ashurstperkinscoie.com",
+    "key_practices": [
+      "Corporate",
+      "Projects",
+      "Finance",
+      "Disputes"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Australia",
+    "rank": 4,
+    "firm": "Mallesons (formerly King & Wood Mallesons, Australia)",
+    "slug": "mallesons",
+    "hq": "Sydney, NSW, Australia",
+    "revenue_or_headcount": "192 partners (AFR H1 2026)",
+    "ranking_basis": "AFR Law Partnership Survey, first half 2026 (partner numbers), as tabulated by Point Blank (5 Jul 2026), partnership size",
+    "ranking_source_url": "https://www.pointblank.law/p/the-firms-with-the-best-and-worst-odds-of-making-partner-in-2026",
+    "website": "https://www.mallesons.com/au/en/home.html",
+    "key_practices": [
+      "Banking and finance",
+      "M&A",
+      "Disputes",
+      "Projects"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Australia",
+    "rank": 5,
+    "firm": "Mills Oakley",
+    "slug": "mills-oakley",
+    "hq": "Melbourne, VIC, Australia",
+    "revenue_or_headcount": "191 partners (AFR H1 2026)",
+    "ranking_basis": "AFR Law Partnership Survey, first half 2026 (partner numbers), as tabulated by Point Blank (5 Jul 2026), partnership size",
+    "ranking_source_url": "https://www.pointblank.law/p/the-firms-with-the-best-and-worst-odds-of-making-partner-in-2026",
+    "website": "https://www.millsoakley.com.au",
+    "key_practices": [
+      "Insurance",
+      "Property",
+      "Construction",
+      "Litigation"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Australia",
+    "rank": 6,
+    "firm": "Clayton Utz",
+    "slug": "clayton-utz",
+    "hq": "Sydney, NSW, Australia",
+    "revenue_or_headcount": "183 partners (AFR H1 2026)",
+    "ranking_basis": "AFR Law Partnership Survey, first half 2026 (partner numbers), as tabulated by Point Blank (5 Jul 2026), partnership size",
+    "ranking_source_url": "https://www.pointblank.law/p/the-firms-with-the-best-and-worst-odds-of-making-partner-in-2026",
+    "website": "https://www.claytonutz.com",
+    "key_practices": [
+      "Litigation",
+      "Government",
+      "Corporate",
+      "Competition"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Australia",
+    "rank": 7,
+    "firm": "Herbert Smith Freehills Kramer (Australia)",
+    "slug": "hsf-kramer-australia",
+    "hq": "Sydney, NSW, Australia (global: London)",
+    "revenue_or_headcount": "177 partners (AFR H1 2026)",
+    "ranking_basis": "AFR Law Partnership Survey, first half 2026 (partner numbers), as tabulated by Point Blank (5 Jul 2026), partnership size",
+    "ranking_source_url": "https://www.pointblank.law/p/the-firms-with-the-best-and-worst-odds-of-making-partner-in-2026",
+    "website": "https://www.hsfkramer.com",
+    "key_practices": [
+      "Disputes",
+      "M&A",
+      "Resources",
+      "Projects"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Australia",
+    "rank": 8,
+    "firm": "Allens",
+    "slug": "allens",
+    "hq": "Sydney, NSW, Australia",
+    "revenue_or_headcount": "169 partners (AFR H1 2026)",
+    "ranking_basis": "AFR Law Partnership Survey, first half 2026 (partner numbers), as tabulated by Point Blank (5 Jul 2026), partnership size",
+    "ranking_source_url": "https://www.pointblank.law/p/the-firms-with-the-best-and-worst-odds-of-making-partner-in-2026",
+    "website": "https://www.allens.com.au",
+    "key_practices": [
+      "Corporate",
+      "Resources",
+      "Disputes",
+      "Finance"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Australia",
+    "rank": 9,
+    "firm": "Thomsons (formerly Thomson Geer; AI practice Faculti Lawyers)",
+    "slug": "thomsons",
+    "hq": "Adelaide, SA, Australia",
+    "revenue_or_headcount": "160 partners (AFR H1 2026)",
+    "ranking_basis": "AFR Law Partnership Survey, first half 2026 (partner numbers), as tabulated by Point Blank (5 Jul 2026), partnership size",
+    "ranking_source_url": "https://www.pointblank.law/p/the-firms-with-the-best-and-worst-odds-of-making-partner-in-2026",
+    "website": "https://www.thomsons.com.au",
+    "key_practices": [
+      "Insurance",
+      "Corporate",
+      "Property",
+      "Disputes"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Australia",
+    "rank": 10,
+    "firm": "Hall & Wilcox",
+    "slug": "hall-wilcox",
+    "hq": "Melbourne, VIC, Australia",
+    "revenue_or_headcount": "156 partners (AFR H1 2026)",
+    "ranking_basis": "AFR Law Partnership Survey, first half 2026 (partner numbers), as tabulated by Point Blank (5 Jul 2026), partnership size",
+    "ranking_source_url": "https://www.pointblank.law/p/the-firms-with-the-best-and-worst-odds-of-making-partner-in-2026",
+    "website": "https://hallandwilcox.com.au",
+    "key_practices": [
+      "Insurance",
+      "Corporate",
+      "Property",
+      "Employment"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "New Zealand",
+    "rank": 1,
+    "firm": "Russell McVeagh",
+    "slug": "russell-mcveagh",
+    "hq": "Auckland, New Zealand",
+    "revenue_or_headcount": "239 lawyers on register (Find A Lawyer, Dec 2026); 53 equity partners (NBR, 30 Jun 2026)",
+    "ranking_basis": "NZ Law Society register lawyer counts, Find A Lawyer (register checked 30 Nov-2 Dec 2026)",
+    "ranking_source_url": "https://findalawyer.co.nz/research/lawyers-in-new-zealand",
+    "website": "https://www.russellmcveagh.com",
+    "key_practices": [
+      "Corporate and M&A",
+      "Banking and finance",
+      "Litigation",
+      "Competition"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "New Zealand",
+    "rank": 2,
+    "firm": "Chapman Tripp",
+    "slug": "chapman-tripp",
+    "hq": "Auckland, New Zealand",
+    "revenue_or_headcount": "228 lawyers on register (Find A Lawyer, Dec 2026); 41 full equity + 13 lockstep partners (NBR, 30 Jun 2026)",
+    "ranking_basis": "NZ Law Society register lawyer counts, Find A Lawyer (register checked 30 Nov-2 Dec 2026)",
+    "ranking_source_url": "https://findalawyer.co.nz/research/lawyers-in-new-zealand",
+    "website": "https://www.chapmantripp.com",
+    "key_practices": [
+      "Corporate",
+      "Litigation",
+      "Banking",
+      "Public law"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "New Zealand",
+    "rank": 3,
+    "firm": "Duncan Cotterill",
+    "slug": "duncan-cotterill",
+    "hq": "Christchurch, New Zealand",
+    "revenue_or_headcount": "214 lawyers on register (Find A Lawyer, Dec 2026); 51 partners (NBR, 30 Jun 2026)",
+    "ranking_basis": "NZ Law Society register lawyer counts, Find A Lawyer (register checked 30 Nov-2 Dec 2026)",
+    "ranking_source_url": "https://findalawyer.co.nz/research/lawyers-in-new-zealand",
+    "website": "https://duncancotterill.com",
+    "key_practices": [
+      "Corporate",
+      "Property",
+      "Litigation",
+      "Employment"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "New Zealand",
+    "rank": 4,
+    "firm": "MinterEllisonRuddWatts",
+    "slug": "minterellisonruddwatts",
+    "hq": "Auckland, New Zealand",
+    "revenue_or_headcount": "207 lawyers on register (Find A Lawyer, Dec 2026); 49 partners (NBR, 30 Jun 2026)",
+    "ranking_basis": "NZ Law Society register lawyer counts, Find A Lawyer (register checked 30 Nov-2 Dec 2026)",
+    "ranking_source_url": "https://findalawyer.co.nz/research/lawyers-in-new-zealand",
+    "website": "https://www.minterellison.co.nz",
+    "key_practices": [
+      "Corporate",
+      "Banking",
+      "Disputes",
+      "Projects"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "New Zealand",
+    "rank": 5,
+    "firm": "Buddle Findlay",
+    "slug": "buddle-findlay",
+    "hq": "Wellington, New Zealand",
+    "revenue_or_headcount": "204 lawyers on register (Find A Lawyer, Dec 2026); 46 partners (NBR, 30 Jun 2026)",
+    "ranking_basis": "NZ Law Society register lawyer counts, Find A Lawyer (register checked 30 Nov-2 Dec 2026)",
+    "ranking_source_url": "https://findalawyer.co.nz/research/lawyers-in-new-zealand",
+    "website": "https://www.buddlefindlay.com",
+    "key_practices": [
+      "Corporate",
+      "Public law",
+      "Litigation",
+      "Property"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "New Zealand",
+    "rank": 6,
+    "firm": "Simpson Grierson",
+    "slug": "simpson-grierson",
+    "hq": "Auckland, New Zealand",
+    "revenue_or_headcount": "193 lawyers on register (Find A Lawyer, Dec 2026); 44 partners (NBR, 30 Jun 2026)",
+    "ranking_basis": "NZ Law Society register lawyer counts, Find A Lawyer (register checked 30 Nov-2 Dec 2026)",
+    "ranking_source_url": "https://findalawyer.co.nz/research/lawyers-in-new-zealand",
+    "website": "https://www.simpsongrierson.com",
+    "key_practices": [
+      "Corporate",
+      "Infrastructure",
+      "Litigation",
+      "Local government"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "New Zealand",
+    "rank": 7,
+    "firm": "Bell Gully",
+    "slug": "bell-gully",
+    "hq": "Auckland, New Zealand",
+    "revenue_or_headcount": "183 lawyers on register (Find A Lawyer, Dec 2026); 45 partners (NBR, 30 Jun 2026)",
+    "ranking_basis": "NZ Law Society register lawyer counts, Find A Lawyer (register checked 30 Nov-2 Dec 2026)",
+    "ranking_source_url": "https://findalawyer.co.nz/research/lawyers-in-new-zealand",
+    "website": "https://www.bellgully.com",
+    "key_practices": [
+      "Corporate",
+      "Banking",
+      "Litigation",
+      "Tax"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "New Zealand",
+    "rank": 8,
+    "firm": "Dentons Kensington Swan",
+    "slug": "dentons-kensington-swan",
+    "hq": "Auckland, New Zealand",
+    "revenue_or_headcount": "150 lawyers on register (Find A Lawyer, Dec 2026); 38 partners (NBR, 30 Jun 2026)",
+    "ranking_basis": "NZ Law Society register lawyer counts, Find A Lawyer (register checked 30 Nov-2 Dec 2026)",
+    "ranking_source_url": "https://findalawyer.co.nz/research/lawyers-in-new-zealand",
+    "website": "https://www.dentons.com/en/global-presence/new-zealand",
+    "key_practices": [
+      "Corporate",
+      "Banking",
+      "Property",
+      "Litigation"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "New Zealand",
+    "rank": 9,
+    "firm": "Meredith Connell",
+    "slug": "meredith-connell",
+    "hq": "Auckland, New Zealand",
+    "revenue_or_headcount": "135 lawyers on register (Find A Lawyer, Dec 2026)",
+    "ranking_basis": "NZ Law Society register lawyer counts, Find A Lawyer (register checked 30 Nov-2 Dec 2026)",
+    "ranking_source_url": "https://findalawyer.co.nz/research/lawyers-in-new-zealand",
+    "website": "https://www.mc.co.nz",
+    "key_practices": [
+      "Litigation",
+      "Public and regulatory",
+      "Corporate",
+      "Criminal"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "New Zealand",
+    "rank": 10,
+    "firm": "Anderson Lloyd",
+    "slug": "anderson-lloyd",
+    "hq": "Dunedin, New Zealand",
+    "revenue_or_headcount": "122 lawyers on register (Find A Lawyer, Dec 2026)",
+    "ranking_basis": "NZ Law Society register lawyer counts, Find A Lawyer (register checked 30 Nov-2 Dec 2026)",
+    "ranking_source_url": "https://findalawyer.co.nz/research/lawyers-in-new-zealand",
+    "website": "https://www.al.nz",
+    "key_practices": [
+      "Corporate",
+      "Property",
+      "Resources",
+      "Litigation"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Ireland",
+    "rank": 1,
+    "firm": "A&L Goodbody",
+    "slug": "al-goodbody",
+    "hq": "Dublin, Ireland",
+    "revenue_or_headcount": "399 practising solicitors (31 Dec 2025)",
+    "ranking_basis": "Law Society of Ireland 2025 snapshot, top employers of practising solicitors at 31 Dec 2025 (private law firms only; ranks assigned by headcount)",
+    "ranking_source_url": "https://www.lawsociety.ie/about-us/annual-report/2025-snapshot/",
+    "website": "https://www.algoodbody.com",
+    "key_practices": [
+      "Corporate",
+      "Banking",
+      "Litigation",
+      "Funds"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Ireland",
+    "rank": 2,
+    "firm": "Matheson",
+    "slug": "matheson",
+    "hq": "Dublin, Ireland",
+    "revenue_or_headcount": "370 practising solicitors (31 Dec 2025)",
+    "ranking_basis": "Law Society of Ireland 2025 snapshot, top employers of practising solicitors at 31 Dec 2025 (private law firms only; ranks assigned by headcount)",
+    "ranking_source_url": "https://www.lawsociety.ie/about-us/annual-report/2025-snapshot/",
+    "website": "https://www.matheson.com",
+    "key_practices": [
+      "Funds",
+      "Tax",
+      "Corporate",
+      "Litigation"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Ireland",
+    "rank": 3,
+    "firm": "Arthur Cox",
+    "slug": "arthur-cox",
+    "hq": "Dublin, Ireland",
+    "revenue_or_headcount": "344 practising solicitors (31 Dec 2025)",
+    "ranking_basis": "Law Society of Ireland 2025 snapshot, top employers of practising solicitors at 31 Dec 2025 (private law firms only; ranks assigned by headcount)",
+    "ranking_source_url": "https://www.lawsociety.ie/about-us/annual-report/2025-snapshot/",
+    "website": "https://www.arthurcox.com",
+    "key_practices": [
+      "Corporate",
+      "Finance",
+      "Litigation",
+      "Energy"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Ireland",
+    "rank": 4,
+    "firm": "Mason Hayes & Curran",
+    "slug": "mason-hayes-curran",
+    "hq": "Dublin, Ireland",
+    "revenue_or_headcount": "328 practising solicitors (31 Dec 2025)",
+    "ranking_basis": "Law Society of Ireland 2025 snapshot, top employers of practising solicitors at 31 Dec 2025 (private law firms only; ranks assigned by headcount)",
+    "ranking_source_url": "https://www.lawsociety.ie/about-us/annual-report/2025-snapshot/",
+    "website": "https://www.mhc.ie",
+    "key_practices": [
+      "Technology",
+      "Corporate",
+      "Litigation",
+      "Real estate"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Ireland",
+    "rank": 5,
+    "firm": "McCann FitzGerald",
+    "slug": "mccann-fitzgerald",
+    "hq": "Dublin, Ireland",
+    "revenue_or_headcount": "289 practising solicitors (31 Dec 2025)",
+    "ranking_basis": "Law Society of Ireland 2025 snapshot, top employers of practising solicitors at 31 Dec 2025 (private law firms only; ranks assigned by headcount)",
+    "ranking_source_url": "https://www.lawsociety.ie/about-us/annual-report/2025-snapshot/",
+    "website": "https://www.mccannfitzgerald.com",
+    "key_practices": [
+      "Corporate",
+      "Finance",
+      "Litigation",
+      "Tax"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Ireland",
+    "rank": 6,
+    "firm": "William Fry",
+    "slug": "william-fry",
+    "hq": "Dublin, Ireland",
+    "revenue_or_headcount": "220 practising solicitors (31 Dec 2025)",
+    "ranking_basis": "Law Society of Ireland 2025 snapshot, top employers of practising solicitors at 31 Dec 2025 (private law firms only; ranks assigned by headcount)",
+    "ranking_source_url": "https://www.lawsociety.ie/about-us/annual-report/2025-snapshot/",
+    "website": "https://www.williamfry.com",
+    "key_practices": [
+      "Corporate",
+      "Funds",
+      "Tax",
+      "Litigation"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Ireland",
+    "rank": 7,
+    "firm": "Byrne Wallace Shields",
+    "slug": "byrne-wallace-shields",
+    "hq": "Dublin, Ireland",
+    "revenue_or_headcount": "205 practising solicitors (31 Dec 2025)",
+    "ranking_basis": "Law Society of Ireland 2025 snapshot, top employers of practising solicitors at 31 Dec 2025 (private law firms only; ranks assigned by headcount)",
+    "ranking_source_url": "https://www.lawsociety.ie/about-us/annual-report/2025-snapshot/",
+    "website": "https://www.byrnewallaceshields.com",
+    "key_practices": [
+      "Corporate",
+      "Litigation",
+      "Real estate",
+      "Employment"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Ireland",
+    "rank": 8,
+    "firm": "RDJ (Ronán Daly Jermyn)",
+    "slug": "rdj",
+    "hq": "Cork, Ireland",
+    "revenue_or_headcount": "115 practising solicitors (31 Dec 2025)",
+    "ranking_basis": "Law Society of Ireland 2025 snapshot, top employers of practising solicitors at 31 Dec 2025 (private law firms only; ranks assigned by headcount)",
+    "ranking_source_url": "https://www.lawsociety.ie/about-us/annual-report/2025-snapshot/",
+    "website": "https://www.rdj.ie",
+    "key_practices": [
+      "Insurance",
+      "Corporate",
+      "Litigation",
+      "Property"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Ireland",
+    "rank": 9,
+    "firm": "Beauchamps",
+    "slug": "beauchamps",
+    "hq": "Dublin, Ireland",
+    "revenue_or_headcount": "105 practising solicitors (31 Dec 2025)",
+    "ranking_basis": "Law Society of Ireland 2025 snapshot, top employers of practising solicitors at 31 Dec 2025 (private law firms only; ranks assigned by headcount)",
+    "ranking_source_url": "https://www.lawsociety.ie/about-us/annual-report/2025-snapshot/",
+    "website": "https://www.beauchamps.ie",
+    "key_practices": [
+      "Real estate",
+      "Corporate",
+      "Litigation",
+      "Banking"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Ireland",
+    "rank": 10,
+    "firm": "Philip Lee",
+    "slug": "philip-lee",
+    "hq": "Dublin, Ireland",
+    "revenue_or_headcount": "102 practising solicitors (31 Dec 2025)",
+    "ranking_basis": "Law Society of Ireland 2025 snapshot, top employers of practising solicitors at 31 Dec 2025 (private law firms only; ranks assigned by headcount)",
+    "ranking_source_url": "https://www.lawsociety.ie/about-us/annual-report/2025-snapshot/",
+    "website": "https://www.philiplee.ie",
+    "key_practices": [
+      "Energy",
+      "Planning and environment",
+      "Corporate",
+      "Litigation"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "South Africa",
+    "rank": 1,
+    "firm": "Bowmans",
+    "slug": "bowmans",
+    "hq": "Johannesburg, South Africa",
+    "revenue_or_headcount": "c. 650 lawyers (Legal Internationals headcount field)",
+    "ranking_basis": "Legal Internationals South Africa ranking by points (published 7 Dec 2026): half independent research recognitions, half five weighted categories",
+    "ranking_source_url": "https://www.legalinternationals.com/rankings/south-africa",
+    "website": "https://www.bowmanslaw.com",
+    "key_practices": [
+      "Corporate and M&A",
+      "Competition",
+      "Banking",
+      "Dispute resolution"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "South Africa",
+    "rank": 2,
+    "firm": "Webber Wentzel",
+    "slug": "webber-wentzel",
+    "hq": "Johannesburg, South Africa",
+    "revenue_or_headcount": "450 (Legal Internationals headcount field; LegalAlphabet says 540+, unverified)",
+    "ranking_basis": "Legal Internationals South Africa ranking by points (published 7 Dec 2026): half independent research recognitions, half five weighted categories",
+    "ranking_source_url": "https://www.legalinternationals.com/rankings/south-africa",
+    "website": "https://www.webberwentzel.com",
+    "key_practices": [
+      "M&A",
+      "Banking",
+      "Mining",
+      "Dispute resolution"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "South Africa",
+    "rank": 3,
+    "firm": "ENSafrica",
+    "slug": "ensafrica",
+    "hq": "Johannesburg, South Africa",
+    "revenue_or_headcount": "c. 600 lawyers (Legal Internationals headcount field)",
+    "ranking_basis": "Legal Internationals South Africa ranking by points (published 7 Dec 2026): half independent research recognitions, half five weighted categories",
+    "ranking_source_url": "https://www.legalinternationals.com/rankings/south-africa",
+    "website": "https://www.ensafrica.com",
+    "key_practices": [
+      "Tax",
+      "Projects",
+      "Competition",
+      "Corporate"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "South Africa",
+    "rank": 4,
+    "firm": "Cliffe Dekker Hofmeyr (CDH)",
+    "slug": "cdh",
+    "hq": "Johannesburg, South Africa",
+    "revenue_or_headcount": "c. 260 lawyers (Legal Internationals headcount field)",
+    "ranking_basis": "Legal Internationals South Africa ranking by points (published 7 Dec 2026): half independent research recognitions, half five weighted categories",
+    "ranking_source_url": "https://www.legalinternationals.com/rankings/south-africa",
+    "website": "https://www.cliffedekkerhofmeyr.com",
+    "key_practices": [
+      "Corporate",
+      "Real estate",
+      "Employment",
+      "Tax"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "South Africa",
+    "rank": 5,
+    "firm": "Werksmans Attorneys",
+    "slug": "werksmans",
+    "hq": "Johannesburg, South Africa",
+    "revenue_or_headcount": "200+ lawyers (Legal Internationals headcount field)",
+    "ranking_basis": "Legal Internationals South Africa ranking by points (published 7 Dec 2026): half independent research recognitions, half five weighted categories",
+    "ranking_source_url": "https://www.legalinternationals.com/rankings/south-africa",
+    "website": "https://www.werksmans.com",
+    "key_practices": [
+      "Dispute resolution",
+      "Corporate",
+      "Tax",
+      "Insolvency"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "South Africa",
+    "rank": 6,
+    "firm": "Baker McKenzie Johannesburg",
+    "slug": "baker-mckenzie-johannesburg",
+    "hq": "Johannesburg office (global: Chicago, US)",
+    "revenue_or_headcount": "South Africa office headcount n/a (Legal Internationals shows global 6,000)",
+    "ranking_basis": "Legal Internationals South Africa ranking by points (published 7 Dec 2026): half independent research recognitions, half five weighted categories",
+    "ranking_source_url": "https://www.legalinternationals.com/rankings/south-africa",
+    "website": "https://www.bakermckenzie.com/en/locations/emea/south-africa/johannesburg",
+    "key_practices": [
+      "Corporate",
+      "Mining",
+      "Energy",
+      "Tax"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "South Africa",
+    "rank": 7,
+    "firm": "Herbert Smith Freehills Kramer (South Africa)",
+    "slug": "hsf-kramer-south-africa",
+    "hq": "Johannesburg office (global: London)",
+    "revenue_or_headcount": "n/a",
+    "ranking_basis": "Legal Internationals South Africa ranking by points (published 7 Dec 2026): half independent research recognitions, half five weighted categories",
+    "ranking_source_url": "https://www.legalinternationals.com/rankings/south-africa",
+    "website": "https://www.hsfkramer.com",
+    "key_practices": [
+      "Corporate",
+      "Projects",
+      "Disputes"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "South Africa",
+    "rank": 8,
+    "firm": "White & Case (South Africa)",
+    "slug": "white-case-south-africa",
+    "hq": "Johannesburg office (global: New York)",
+    "revenue_or_headcount": "n/a",
+    "ranking_basis": "Legal Internationals South Africa ranking by points (published 7 Dec 2026): half independent research recognitions, half five weighted categories",
+    "ranking_source_url": "https://www.legalinternationals.com/rankings/south-africa",
+    "website": "https://www.whitecase.com",
+    "key_practices": [
+      "Projects and energy",
+      "Finance",
+      "M&A"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "South Africa",
+    "rank": 9,
+    "firm": "Fasken (South Africa)",
+    "slug": "fasken-south-africa",
+    "hq": "Johannesburg office (Canadian firm)",
+    "revenue_or_headcount": "n/a",
+    "ranking_basis": "Legal Internationals South Africa ranking by points (published 7 Dec 2026): half independent research recognitions, half five weighted categories",
+    "ranking_source_url": "https://www.legalinternationals.com/rankings/south-africa",
+    "website": "https://www.fasken.com",
+    "key_practices": [
+      "Mining",
+      "Corporate",
+      "Litigation"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "South Africa",
+    "rank": 10,
+    "firm": "Adams & Adams",
+    "slug": "adams-adams",
+    "hq": "Pretoria, South Africa",
+    "revenue_or_headcount": "c. 200 (Legal Internationals headcount field)",
+    "ranking_basis": "Legal Internationals South Africa ranking by points (published 7 Dec 2026): half independent research recognitions, half five weighted categories",
+    "ranking_source_url": "https://www.legalinternationals.com/rankings/south-africa",
+    "website": "https://www.adams.africa",
+    "key_practices": [
+      "Intellectual property",
+      "Litigation",
+      "Commercial"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Singapore",
+    "rank": 1,
+    "firm": "Allen & Gledhill",
+    "slug": "allen-gledhill",
+    "hq": "Singapore",
+    "revenue_or_headcount": "622 lawyers (161 partners, 294 associates), ALB Nov 2026",
+    "ranking_basis": "Asian Legal Business (ALB Asia) November 2026, Singapore firms by total lawyers",
+    "ranking_source_url": "https://www.legalbusinessonline.com/sites/default/files/e-magazines/ALB-ASIA-NOVEMBER-2026/20/",
+    "website": "https://www.allenandgledhill.com",
+    "key_practices": [
+      "Corporate and M&A",
+      "Banking",
+      "Capital markets",
+      "Dispute resolution"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Singapore",
+    "rank": 2,
+    "firm": "Rajah & Tann Singapore",
+    "slug": "rajah-tann",
+    "hq": "Singapore",
+    "revenue_or_headcount": "553 lawyers (172 partners, 215 associates), ALB Nov 2026",
+    "ranking_basis": "Asian Legal Business (ALB Asia) November 2026, Singapore firms by total lawyers",
+    "ranking_source_url": "https://www.legalbusinessonline.com/sites/default/files/e-magazines/ALB-ASIA-NOVEMBER-2026/20/",
+    "website": "https://www.rajahtannasia.com",
+    "key_practices": [
+      "Dispute resolution",
+      "Corporate",
+      "Restructuring",
+      "Competition"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Singapore",
+    "rank": 3,
+    "firm": "Drew & Napier",
+    "slug": "drew-napier",
+    "hq": "Singapore",
+    "revenue_or_headcount": "453 lawyers (146 partners, 153 associates), ALB Nov 2026",
+    "ranking_basis": "Asian Legal Business (ALB Asia) November 2026, Singapore firms by total lawyers",
+    "ranking_source_url": "https://www.legalbusinessonline.com/sites/default/files/e-magazines/ALB-ASIA-NOVEMBER-2026/20/",
+    "website": "https://www.drewnapier.com",
+    "key_practices": [
+      "Litigation",
+      "Corporate",
+      "Intellectual property",
+      "Competition"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Singapore",
+    "rank": 4,
+    "firm": "WongPartnership",
+    "slug": "wongpartnership",
+    "hq": "Singapore",
+    "revenue_or_headcount": "313 lawyers (118 partners, 195 associates), ALB Nov 2026",
+    "ranking_basis": "Asian Legal Business (ALB Asia) November 2026, Singapore firms by total lawyers",
+    "ranking_source_url": "https://www.legalbusinessonline.com/sites/default/files/e-magazines/ALB-ASIA-NOVEMBER-2026/20/",
+    "website": "https://www.wongpartnership.com",
+    "key_practices": [
+      "Corporate",
+      "Litigation and arbitration",
+      "Banking",
+      "Restructuring"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Singapore",
+    "rank": 5,
+    "firm": "Dentons Rodyk & Davidson",
+    "slug": "dentons-rodyk",
+    "hq": "Singapore",
+    "revenue_or_headcount": "181 lawyers (103 partners, 78 associates), ALB Nov 2026",
+    "ranking_basis": "Asian Legal Business (ALB Asia) November 2026, Singapore firms by total lawyers",
+    "ranking_source_url": "https://www.legalbusinessonline.com/sites/default/files/e-magazines/ALB-ASIA-NOVEMBER-2026/20/",
+    "website": "https://www.dentons.com/en/global-presence/asia-pacific/singapore",
+    "key_practices": [
+      "Corporate",
+      "Shipping",
+      "Intellectual property",
+      "Litigation"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Singapore",
+    "rank": 6,
+    "firm": "Shook Lin & Bok",
+    "slug": "shook-lin-bok",
+    "hq": "Singapore",
+    "revenue_or_headcount": "139 lawyers (57 partners, 75 associates), ALB Nov 2026",
+    "ranking_basis": "Asian Legal Business (ALB Asia) November 2026, Singapore firms by total lawyers",
+    "ranking_source_url": "https://www.legalbusinessonline.com/sites/default/files/e-magazines/ALB-ASIA-NOVEMBER-2026/20/",
+    "website": "https://www.shooklin.com",
+    "key_practices": [
+      "Banking",
+      "Corporate",
+      "Dispute resolution"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Singapore",
+    "rank": 7,
+    "firm": "Baker McKenzie Wong & Leow",
+    "slug": "baker-mckenzie-wong-leow",
+    "hq": "Singapore",
+    "revenue_or_headcount": "132 lawyers (54 partners, 78 associates), ALB Nov 2026",
+    "ranking_basis": "Asian Legal Business (ALB Asia) November 2026, Singapore firms by total lawyers",
+    "ranking_source_url": "https://www.legalbusinessonline.com/sites/default/files/e-magazines/ALB-ASIA-NOVEMBER-2026/20/",
+    "website": "https://www.bakermckenzie.com/en/locations/asia-pacific/singapore",
+    "key_practices": [
+      "Corporate",
+      "Tax",
+      "Employment",
+      "Dispute resolution"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Singapore",
+    "rank": 8,
+    "firm": "Clifford Chance (Singapore)",
+    "slug": "clifford-chance-singapore",
+    "hq": "Singapore office (global: London)",
+    "revenue_or_headcount": "106 lawyers (24 partners, 71 associates), ALB Nov 2026",
+    "ranking_basis": "Asian Legal Business (ALB Asia) November 2026, Singapore firms by total lawyers",
+    "ranking_source_url": "https://www.legalbusinessonline.com/sites/default/files/e-magazines/ALB-ASIA-NOVEMBER-2026/20/",
+    "website": "https://www.cliffordchance.com",
+    "key_practices": [
+      "Banking",
+      "Capital markets",
+      "Projects",
+      "Arbitration"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Singapore",
+    "rank": 9,
+    "firm": "Withers KhattarWong",
+    "slug": "withers-khattarwong",
+    "hq": "Singapore",
+    "revenue_or_headcount": "92 lawyers (23 partners, 69 associates), ALB Nov 2026",
+    "ranking_basis": "Asian Legal Business (ALB Asia) November 2026, Singapore firms by total lawyers",
+    "ranking_source_url": "https://www.legalbusinessonline.com/sites/default/files/e-magazines/ALB-ASIA-NOVEMBER-2026/20/",
+    "website": "https://www.withersworldwide.com/en-gb/locations/asia-pacific/singapore",
+    "key_practices": [
+      "Private client",
+      "Corporate",
+      "Litigation"
+    ],
+    "last_checked": "2026-12-07"
+  },
+  {
+    "country": "Singapore",
+    "rank": 10,
+    "firm": "Lee & Lee",
+    "slug": "lee-and-lee",
+    "hq": "Singapore",
+    "revenue_or_headcount": "80 lawyers (43 partners, 33 associates), ALB Nov 2026",
+    "ranking_basis": "Asian Legal Business (ALB Asia) November 2026, Singapore firms by total lawyers",
+    "ranking_source_url": "https://www.legalbusinessonline.com/sites/default/files/e-magazines/ALB-ASIA-NOVEMBER-2026/20/",
+    "website": "https://www.leenlee.com.sg",
+    "key_practices": [
+      "Corporate",
+      "Banking",
+      "Litigation",
+      "Conveyancing"
+    ],
+    "last_checked": "2026-12-07"
+  }
+]

@@ -1,0 +1,74 @@
+---
+firm: "Allen Overy Shearman Sterling (A&O Shearman)"
+slug: ao-shearman
+country: "United Kingdom"
+hq: "London, UK"
+website: https://www.aoshearman.com
+revenue_or_headcount: "GBP 2.8bn revenue (FY to 30 Apr 2026; USD 3.7bn, flat in USD)"
+ranking_source: "Law Gazette Top-50 financial results table 2026 (live; 2025/26 results, read 7 Dec 2026), revenue | https://www.lawgazette.co.uk/news/top-50-financial-results-table-2026-updated-live/5127221.article"
+key_practices:
+  - "M&A"
+  - "Banking and finance"
+  - "Capital markets"
+  - "Litigation"
+  - "Regulatory"
+  - "Legal AI products"
+tags:
+  - law-firm-research
+  - united-kingdom
+  - market-news
+  - magic-circle
+  - full-profile
+profile_status: full
+last_updated: 2026-12-07
+---
+
+# Allen Overy Shearman Sterling (A&O Shearman) (Magic Circle)
+
+**United Kingdom top 10, rank 1.** Ranking basis: Law Gazette Top-50 financial results table 2026 (live; 2025/26 results, read 7 Dec 2026), revenue.
+
+## Overview
+
+- London-based Magic Circle firm, formed by the 2024 combination of Allen & Overy and Shearman & Sterling. Largest UK firm by revenue in the Law Gazette's live 2025/26 results table: GBP 2.8bn ([Law Gazette](https://www.lawgazette.co.uk/news/top-50-financial-results-table-2026-updated-live/5127221.article)).
+
+## Key practices
+
+- M&A
+- Banking and finance
+- Capital markets
+- Litigation
+- Regulatory
+- Legal AI products
+
+## 2026 financials and rankings
+
+- FY to 30 Apr 2026: revenue USD 3.7bn (GBP 2.8bn), flat in USD and down from GBP 2.9bn in sterling; profit before tax USD 1.6bn (GBP 1.2bn), +14%; PEP USD 2.9m (GBP 2.2m), +12% ([A&O Shearman, 16 Jul 2026](https://www.aoshearman.com/en/news/ao-shearman-profits-rise-14-as-firm-sharpens-its-focus)).
+- 33 lawyers promoted to partner and 24 strategic lateral hires in FY26 ([A&O Shearman](https://www.aoshearman.com/en/news/ao-shearman-profits-rise-14-as-firm-sharpens-its-focus)).
+
+## Recent news
+
+- 16 Jul 2026: FY26 results; the firm described itself as 'more profitable, more focused' two years after the merger ([A&O Shearman](https://www.aoshearman.com/en/news/ao-shearman-profits-rise-14-as-firm-sharpens-its-focus)).
+- 5 Nov 2026: announced a USD 1.1bn five-year commitment to lawyer-built, practice-specific AI tools ([A&O Shearman](https://www.aoshearman.com/en/news/ao-shearman-accelerates-ai-strategy-with-a-usd11bn-lawyer-led-commitment)).
+
+## Partner moves
+
+- FY26: 33 partner promotions and 24 strategic lateral hires ([A&O Shearman](https://www.aoshearman.com/en/news/ao-shearman-profits-rise-14-as-firm-sharpens-its-focus)).
+
+## Deals
+
+- FY26 mandates named in the results release include advising Genmab on its USD 8bn acquisition of Merus, Boston Scientific on its proposed USD 15bn acquisition of Penumbra, Texas Instruments on its USD 7.5bn acquisition of Silicon Labs, and JDE Peet's on the EUR 15.7bn recommended offer by Keurig Dr Pepper ([A&O Shearman](https://www.aoshearman.com/en/news/ao-shearman-profits-rise-14-as-firm-sharpens-its-focus)).
+
+## AI adoption
+
+- 5 Nov 2026: USD 1.1bn commitment over five years; every practice to invest at least 3% of its time building specialist AI tools. In September 2026, 96% of partners and 93% of lawyers used its AI tools, with over 558,000 activities on ContractMatrix and Harvey workflow tools; ContractMatrix client uptake up ninefold in 12 months ([A&O Shearman](https://www.aoshearman.com/en/news/ao-shearman-accelerates-ai-strategy-with-a-usd11bn-lawyer-led-commitment)).
+- The firm says it was the first law firm to deploy generative AI enterprise-wide, in 2022, and built ContractMatrix with Microsoft and Harvey in 2023 ([A&O Shearman](https://www.aoshearman.com/en/news/ao-shearman-accelerates-ai-strategy-with-a-usd11bn-lawyer-led-commitment)).
+
+## Sources
+
+- <https://www.lawgazette.co.uk/news/top-50-financial-results-table-2026-updated-live/5127221.article>
+- <https://www.aoshearman.com/en/news/ao-shearman-profits-rise-14-as-firm-sharpens-its-focus>
+- <https://www.aoshearman.com/en/news/ao-shearman-accelerates-ai-strategy-with-a-usd11bn-lawyer-led-commitment>
+
+---
+
+*Market research summary compiled from public sources. Intercity Law is not a law firm, is not regulated, has no affiliation with this firm, and this is not legal advice.*
