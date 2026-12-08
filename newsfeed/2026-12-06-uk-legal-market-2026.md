@@ -10,7 +10,7 @@ tags:
   - whistleblowing
   - market-news
 summary: "Market news only: Macfarlanes named UK Firm of the Year, Addleshaw Goddard's 17% growth, where the Law Gazette's 2026 results table puts the big names, and three new appellate decisions on easements, prescription and whistleblowing dismissals. Information, not advice."
-status: draft
+status: superseded
 ---
 
 "A great lawyer is priceless and a good one is just expensive."
