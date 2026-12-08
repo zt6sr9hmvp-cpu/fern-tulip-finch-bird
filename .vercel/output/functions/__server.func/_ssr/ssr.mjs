@@ -108,7 +108,7 @@ var HEADERS = { TSS_SHELL: "X-TSS_SHELL" };
 * the dev styles URL for route-scoped CSS collection.
 */
 async function getStartManifest(matchedRoutes) {
-	const { tsrStartManifest } = await import("../_tanstack-start-manifest_v-fzK5vZ6d.mjs");
+	const { tsrStartManifest } = await import("../_tanstack-start-manifest_v-BYj23-Xl.mjs");
 	const startManifest = tsrStartManifest();
 	let routes = startManifest.routes;
 	routes[rootRouteId];
@@ -142,7 +142,7 @@ var manifest = {
 	},
 	"44d880232a871616b36fad6ca0bbea7332a21320a6e09f57c552f0b06699ff94": {
 		functionName: "listNews_createServerFn_handler",
-		importer: () => import("./news.functions-BfpIll1N.mjs")
+		importer: () => import("./news.functions-BGgkzqA-.mjs")
 	},
 	"57497808816a9d27d86a09b6819d3fd6b1a82e4475434279e3e42429a9723180": {
 		functionName: "pollGrove_createServerFn_handler",
@@ -154,7 +154,7 @@ var manifest = {
 	},
 	"bfbec92a60869ea1e09c7f95f0839b6952da957ddfb9e9d7e780b3072625bd4f": {
 		functionName: "getNews_createServerFn_handler",
-		importer: () => import("./news.functions-BfpIll1N.mjs")
+		importer: () => import("./news.functions-BGgkzqA-.mjs")
 	}
 };
 async function getServerFnById(id, access) {
@@ -1559,7 +1559,7 @@ var getBaseManifest = getProdBaseManifest;
 var createEarlyHintsForRequest = createEarlyHintsCollector;
 async function loadEntries() {
 	const [routerEntry, startEntry, pluginAdapters] = await Promise.all([
-		import("./router-BBKfvzgm.mjs").then((n) => n.t),
+		import("./router-B_i3zW3n.mjs").then((n) => n.t),
 		import("./start-5Z2QO8AU.mjs"),
 		import("./empty-plugin-adapters-D9UWiqvJ.mjs")
 	]);
