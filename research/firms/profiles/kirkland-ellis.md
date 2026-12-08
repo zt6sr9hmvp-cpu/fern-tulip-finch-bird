@@ -19,7 +19,7 @@ tags:
   - market-news
   - full-profile
 profile_status: full
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Kirkland & Ellis
@@ -58,7 +58,7 @@ last_updated: 2026-12-07
 
 ## Deals
 
-_Empty. Filled by the firm news watch._
+- 7 Dec 2026: Advising Securonix on its agreement to buy OpenText's small, medium and consumer cybersecurity business lines (Webroot, Carbonite, Zix/AppRiver, BrightCloud) for a base price of US$800m; closing expected H1 2027 ([Kirkland & Ellis, 7 Dec 2026](https://www.kirkland.com/news/press-release/2026/12/kirkland-advises-securonix-on-800-m-acquisition-of-small-medium-and-c-cybersecurity-businesses)).
 
 ## AI adoption
 

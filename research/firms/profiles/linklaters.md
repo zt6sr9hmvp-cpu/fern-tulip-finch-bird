@@ -19,7 +19,7 @@ tags:
   - magic-circle
   - full-profile
 profile_status: full
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Linklaters (Magic Circle)
@@ -49,6 +49,7 @@ last_updated: 2026-12-07
 
 ## Partner moves
 
+- 7 Dec 2026: Hiring competition partner Jenine Hulsmann from Weil into its London Antitrust & Foreign Investment group, starting 4 January 2027 (source is an automated Law Week report) ([Law Week, 7 Dec 2026](https://www.law-week.com/linklaters-recruits-competition-partner-jenine-hulsmann-from-weil/)).
 - FY26: 37 new partner elections and 12 lateral partner hires globally, including London banking partners and a head of public international law ([Linklaters](https://www.linklaters.com/about-us/news-and-deals/news/2026/july/linklaters-reports-record-fy26-results)).
 
 ## Deals

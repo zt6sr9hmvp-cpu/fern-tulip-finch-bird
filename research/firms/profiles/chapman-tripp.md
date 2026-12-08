@@ -17,7 +17,7 @@ tags:
   - market-news
   - skeleton
 profile_status: skeleton
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Chapman Tripp
@@ -49,7 +49,7 @@ _Empty. Filled by the firm news watch._
 
 ## Deals
 
-_Empty. Filled by the firm news watch._
+- 8 Dec 2026: Advising Letterboxd, the Auckland-founded film platform, on its agreement to be acquired by The New York Times Company ([Chapman Tripp news, 8 Dec 2026](https://chapmantripp.com/about-us/news/)).
 
 ## AI adoption
 

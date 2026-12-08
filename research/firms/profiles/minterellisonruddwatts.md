@@ -17,7 +17,7 @@ tags:
   - market-news
   - skeleton
 profile_status: skeleton
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # MinterEllisonRuddWatts
@@ -49,7 +49,7 @@ _Empty. Filled by the firm news watch._
 
 ## Deals
 
-_Empty. Filled by the firm news watch._
+- 8 Dec 2026: Advised The New York Times Company on its proposed US$330m acquisition of Letterboxd (35 million members), working with Morgan Lewis and ZwillGen. Letterboxd will keep operating from Auckland as a standalone product ([MinterEllisonRuddWatts, 8 Dec 2026](https://minterellison.co.nz/insights/minterellisonruddwatts-advises-on-the-new-york-times-company-s-acquisition-of-letterboxd)).
 
 ## AI adoption
 

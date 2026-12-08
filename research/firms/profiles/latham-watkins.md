@@ -19,7 +19,7 @@ tags:
   - market-news
   - full-profile
 profile_status: full
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Latham & Watkins
@@ -58,7 +58,9 @@ last_updated: 2026-12-07
 
 ## Deals
 
-_Empty. Filled by the firm news watch._
+- 7 Dec 2026: Advising Bending Spoons on a US$1.3bn PIPE offering ([Law Week, 7 Dec 2026](https://www.law-week.com/latham-and-watkins-advises-bending-spoons-on-us-1-3-billion-pipe-offering/)).
+- 7 Dec 2026: Represented Patria Investments, with Linzor in Chile, on the acquisition of Banmédica's Chilean and Colombian operations, described as Patria's largest-ever private equity and healthcare investment ([Latham & Watkins, 7 Dec 2026](https://www.lw.com/en/news/2026/12/latham-watkins-advises-patria-and-linzor-in-acquisition-of-banmedica-chilean-colombian-operations)).
+- 7 Dec 2026: Advising Cognition, the applied AI lab behind the Devin software agents, on a US$3bn-plus fundraise at a reported US$78bn valuation ([Legal Desire, 7 Dec 2026](https://legaldesire.com/latham-watkins-advises-cognition-on-us3-billion-plus-fundraise/)).
 
 ## AI adoption
 

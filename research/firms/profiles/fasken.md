@@ -18,7 +18,7 @@ tags:
   - market-news
   - skeleton
 profile_status: skeleton
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Fasken
@@ -43,7 +43,7 @@ _Headline figure: 863 lawyers (Lexpert). Source: https://www.lexpert.ca/canadas-
 
 ## Recent news
 
-_Empty. Filled by the firm news watch._
+- 7 Dec 2026: Calgary partner Sarah Gingrich, co-leader of the Capital Markets and M&A group, was quoted in The Globe and Mail's Board Games 2026 feature on the risks and opportunities AI brings to corporate boards ([Fasken, 7 Dec 2026](https://www.fasken.com/en/news/2026/12/the-globe-and-mail-20261207)).
 
 ## Partner moves
 
