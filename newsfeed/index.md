@@ -6,6 +6,7 @@ Every item carries the short disclaimer and must never describe Intercity Law as
 
 | Date | Title | Type | Status | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-08 | Instrument of the Day: Letter Before Action | brief | draft | [2026-12-08-letter-before-action.md](./2026-12-08-letter-before-action.md) |
 | 2026-12-08 | Top Performing Solicitors and Key New Legal Precedents in the UK 2026 | trend | published | [2026-12-08-top-performing-firms-new-precedents-uk-2026.md](./2026-12-08-top-performing-firms-new-precedents-uk-2026.md) |
 | 2026-12-07 | Instrument of the Day: Mutual NDA | brief | draft | [2026-12-07-mutual-nda.md](./2026-12-07-mutual-nda.md) |
 | 2026-12-06 | UK Legal Market 2026: Top Performing Solicitors and Landmark New Precedents | trend | superseded | [2026-12-06-uk-legal-market-2026.md](./2026-12-06-uk-legal-market-2026.md) |
