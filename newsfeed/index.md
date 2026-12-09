@@ -6,6 +6,7 @@ Every item carries the short disclaimer and must never describe Intercity Law as
 
 | Date | Title | Type | Status | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-09 | Instrument of the Day: Witness Note | brief | draft | [2026-12-09-witness-note.md](./2026-12-09-witness-note.md) |
 | 2026-12-08 | Trend: director disqualification for HMRC tax-security offences proposed from April 2027 | trend | draft | [2026-12-08-director-disqualification-tax-security.md](./2026-12-08-director-disqualification-tax-security.md) |
 | 2026-12-08 | Slayer of the Day: Latham & Watkins posts three headline mandates in a day | slayer | published | [2026-12-08-slayer-of-the-day.md](./2026-12-08-slayer-of-the-day.md) |
 | 2026-12-08 | Instrument of the Day: Letter Before Action | brief | draft | [2026-12-08-letter-before-action.md](./2026-12-08-letter-before-action.md) |
