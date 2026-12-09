@@ -19,7 +19,7 @@ tags:
   - market-news
   - full-profile
 profile_status: full
-last_updated: 2026-12-07
+last_updated: 2026-12-09
 ---
 
 # DLA Piper
@@ -51,7 +51,7 @@ last_updated: 2026-12-07
 
 ## Partner moves
 
-_Empty. Filled by the firm news watch._
+- 8 Dec 2026: US Congresswoman Diana DeGette will join the Government Affairs and Public Policy team in Washington, DC as Principal Policy Advisor after leaving Congress in January ([DLA Piper, 8 Dec 2026](https://www.dlapiper.com/en/news/2026/12/dla-piper-welcomes-diana-degette-as-principal-policy-advisor)).
 
 ## Deals
 

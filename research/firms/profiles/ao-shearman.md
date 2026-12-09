@@ -20,7 +20,7 @@ tags:
   - magic-circle
   - full-profile
 profile_status: full
-last_updated: 2026-12-08
+last_updated: 2026-12-09
 ---
 
 # Allen Overy Shearman Sterling (A&O Shearman) (Magic Circle)
@@ -56,6 +56,7 @@ last_updated: 2026-12-08
 
 ## Deals
 
+- 8 Dec 2026: Advised XRG, ADNOC's international energy investment company, on its investment in the c. US$50bn Argentina LNG Project with YPF and Eni (final investment decision taken 27 Nov 2026) ([A&O Shearman, 8 Dec 2026](https://www.aoshearman.com/en/news/ao-shearman-advises-xrg-on-usd50-billion-argentina-lng-project)).
 - 7 Dec 2026: Advised the lenders on the GBP 859.6m financing of the Dogger Bank A offshore transmission assets ([A&O Shearman, 7 Dec 2026](https://www.aoshearman.com/en/news/ao-shearman-advises-lenders-on-gbp859-6-million-financing-of-dogger-bank-a)).
 - FY26 mandates named in the results release include advising Genmab on its USD 8bn acquisition of Merus, Boston Scientific on its proposed USD 15bn acquisition of Penumbra, Texas Instruments on its USD 7.5bn acquisition of Silicon Labs, and JDE Peet's on the EUR 15.7bn recommended offer by Keurig Dr Pepper ([A&O Shearman](https://www.aoshearman.com/en/news/ao-shearman-profits-rise-14-as-firm-sharpens-its-focus)).
 

@@ -19,7 +19,7 @@ tags:
   - market-news
   - full-profile
 profile_status: full
-last_updated: 2026-12-08
+last_updated: 2026-12-09
 ---
 
 # Kirkland & Ellis
@@ -58,10 +58,13 @@ last_updated: 2026-12-08
 
 ## Deals
 
+- 8 Dec 2026: Advised Ardian on its partnership with AIMCo to invest in German utility EWE AG (Latham & Watkins acted for AIMCo) ([Kirkland & Ellis, 8 Dec 2026](https://www.kirkland.com/news/press-release/2026/12/kirkland-advises-ardian-in-partnership-with-aimco-on-investment-in-ewe)).
+- 8 Dec 2026: Advised Eli Lilly on the exclusive licence of worldwide development and commercial rights to the oncology candidate crelosidenib to Khora Therapeutics ([Kirkland & Ellis, 8 Dec 2026](https://www.kirkland.com/news/press-release/2026/12/kirkland-advises-lilly-on-exclusive-license-of-worldwide-rights-to-crelosidenib)).
 - 7 Dec 2026: Advising Securonix on its agreement to buy OpenText's small, medium and consumer cybersecurity business lines (Webroot, Carbonite, Zix/AppRiver, BrightCloud) for a base price of US$800m; closing expected H1 2027 ([Kirkland & Ellis, 7 Dec 2026](https://www.kirkland.com/news/press-release/2026/12/kirkland-advises-securonix-on-800-m-acquisition-of-small-medium-and-c-cybersecurity-businesses)).
 
 ## AI adoption
 
+- 8 Dec 2026: Named winner of the "Business of Law: Strategic Direction" category at the Financial Times' 2026 North America Innovative Lawyers Awards, cited for its use of AI and innovation ([Kirkland & Ellis, 8 Dec 2026](https://www.kirkland.com/news/award/2026/12/financial-times-north-america-innovative-lawyers-awards)).
 - Kirkland is investing USD 500m over three to four years to build its own AI platform, starting with USD 100m in 2026 (reported 28 May 2026) ([Bloomberg Law](https://news.bloomberglaw.com/business-and-practice/kirkland-ellis-investing-500-million-to-build-ai-platform)).
 - June 2026: partnership with Palantir to build an AI-powered Fund Formation Engine for private-equity fundraising, covering fund documents, investor requests, side letters, obligation tracking and compliance ([Kirkland press release, June 2026](https://www.kirkland.com/news/press-release/2026/06/kirkland-ellis-and-palantir-p-to-transform-pe-fundraising-with-excl-ai-pow-fund-enterprise-plat)).
 - June 2026: the firm's AI and innovation team had more than 180 AI engineers and data scientists, and more than 250 Kirkland lawyers were involved in 'AI Pods' and custom builds, including about 100 equity partners ([Bloomberg Law, 15 Jun 2026](https://news.bloomberglaw.com/business-and-practice/kirklands-500-million-ai-gambit-requires-a-cast-of-hundreds)).

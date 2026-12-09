@@ -19,7 +19,7 @@ tags:
   - magic-circle
   - full-profile
 profile_status: full
-last_updated: 2026-12-07
+last_updated: 2026-12-09
 ---
 
 # Freshfields (Freshfields Bruckhaus Deringer) (Magic Circle)
@@ -51,11 +51,12 @@ last_updated: 2026-12-07
 
 ## Partner moves
 
+- 8 Dec 2026: Private funds and secondaries co-head Tim Clark (joined from Goodwin in July 2023) has left for Sheppard Mullin, as US exits from the firm continue ([Legal Business, 8 Dec 2026](https://www.legalbusiness.co.uk/law-firms/freshfields-funds-co-head-exits-as-us-departures-continue/)).
 - Nov 2026: US hires included private-funds/secondaries partner Brett Bush in New York (from Debevoise), private capital M&A partner Daniel Cowan in Boston, and Weil litigation partners Robert Stern (Washington DC) and Adam Gershenson (Boston) ([Freshfields, Oct 2026](https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-strengthens-private-capital-practice-with-partner-brett-bush-in-new-york); [Freshfields, Nov 2026](https://www.freshfields.com/en/our-thinking/news/news-search/2026/11/freshfields-strengthens-u.s.-litigation-practice-with-partners-robert-stern-in-washington-dc-and-adam-gershenson-in-boston)).
 
 ## Deals
 
-_Empty. Filled by the firm news watch._
+- 7 Dec 2026: Acting as global regulatory counsel to Clariant on its US$4.7bn acquisition of NYSE-listed Ashland and the US$957m disposal of its Adsorbents business to Minerals Technologies (published 7 Dec, after yesterday's digest cut-off) ([Freshfields, 7 Dec 2026](https://www.freshfields.com/en/our-thinking/news/news-search/2026/12/freshfields-advises-on-clariants-take-over-of-ashland-for-$4.7bn-and-adsorbents-divestment)).
 
 ## AI adoption
 

@@ -18,7 +18,7 @@ tags:
   - market-news
   - skeleton
 profile_status: skeleton
-last_updated: 2026-12-07
+last_updated: 2026-12-09
 ---
 
 # MinterEllison
@@ -43,7 +43,7 @@ _Headline figure: 239 partners (AFR H1 2026). Source: https://www.pointblank.law
 
 ## Recent news
 
-_Empty. Filled by the firm news watch._
+- 8 Dec 2026: Head of private capital Lee Horan told AFR Street Talk that Australian superannuation funds will be the M&A "kingmakers" in 2027 as private equity hunts deals on a shrinking ASX ([AFR, 8 Dec 2026](https://www.afr.com/street-talk/super-funds-to-be-m-and-a-kingmakers-in-2027-says-minter-ellison-20261208-p61ke0)).
 
 ## Partner moves
 

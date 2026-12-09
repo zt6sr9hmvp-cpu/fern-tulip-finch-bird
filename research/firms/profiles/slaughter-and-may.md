@@ -20,7 +20,7 @@ tags:
   - magic-circle
   - full-profile
 profile_status: full
-last_updated: 2026-12-07
+last_updated: 2026-12-09
 ---
 
 # Slaughter and May (Magic Circle)
@@ -55,6 +55,7 @@ last_updated: 2026-12-07
 
 ## Deals
 
+- 8 Dec 2026: Advised OpenAI on the UK merger control and foreign investment aspects of its proposed acquisition of Northslope, an applied AI company whose Forward Deployed Engineers join the OpenAI Deployment Company ([Slaughter and May, 8 Dec 2026](https://www.slaughterandmay.com/recent-work/openai-on-the-uk-merger-control-and-foreign-investment-aspects-of-its-proposed-acquisition-of-northslope/)).
 - Late 2026: advised Anthropic on the UK aspects of its IPO ([Slaughter and May](https://www.slaughterandmay.com/recent-work/anthropic-on-the-uk-aspects-of-its-ipo/)); advised Vestas on refinancing its core banking facilities (EUR 2bn revolving and EUR 1.25bn guarantee facilities) ([Slaughter and May](https://www.slaughterandmay.com/recent-work/vestas-on-the-refinancing-of-its-core-banking-facilities/)).
 
 ## AI adoption

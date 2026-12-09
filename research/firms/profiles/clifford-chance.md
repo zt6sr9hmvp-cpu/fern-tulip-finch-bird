@@ -19,7 +19,7 @@ tags:
   - magic-circle
   - full-profile
 profile_status: full
-last_updated: 2026-12-07
+last_updated: 2026-12-09
 ---
 
 # Clifford Chance (Magic Circle)
@@ -53,6 +53,8 @@ last_updated: 2026-12-07
 
 ## Deals
 
+- 9 Dec 2026: Listed as advising Xpansiv on its acquisition of Formbay, and Gentari on KKR's investment in Gentari's India renewables platform (headlines on the firm's news page) ([Clifford Chance news, 9 Dec 2026](https://www.cliffordchance.com/news/news.html)).
+- 8 Dec 2026: Advised Malaysian banking group Public Bank Berhad on the privatisation of its Hong Kong-listed subsidiary Public Financial Holdings ([Clifford Chance, 8 Dec 2026](https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-malaysian-banking-group-public-bank-berhad-on-the-privatisation-of-hong-kong-listed-public-financial-holdings-limited.html)).
 - The firm said it had advised on M&A and PE transactions totalling US 300bn year-to-date (as written in the release), including seven USD 10bn+ deals (Mergermarket) ([Clifford Chance](https://www.cliffordchance.com/news/news/2026/07/clifford-chance-reports-record-financial-performance.html)).
 
 ## AI adoption

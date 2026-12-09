@@ -17,7 +17,7 @@ tags:
   - market-news
   - skeleton
 profile_status: skeleton
-last_updated: 2026-12-07
+last_updated: 2026-12-09
 ---
 
 # Allens
@@ -41,7 +41,7 @@ _Headline figure: 169 partners (AFR H1 2026). Source: https://www.pointblank.law
 
 ## Recent news
 
-_Empty. Filled by the firm news watch._
+- 8 Dec 2026: FPA Patent Attorneys signed an agreement to acquire Allens' Australian patent attorney practice ([Allens, 8 Dec 2026](https://www.allens.com.au/insights-news/news/2026/12/allens-patent-attorney-practice-to-transition-to-fpa-patent-attorneys/)).
 
 ## Partner moves
 
