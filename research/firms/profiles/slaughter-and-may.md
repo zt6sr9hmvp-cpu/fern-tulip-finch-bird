@@ -20,7 +20,7 @@ tags:
   - magic-circle
   - full-profile
 profile_status: full
-last_updated: 2026-12-09
+last_updated: 2026-12-10
 ---
 
 # Slaughter and May (Magic Circle)
@@ -47,6 +47,7 @@ last_updated: 2026-12-09
 
 ## Recent news
 
+- 8 Dec 2026: Will raise trainee pay by £5,000 from 1 March 2027, matching Freshfields, as US firms keep pushing junior salaries up (published after yesterday's cut-off) ([Law360, 8 Dec 2026](https://www.law360.com/articles/2564064/slaughter-and-may-matches-freshfields-trainee-pay-raise)).
 - 2026: established a Digital Regulation practice ([Slaughter and May](https://www.slaughterandmay.com/news/slaughter-and-may-establishes-digital-regulation-practice/)).
 
 ## Partner moves

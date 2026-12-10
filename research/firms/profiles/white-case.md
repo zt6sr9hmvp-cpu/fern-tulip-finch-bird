@@ -17,7 +17,7 @@ tags:
   - market-news
   - skeleton
 profile_status: skeleton
-last_updated: 2026-12-07
+last_updated: 2026-12-10
 ---
 
 # White & Case
@@ -49,6 +49,7 @@ _Empty. Filled by the firm news watch._
 
 ## Deals
 
+- 9 Dec 2026: Legal counsel to Nexans on its agreed cash acquisition of Viakable from Xignux at an enterprise value of US$4.4bn ([Nexans via GlobeNewswire, 9 Dec 2026](https://www.globenewswire.com/news-release/2026/12/09/3417977/0/en/nexans-to-acquire-viakable-powering-up-its-electrification-pure-play-strategy-in-north-america.html)).
 _Empty. Filled by the firm news watch._
 
 ## AI adoption

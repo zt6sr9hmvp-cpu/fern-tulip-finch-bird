@@ -17,7 +17,7 @@ tags:
   - market-news
   - skeleton
 profile_status: skeleton
-last_updated: 2026-12-07
+last_updated: 2026-12-10
 ---
 
 # Webber Wentzel
@@ -49,6 +49,7 @@ _Empty. Filled by the firm news watch._
 
 ## Deals
 
+- 9 Dec 2026: Advised Maziv, owner of Vumatel and DFA, on its R34bn senior debt refinancing (R20bn committed plus R14bn uncommitted) ([TechFinancials, 9 Dec 2026](https://techfinancials.co.za/2026/12/09/maziv-completes-r34-billion-senior-debt-refinancing-to-fuel-south-africas-fibre-network-growth/)).
 _Empty. Filled by the firm news watch._
 
 ## AI adoption

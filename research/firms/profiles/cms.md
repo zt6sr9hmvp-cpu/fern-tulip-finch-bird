@@ -18,7 +18,7 @@ tags:
   - market-news
   - skeleton
 profile_status: skeleton
-last_updated: 2026-12-07
+last_updated: 2026-12-10
 ---
 
 # CMS
@@ -51,6 +51,7 @@ _Empty. Filled by the firm news watch._
 
 ## Deals
 
+- 9 Dec 2026: Advised SGS on the c. £1bn sale of Lakeside, Watford and Victoria shopping centres to an entity controlled by Norges Bank Investment Management, the largest UK shopping centre deal in 15 years ([CMS, 9 Dec 2026](https://cms.law/en/gbr/news-information/cms-advises-sgs-on-landmark-1bn-uk-shopping-centre-sale)).
 _Empty. Filled by the firm news watch._
 
 ## AI adoption

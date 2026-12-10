@@ -19,7 +19,7 @@ tags:
   - market-news
   - full-profile
 profile_status: full
-last_updated: 2026-12-09
+last_updated: 2026-12-10
 ---
 
 # Kirkland & Ellis
@@ -48,6 +48,7 @@ last_updated: 2026-12-09
 
 ## Recent news
 
+- 9 Dec 2026: Launching an annual public interest law fellowship that will fund two-year projects for 25 law school graduates, starting next autumn ([Bloomberg Law, 9 Dec 2026](https://news.bloomberglaw.com/business-and-practice/kirkland-ellis-to-fund-25-two-year-public-interest-fellowships)).
 - The Am Law 100 2026 kept Kirkland at No. 1 by gross revenue (14 Apr 2026) ([Above the Law](https://abovethelaw.com/2026/04/the-2026-am-law-100-is-out-and-surprise-the-rich-law-firms-got-richer/)).
 - Context for late-2026 lateral hiring: Weil, Gotshal & Manges partners voted to approve a plan of liquidation and orderly wind-down, and many Weil teams moved to rivals ([Weil statement](https://www.weil.com/articles/weil-partnership-approves-plan-of-liquidation-and-begins-orderly-wind-down)).
 
@@ -58,6 +59,7 @@ last_updated: 2026-12-09
 
 ## Deals
 
+- 9 Dec 2026: Advised Troon, the golf and club hospitality management group, on a definitive agreement for a significant strategic growth investment by Clearlake Capital ([Kirkland & Ellis press release via Public, 9 Dec 2026](https://pubt.io/view/53C37C1CFC23A9D7E5119353288F29739904A4A8)).
 - 8 Dec 2026: Advised Ardian on its partnership with AIMCo to invest in German utility EWE AG (Latham & Watkins acted for AIMCo) ([Kirkland & Ellis, 8 Dec 2026](https://www.kirkland.com/news/press-release/2026/12/kirkland-advises-ardian-in-partnership-with-aimco-on-investment-in-ewe)).
 - 8 Dec 2026: Advised Eli Lilly on the exclusive licence of worldwide development and commercial rights to the oncology candidate crelosidenib to Khora Therapeutics ([Kirkland & Ellis, 8 Dec 2026](https://www.kirkland.com/news/press-release/2026/12/kirkland-advises-lilly-on-exclusive-license-of-worldwide-rights-to-crelosidenib)).
 - 7 Dec 2026: Advising Securonix on its agreement to buy OpenText's small, medium and consumer cybersecurity business lines (Webroot, Carbonite, Zix/AppRiver, BrightCloud) for a base price of US$800m; closing expected H1 2027 ([Kirkland & Ellis, 7 Dec 2026](https://www.kirkland.com/news/press-release/2026/12/kirkland-advises-securonix-on-800-m-acquisition-of-small-medium-and-c-cybersecurity-businesses)).

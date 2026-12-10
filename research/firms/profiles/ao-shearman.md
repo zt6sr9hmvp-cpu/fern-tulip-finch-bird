@@ -20,7 +20,7 @@ tags:
   - magic-circle
   - full-profile
 profile_status: full
-last_updated: 2026-12-09
+last_updated: 2026-12-10
 ---
 
 # Allen Overy Shearman Sterling (A&O Shearman) (Magic Circle)
@@ -52,6 +52,7 @@ last_updated: 2026-12-09
 
 ## Partner moves
 
+- 8 Dec 2026: A former co-head of the global financial markets practice and co-lead of the financial institutions sector has joined Hogan Lovells Cadwalader (published after yesterday's cut-off) ([Law360, 8 Dec 2026](https://www.law360.co.uk/articles/2564324/hogan-lovells-adds-a-o-shearman-financial-markets-leader)).
 - FY26: 33 partner promotions and 24 strategic lateral hires ([A&O Shearman](https://www.aoshearman.com/en/news/ao-shearman-profits-rise-14-as-firm-sharpens-its-focus)).
 
 ## Deals

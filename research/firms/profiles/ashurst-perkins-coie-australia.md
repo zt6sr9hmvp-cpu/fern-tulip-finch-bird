@@ -17,7 +17,7 @@ tags:
   - market-news
   - skeleton
 profile_status: skeleton
-last_updated: 2026-12-08
+last_updated: 2026-12-10
 ---
 
 # Ashurst Perkins Coie (Australia)
@@ -45,6 +45,7 @@ _Empty. Filled by the firm news watch._
 
 ## Partner moves
 
+- 9 Dec 2026: Promoted three counsel and two senior associates to partner in Australia, effective from the start of 2027 ([Law360 Australia, 9 Dec 2026](https://www.law360.com/au/articles/2563978)).
 - 8 Dec 2026: Named five new Australian partners (two in Sydney, two in Melbourne, one in Brisbane) across four practice groups, effective 1 January 2027. This is part of the firm's 48-partner global promotions round announced on 2 December ([Lawyers Weekly, 8 Dec 2026](https://www.lawyersweekly.com.au/biglaw/45649-ashurst-perkins-coie-names-5-new-aussie-partners)).
 
 ## Deals

@@ -19,7 +19,7 @@ tags:
   - magic-circle
   - full-profile
 profile_status: full
-last_updated: 2026-12-09
+last_updated: 2026-12-10
 ---
 
 # Freshfields (Freshfields Bruckhaus Deringer) (Magic Circle)
@@ -56,6 +56,7 @@ last_updated: 2026-12-09
 
 ## Deals
 
+- 9 Dec 2026: Advised Takko Fashion and its majority shareholder, funds advised or managed by Silver Point Capital, on a full refinancing including a high yield bond offering and new credit facilities ([RWS Verlag, 9 Dec 2026](https://www.rws-verlag.de/news/newsticker-kanzleien/freshfields-advises-on-takko-s-high-yield-bond-offering-and-new-credit-facilities-87158/)).
 - 7 Dec 2026: Acting as global regulatory counsel to Clariant on its US$4.7bn acquisition of NYSE-listed Ashland and the US$957m disposal of its Adsorbents business to Minerals Technologies (published 7 Dec, after yesterday's digest cut-off) ([Freshfields, 7 Dec 2026](https://www.freshfields.com/en/our-thinking/news/news-search/2026/12/freshfields-advises-on-clariants-take-over-of-ashland-for-$4.7bn-and-adsorbents-divestment)).
 
 ## AI adoption

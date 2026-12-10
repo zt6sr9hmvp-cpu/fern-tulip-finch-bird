@@ -18,7 +18,7 @@ tags:
   - market-news
   - skeleton
 profile_status: skeleton
-last_updated: 2026-12-07
+last_updated: 2026-12-10
 ---
 
 # Clyde & Co
@@ -43,6 +43,7 @@ _Headline figure: GBP 857m revenue (FY to 30 Apr 2026, +2%). Source: https://www
 
 ## Recent news
 
+- 7 Dec 2026: Considering setting up its UK casualty insurance defence practice (reported at about £120m revenue) as a separate business backed by external investment (weekly rotation catch-up) ([Clyde & Co, 7 Dec 2026](https://www.clydeco.com/en/news/2026/12/clyde-co-explores-external-investment-to-accelerat)).
 _Empty. Filled by the firm news watch._
 
 ## Partner moves

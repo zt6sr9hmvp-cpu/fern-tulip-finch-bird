@@ -19,7 +19,7 @@ tags:
   - market-news
   - full-profile
 profile_status: full
-last_updated: 2026-12-09
+last_updated: 2026-12-10
 ---
 
 # DLA Piper
@@ -42,6 +42,7 @@ last_updated: 2026-12-09
 
 ## 2026 financials and rankings
 
+- 9 Dec 2026: Named Most Innovative Law Firm in North America at the Financial Times' 2026 Innovative Lawyers Awards, recognising its client service, technology and delivery model ([DLA Piper, 9 Dec 2026](https://www.dlapiper.com/en/news/2026/12/dla-piper-named-the-most-innovative-law-firm-in-north-america-by-the-financial-times)).
 - 2025 global revenue: USD 4.6bn, +8.4%; PEP USD 4.14m, +19.6%; 72 new partners recruited and 65 promoted to partnership ([DLA Piper, 17 Jul 2026](https://www.dlapiper.com/en/news/2026/07/dla-piper-announces-strong-year-over-year-global-financial-results)).
 - Am Law 100 2026 figure: USD 4.583bn, +8.10% ([Above the Law](https://abovethelaw.com/2026/04/the-2026-am-law-100-is-out-and-surprise-the-rich-law-firms-got-richer/)).
 

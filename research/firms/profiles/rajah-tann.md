@@ -17,7 +17,7 @@ tags:
   - market-news
   - skeleton
 profile_status: skeleton
-last_updated: 2026-12-07
+last_updated: 2026-12-10
 ---
 
 # Rajah & Tann Singapore
@@ -45,6 +45,7 @@ _Empty. Filled by the firm news watch._
 
 ## Partner moves
 
+- 7 Dec 2026: Added Deborah Hoe, an SAL-accredited building and construction law specialist, as partner in its Construction & Projects and International Arbitration practices (not in earlier digests) ([Rajah & Tann, 7 Dec 2026](https://sg.rajahtannasia.com/rajah-tann-singapore-strengthens-construction-projects-and-international-arbitration-practice-with-the-addition-of-deborah-hoe/)).
 _Empty. Filled by the firm news watch._
 
 ## Deals

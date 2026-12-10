@@ -19,7 +19,7 @@ tags:
   - magic-circle
   - full-profile
 profile_status: full
-last_updated: 2026-12-08
+last_updated: 2026-12-10
 ---
 
 # Linklaters (Magic Circle)
@@ -45,6 +45,7 @@ last_updated: 2026-12-08
 
 ## Recent news
 
+- 9 Dec 2026: About 10 climate campaigners from Cut the Ties to Fossil Fuels entered the London headquarters, with around 40 outside, urging staff to refuse fossil fuel mandates; the group says it plans to target more firms ([Non Billable, 9 Dec 2026](https://www.nonbillable.co.uk/news/climate-activists-enter-linklaters-london-hq-4f1ww)).
 - May 2026: launched 'Applied Intelligence', a team of lawyers and data scientists building bespoke AI solutions for client matters ([Linklaters, May 2026](https://www.linklaters.com/about-us/news-and-deals/news/2026/may/linklaters-launches-applied-intelligence)).
 
 ## Partner moves
@@ -58,6 +59,7 @@ last_updated: 2026-12-08
 
 ## AI adoption
 
+- 9 Dec 2026: Aims to lift fixed-fee work from about 20% of revenue to 50% within three to five years, with AI driving the move away from hourly billing, according to Applied Intelligence co-founder Tom Quoroll (interview with The Lawyer, reported by ECO) ([ECO, 9 Dec 2026](https://eco.sapo.pt/2026/12/09/linklaters-quer-deixar-de-cobrar-a-hora-em-metade-dos-servicos/)).
 - Applied Intelligence practice launched May 2026 ([Linklaters](https://www.linklaters.com/about-us/news-and-deals/news/2026/may/linklaters-launches-applied-intelligence)).
 - Managing partner said the firm hired dedicated AI lawyers and rolled out frontier agentic technology ([Linklaters FY26 results](https://www.linklaters.com/about-us/news-and-deals/news/2026/july/linklaters-reports-record-fy26-results)).
 

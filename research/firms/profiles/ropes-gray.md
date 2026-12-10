@@ -17,7 +17,7 @@ tags:
   - market-news
   - skeleton
 profile_status: skeleton
-last_updated: 2026-12-07
+last_updated: 2026-12-10
 ---
 
 # Ropes & Gray
@@ -45,6 +45,7 @@ _Empty. Filled by the firm news watch._
 
 ## Partner moves
 
+- 7 Dec 2026: Hired Michael Schulman, co-head of Morrison Foerster's Washington DC disputes practice, as a partner (weekly rotation catch-up) ([International Employment Lawyer, 7 Dec 2026](https://www.internationalemploymentlawyer.com/news/ropes-gray-taps-morrison-foersters-dc-disputes-co-head)).
 _Empty. Filled by the firm news watch._
 
 ## Deals

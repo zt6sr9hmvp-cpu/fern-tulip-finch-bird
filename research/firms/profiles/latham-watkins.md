@@ -19,7 +19,7 @@ tags:
   - market-news
   - full-profile
 profile_status: full
-last_updated: 2026-12-09
+last_updated: 2026-12-10
 ---
 
 # Latham & Watkins
@@ -53,6 +53,7 @@ last_updated: 2026-12-09
 
 ## Partner moves
 
+- 8 Dec 2026: Rehired corporate lawyers Noor Al-Fawzan, Manal Al-Musharaf and Osama Lone from Kirkland & Ellis for its Riyadh office, expanding its Middle East platform (published after yesterday's cut-off) ([Asian Legal Business, 8 Dec 2026](https://www.legalbusinessonline.com/appointments/latham-hires-three-corporate-partners-kirkland-riyadh-expansion)).
 - 1 Dec 2026: Latham added seven former Weil partners across New York, Boston, Washington DC and the Bay Area, including former Silicon Valley co-leader; practices include capital markets, real estate, data and technology transactions, antitrust and commercial litigation ([Law.com, 1 Dec 2026](https://www.law.com/americanlawyer/2026/12/01/latham-adds-multiple-partners-from-weil-including-former-silicon-valley-co-leader/); [Bloomberg Law](https://news.bloomberglaw.com/business-and-practice/latham-lures-six-partners-from-weil-gotshal-across-us-offices)).
 - Late 2026: three former Kirkland corporate partners rejoined Latham in Riyadh ([Global Legal Post](https://www.globallegalpost.com/news/kirkland-corporate-partner-trio-rejoin-latham-in-riyadh-515512349)).
 
