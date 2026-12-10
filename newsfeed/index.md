@@ -6,6 +6,8 @@ Every item carries the short disclaimer and must never describe Intercity Law as
 
 | Date | Title | Type | Status | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-10 | Navigating 2026: Top-Performing Firms and Landmark Precedents Reshaping UK Law | trend | draft | [2026-12-10-navigating-2026-precedents-tools.md](./2026-12-10-navigating-2026-precedents-tools.md) |
+| 2026-12-10 | Navigating 2026: Top-Performing Solicitors and Landmark Precedents Reshaping UK Law (owner-supplied text, verbatim) | trend | draft | [2026-12-10-navigating-2026-solicitors-precedents.md](./2026-12-10-navigating-2026-solicitors-precedents.md) |
 | 2026-12-10 | Slayer of the Day: DLA Piper named the FT's Most Innovative Law Firm in North America | slayer | published | [2026-12-10-slayer-of-the-day.md](./2026-12-10-slayer-of-the-day.md) |
 | 2026-12-10 | Instrument of the Day: Share Option Sketch | brief | draft | [2026-12-10-share-option-sketch.md](./2026-12-10-share-option-sketch.md) |
 | 2026-12-09 | Slayer of the Day: Kirkland & Ellis takes an FT innovation award and two cross-border mandates | slayer | published | [2026-12-09-slayer-of-the-day.md](./2026-12-09-slayer-of-the-day.md) |
