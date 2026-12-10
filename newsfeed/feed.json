@@ -36,7 +36,7 @@
         }
       ],
       "_type": "trend",
-      "_status": "draft"
+      "_status": "published"
     },
     {
       "id": "2026-12-10-navigating-2026-solicitors-precedents",
@@ -216,29 +216,6 @@
       ],
       "_type": "brief",
       "_status": "draft"
-    },
-    {
-      "id": "2026-12-08-top-performing-firms-new-precedents-uk-2026",
-      "url": "./2026-12-08-top-performing-firms-new-precedents-uk-2026.md",
-      "title": "Top Performing Solicitors and Key New Legal Precedents in the UK 2026",
-      "summary": "Market news: revenue and margin leaders, The Lawyer, Chambers and Legal 500 highlights, and three new Supreme Court decisions on easements, whistleblowing dismissals and FRAND licensing. Information only, not legal advice.",
-      "content_text": "Market news. A&O Shearman, Clifford Chance and Linklaters lead 2025/26 revenue; Macfarlanes tops a City profit-margin analysis (56%) with £3.1m PEP. Macfarlanes and Latham & Watkins won at The Lawyer Awards 2026; Freeths won Chambers UK National Firm of the Year. New decisions: Stenner v Teignbridge [2026] UKSC 38, Rice v Wicked Vision [2026] UKSC 39, Optis v Apple [2026] UKSC 40. Intercity Law is an unregulated platform of business tools and information. It is not a law firm, is not regulated by the SRA or any other legal services regulator, and does not give legal advice. No affiliation with or endorsement of any firm named.",
-      "date_published": "2026-12-08T08:00:00+00:00",
-      "tags": [
-        "uk-legal-market",
-        "law-firm-results",
-        "easements",
-        "whistleblowing",
-        "frand",
-        "market-news"
-      ],
-      "authors": [
-        {
-          "name": "Intercity Law Desk"
-        }
-      ],
-      "_type": "trend",
-      "_status": "published"
     },
     {
       "id": "2026-12-07-mutual-nda",
