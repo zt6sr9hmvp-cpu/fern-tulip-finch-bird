@@ -10,7 +10,7 @@ tags:
   - frand
   - market-news
 summary: "Market news: revenue and margin leaders, The Lawyer, Chambers and Legal 500 highlights, and three new Supreme Court decisions on easements, whistleblowing dismissals and FRAND licensing. Information only, not legal advice."
-status: published
+status: superseded
 ---
 
 **Intercitylaw Newsfeed | December 2026**

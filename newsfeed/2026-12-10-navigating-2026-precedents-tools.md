@@ -14,7 +14,7 @@ tags:
   - arbitration
   - unregulated-tools-platform
 summary: "2026 award winners (Modern Law Awards, British Legal Awards, The Lawyer Awards) and recent Supreme Court and Court of Appeal decisions on easements, FRAND, deprivation of liberty, gas-safety records and section 21, arbitration and third parties, Scottish mesothelioma damages, Aarhus costs and HS2 planning, with citations. Market and case-law information for business readers, framed around Intercity Law's business tools. Not legal advice."
-status: draft
+status: published
 ---
 
 ## Navigating 2026: Top-Performing Firms and Landmark Precedents Reshaping UK Law
