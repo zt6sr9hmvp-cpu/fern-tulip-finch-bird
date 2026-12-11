@@ -17,7 +17,7 @@ tags:
   - market-news
   - skeleton
 profile_status: skeleton
-last_updated: 2026-12-07
+last_updated: 2026-12-11
 ---
 
 # Arthur Cox
@@ -53,7 +53,7 @@ _Empty. Filled by the firm news watch._
 
 ## AI adoption
 
-_Empty. Filled by the firm news watch._
+- 10 Dec 2026: Named by legal AI company Legora as one of its Irish law firm clients (with Mason Hayes & Curran and RDJ) as Legora hires a Dublin-based team ([The Global Legal Post, 10 Dec 2026](https://www.globallegalpost.com/news/legora-to-hire-dublin-based-team-as-ireland-user-growth-triples-in-2026-1048907644)).
 
 ## Sources
 

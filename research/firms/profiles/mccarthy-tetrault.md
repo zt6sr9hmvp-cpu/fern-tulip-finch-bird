@@ -18,7 +18,7 @@ tags:
   - market-news
   - skeleton
 profile_status: skeleton
-last_updated: 2026-12-07
+last_updated: 2026-12-11
 ---
 
 # McCarthy Tetrault
@@ -43,7 +43,7 @@ _Headline figure: 828 lawyers (Lexpert). Source: https://www.lexpert.ca/canadas-
 
 ## Recent news
 
-_Empty. Filled by the firm news watch._
+- 10 Dec 2026: Named an Incubator Cohort Partner for 2026/2027 by Toronto Metropolitan University's Legal Innovation Zone (legal tech incubator); its venture capital lawyers will run office hours and workshops for cohort startups ([Legal Innovation Zone, 10 Dec 2026](https://www.torontomu.ca/zone-learning/legal-innovation-zone/news/press-releases/2026/12/legal-innovation-zone-and-mccarthy-t-trault-expand-partnership-to-support-incubated-startups/)).
 
 ## Partner moves
 

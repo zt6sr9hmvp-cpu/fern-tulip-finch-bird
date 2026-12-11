@@ -17,7 +17,7 @@ tags:
   - market-news
   - skeleton
 profile_status: skeleton
-last_updated: 2026-12-07
+last_updated: 2026-12-11
 ---
 
 # Drew & Napier
@@ -41,7 +41,7 @@ _Headline figure: 453 lawyers (146 partners, 153 associates), ALB Nov 2026. Sour
 
 ## Recent news
 
-_Empty. Filled by the firm news watch._
+- 9 Dec 2026: Competition Law & Regulatory Practice listed again as 'Elite' in Global Competition Review's GCR 100 ([Drew & Napier, 9 Dec 2026](https://www.drewnapier.com/)).
 
 ## Partner moves
 
