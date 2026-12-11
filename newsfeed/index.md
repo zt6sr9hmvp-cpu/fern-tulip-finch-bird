@@ -6,6 +6,7 @@ Every item carries the short disclaimer and must never describe Intercity Law as
 
 | Date | Title | Type | Status | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-11 | Slayer of the Day: Linklaters names new global litigation leaders and acts on the €2.5bn Ströer offer | slayer | published | [2026-12-11-slayer-of-the-day.md](./2026-12-11-slayer-of-the-day.md) |
 | 2026-12-11 | Instrument of the Day: Settlement Range | brief | draft | [2026-12-11-settlement-range.md](./2026-12-11-settlement-range.md) |
 | 2026-12-10 | Navigating 2026: Top-Performing Firms and Landmark Precedents Reshaping UK Law | trend | published | [2026-12-10-navigating-2026-precedents-tools.md](./2026-12-10-navigating-2026-precedents-tools.md) |
 | 2026-12-10 | Navigating 2026: Top-Performing Solicitors and Landmark Precedents Reshaping UK Law (owner-supplied text, verbatim) | trend | draft | [2026-12-10-navigating-2026-solicitors-precedents.md](./2026-12-10-navigating-2026-solicitors-precedents.md) |
