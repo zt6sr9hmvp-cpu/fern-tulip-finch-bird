@@ -19,7 +19,7 @@ tags:
   - market-news
   - full-profile
 profile_status: full
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Latham & Watkins
@@ -48,17 +48,20 @@ last_updated: 2026-12-10
 
 ## Recent news
 
+- 9 Dec 2026: Won two FT Innovative Lawyers North America awards (Capital Strategies Practice, Innovation in Practice Management; Environment, Land & Resources, Innovative Lawyers in Sustainability); AI practice chair Michael Rubin was an Intrapreneur finalist ([Latham & Watkins, 9 Dec 2026](https://www.lw.com/en/news/2026/12/latham-recognized-for-innovation-across-corporate-and-litigation-practices-by-financial-times)).
 - Late 2026: Latham was among the firms hiring teams from Weil after Weil's partners voted to wind the firm down ([Global Legal Post](https://www.globallegalpost.com/news/latham-white-case-secure-weil-partner-groups-across-us-128459810)).
 - November 2026: Law.com reported that AI-fluent junior associates prompted Latham to revamp its training playbook ([Law.com, 12 Nov 2026](https://www.law.com/americanlawyer/2026/11/12/lathams-ai-fluent-junior-associates-prompt-firm-to-revamp-training-playbook/)).
 
 ## Partner moves
 
+- 10 Dec 2026: Rujul Desai joined the Washington, DC office as a partner in the Healthcare & Life Sciences Practice ([CCBJ / Latham announcement, 10 Dec 2026](https://ccbjournal.com/network/latham-watkins-llp/announcements)).
 - 8 Dec 2026: Rehired corporate lawyers Noor Al-Fawzan, Manal Al-Musharaf and Osama Lone from Kirkland & Ellis for its Riyadh office, expanding its Middle East platform (published after yesterday's cut-off) ([Asian Legal Business, 8 Dec 2026](https://www.legalbusinessonline.com/appointments/latham-hires-three-corporate-partners-kirkland-riyadh-expansion)).
 - 1 Dec 2026: Latham added seven former Weil partners across New York, Boston, Washington DC and the Bay Area, including former Silicon Valley co-leader; practices include capital markets, real estate, data and technology transactions, antitrust and commercial litigation ([Law.com, 1 Dec 2026](https://www.law.com/americanlawyer/2026/12/01/latham-adds-multiple-partners-from-weil-including-former-silicon-valley-co-leader/); [Bloomberg Law](https://news.bloomberglaw.com/business-and-practice/latham-lures-six-partners-from-weil-gotshal-across-us-offices)).
 - Late 2026: three former Kirkland corporate partners rejoined Latham in Riyadh ([Global Legal Post](https://www.globallegalpost.com/news/kirkland-corporate-partner-trio-rejoin-latham-in-riyadh-515512349)).
 
 ## Deals
 
+- 10 Dec 2026: Advised the initial purchasers on Takko Fashion's €430m 8.25% senior secured notes due 2032 and the arrangers and lenders on new senior facilities; proceeds to redeem Takko's 10.25% notes due 2030 ([Legal Desire, 10 Dec 2026](https://legaldesire.com/latham-advises-banks-on-takko-fashions-e430-million-high-yield-bond-and-senior-facilities/)).
 - 8 Dec 2026: Advised AIMCo on its acquisition of an approximately 6% indirect equity interest in EWE AG, alongside an Ardian-managed vehicle taking a 20% indirect stake; closing expected H1 2027 ([Latham & Watkins, 8 Dec 2026](https://www.lw.com/en/news/2026/12/latham-advises-aimco-on-investment-in-ewe)).
 - 7 Dec 2026: Advising Bending Spoons on a US$1.3bn PIPE offering ([Law Week, 7 Dec 2026](https://www.law-week.com/latham-and-watkins-advises-bending-spoons-on-us-1-3-billion-pipe-offering/)).
 - 7 Dec 2026: Represented Patria Investments, with Linzor in Chile, on the acquisition of Banmédica's Chilean and Colombian operations, described as Patria's largest-ever private equity and healthcare investment ([Latham & Watkins, 7 Dec 2026](https://www.lw.com/en/news/2026/12/latham-watkins-advises-patria-and-linzor-in-acquisition-of-banmedica-chilean-colombian-operations)).

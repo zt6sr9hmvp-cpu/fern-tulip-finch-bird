@@ -19,7 +19,7 @@ tags:
   - market-news
   - full-profile
 profile_status: full
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Kirkland & Ellis
@@ -59,6 +59,7 @@ last_updated: 2026-12-10
 
 ## Deals
 
+- 10 Dec 2026: Advising I Squared Capital and InfraVia (alongside Skadden) on their voluntary public takeover offer for German outdoor and digital media group Ströer at €44.75 per share, valuing the business at €2.5bn ([The Global Legal Post, 10 Dec 2026](https://www.globallegalpost.com/news/linklaters-kirkland-skadden-advise-on-eur25bn-stroer-takeover-offer-from-i-squared-and-infravia-589434711)).
 - 9 Dec 2026: Advised Troon, the golf and club hospitality management group, on a definitive agreement for a significant strategic growth investment by Clearlake Capital ([Kirkland & Ellis press release via Public, 9 Dec 2026](https://pubt.io/view/53C37C1CFC23A9D7E5119353288F29739904A4A8)).
 - 8 Dec 2026: Advised Ardian on its partnership with AIMCo to invest in German utility EWE AG (Latham & Watkins acted for AIMCo) ([Kirkland & Ellis, 8 Dec 2026](https://www.kirkland.com/news/press-release/2026/12/kirkland-advises-ardian-in-partnership-with-aimco-on-investment-in-ewe)).
 - 8 Dec 2026: Advised Eli Lilly on the exclusive licence of worldwide development and commercial rights to the oncology candidate crelosidenib to Khora Therapeutics ([Kirkland & Ellis, 8 Dec 2026](https://www.kirkland.com/news/press-release/2026/12/kirkland-advises-lilly-on-exclusive-license-of-worldwide-rights-to-crelosidenib)).

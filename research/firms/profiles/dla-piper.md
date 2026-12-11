@@ -19,7 +19,7 @@ tags:
   - market-news
   - full-profile
 profile_status: full
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # DLA Piper
@@ -56,7 +56,7 @@ last_updated: 2026-12-10
 
 ## Deals
 
-_Empty. Filled by the firm news watch._
+- 10 Dec 2026: Announced it advised Mehler Systems, a portfolio company of German private equity firm DPE, on its agreement to acquire US body armour maker Armor Express (deal announced 1 Dec 2026) ([DLA Piper on X, 10 Dec 2026](https://x.com/DLA_Piper/status/2131029201599807569)).
 
 ## AI adoption
 
