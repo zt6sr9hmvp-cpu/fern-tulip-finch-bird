@@ -19,7 +19,7 @@ tags:
   - magic-circle
   - full-profile
 profile_status: full
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Linklaters (Magic Circle)
@@ -50,11 +50,13 @@ last_updated: 2026-12-10
 
 ## Partner moves
 
+- 10 Dec 2026: Appointed Nuno Ferreira Lousa as Global Head of Litigation, Arbitration & Investigations and Adeel Mangi as the division's first Global Chair, both from 1 January 2027; Alison Wilson continues to lead London LAI ([Conventus Law, 10 Dec 2026](https://conventuslaw.com/press-releases/linklaters-appoints-new-global-litigation-leadership-to-drive-next-phase-of-growth/)).
 - 7 Dec 2026: Hiring competition partner Jenine Hulsmann from Weil into its London Antitrust & Foreign Investment group, starting 4 January 2027 (source is an automated Law Week report) ([Law Week, 7 Dec 2026](https://www.law-week.com/linklaters-recruits-competition-partner-jenine-hulsmann-from-weil/)).
 - FY26: 37 new partner elections and 12 lateral partner hires globally, including London banking partners and a head of public international law ([Linklaters](https://www.linklaters.com/about-us/news-and-deals/news/2026/july/linklaters-reports-record-fy26-results)).
 
 ## Deals
 
+- 10 Dec 2026: Advising longtime client Ströer on the €2.5bn voluntary public takeover offer from I Squared Capital and InfraVia ([The Global Legal Post, 10 Dec 2026](https://www.globallegalpost.com/news/linklaters-kirkland-skadden-advise-on-eur25bn-stroer-takeover-offer-from-i-squared-and-infravia-589434711)).
 - Mandates named in the FY26 results: advising the UK government on the GBP 38bn Sizewell C nuclear project; Unilever's demerger of The Magnum Ice Cream Company; New World Development's approx. HK$88.2bn financing; representing Visa in Competition Appeal Tribunal proceedings ([Linklaters](https://www.linklaters.com/about-us/news-and-deals/news/2026/july/linklaters-reports-record-fy26-results)).
 
 ## AI adoption

@@ -19,7 +19,7 @@ tags:
   - magic-circle
   - full-profile
 profile_status: full
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Clifford Chance (Magic Circle)
@@ -53,6 +53,7 @@ last_updated: 2026-12-10
 
 ## Deals
 
+- 10 Dec 2026: Advised Barclays (sole arranger and structuring bank) and lenders ABN AMRO, Deutsche Bank, ING, Morgan Stanley, MUFG and Rabobank on DELTA Fiber's €2.4bn refinancing through a warehouse facility, described as the first of its kind for a European fibre network operator ([Legal Desire, 10 Dec 2026](https://legaldesire.com/clifford-chance-advises-barclays-as-sole-arranger-and-structuring-bank-and-the-other-lenders-on-e2-4-billion-landmark-european-fibre-infrastructure-financing/)).
 - 10 Dec 2026: Advised on a US## Deals
 
 .458bn bond offering to refinance the Agogo FPSO, described as the largest FPSO project bond to date ([Clifford Chance, 10 Dec 2026](https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-on-us1458-billion-bond-offering-to-refinance-agogo-fpso-the-largest-fpso-project-bond-to-date0.html)).
