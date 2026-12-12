@@ -6,6 +6,7 @@ Every item carries the short disclaimer and must never describe Intercity Law as
 
 | Date | Title | Type | Status | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-12 | Instrument of the Day: Term Sheet Desk | brief | draft | [2026-12-12-term-sheet-desk.md](./2026-12-12-term-sheet-desk.md) |
 | 2026-12-11 | Trend: Takeover Code amendments confirmed for 3 February 2027, with a softer line on board-seat voting agreements | trend | draft | [2026-12-11-takeover-code-amendments-feb-2027.md](./2026-12-11-takeover-code-amendments-feb-2027.md) |
 | 2026-12-11 | Slayer of the Day: Linklaters names new global litigation leaders and acts on the €2.5bn Ströer offer | slayer | published | [2026-12-11-slayer-of-the-day.md](./2026-12-11-slayer-of-the-day.md) |
 | 2026-12-11 | Instrument of the Day: Settlement Range | brief | draft | [2026-12-11-settlement-range.md](./2026-12-11-settlement-range.md) |
