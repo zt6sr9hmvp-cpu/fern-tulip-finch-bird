@@ -1,6 +1,6 @@
 import { t as createServerFn } from "./ssr.mjs";
 import { n as _enum, o as object, s as string, t as number } from "../_libs/zod.mjs";
-import { g as createSsrRpc } from "./router-CW978IV7.mjs";
+import { g as createSsrRpc } from "./router-CPVEoQgt.mjs";
 //#region node_modules/.nitro/vite/services/ssr/assets/grove.functions-B4tP5xug.js
 var textEncoder = new TextEncoder();
 var textDecoder = new TextDecoder();
