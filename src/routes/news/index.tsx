@@ -9,7 +9,7 @@ export const Route = createFileRoute("/news/")({
       {
         name: "description",
         content:
-          "2026 UK legal precedents and the performance of leading solicitors and law firms, tracked as public market information by Intercity Law, an unregulated platform of business tools. Not legal advice.",
+          "2026 UK legal precedents and the performance of leading solicitors and law firms, profiled by exact niche as public market information by Intercity Law, an unregulated platform of business tools. Not legal advice.",
       },
     ],
   }),
@@ -24,10 +24,11 @@ function NewsIndex() {
         <p className="text-xs font-medium tracking-widest text-muted">NEWS</p>
         <h1 className="mt-3 font-display text-4xl text-ink sm:text-5xl">2026 precedents and solicitors' performance</h1>
         <p className="mt-4 text-base text-muted">
-          Law first: new 2026 UK precedents, and the public performance of the solicitors and law firms
-          at the top of the market, mirrored as business intelligence. Intercity Law is an unregulated
-          platform of business tools. It is not a law firm, gives no legal advice, and has no
-          affiliation with or endorsement of any firm or solicitor named.
+          Law first. We spotlight new 2026 UK precedents and the public performance of the men and
+          women of the law at the top of the market, profiled by their exact niche, from global
+          arbitration and leveraged finance to FRAND and Takeover Code work. Intercity Law is an
+          unregulated platform of business tools. It is not a law firm, gives no legal advice, and has
+          no affiliation with or endorsement of any firm or solicitor named.
         </p>
       </header>
       {posts.length === 0 ? (

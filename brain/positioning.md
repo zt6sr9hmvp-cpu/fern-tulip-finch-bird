@@ -25,6 +25,13 @@ Canonical facts for Intercity Law Desk copy, schema, briefs and SEO. Updated aft
 - Keep "AI" off instrument pages unless the live tool is actually an AI product. The current instruments are calculators, templates and checklists.
 - Fact-check every trend claim against a primary source before it goes in a brief or on the site. Do not present a Bill or a consultation as law.
 
+## Niche-first editorial standard (owner direction, 13 December 2026)
+
+- Intercity Law aims to pioneer the public spotlight on the skills and niche mastery of the men and women of the law who perform at the top of their fields. Write about them with respect for their craft.
+- Name the exact practice niche wherever a source names it (for example global litigation, arbitration and investigations; leveraged finance and private credit; FRAND and standard-essential patents; Takeover Code and public M&A). Name leaders only where a cited source names them. Invent nothing.
+- Lead with precedents and performance, law first, then map them to the instruments as business tools.
+- The guardrails above still apply to every post: unregulated, not a law firm, no legal advice, no affiliation with or endorsement of any firm or solicitor named, the positioning line, the £0 opening framed as tools, and the full disclaimer.
+
 ## Technical blockers as of 5 December 2026
 
 1. `intercitylaw.com` 301-redirects to the preview host `fern-tulip-finch-bird.grok.me`.
