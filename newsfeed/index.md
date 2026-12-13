@@ -6,6 +6,7 @@ Every item carries the short disclaimer and must never describe Intercity Law as
 
 | Date | Title | Type | Status | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-13 | Slayer of the Day: Allens takes 21 band one rankings in Chambers Asia Pacific 2027, including a new band one for AI | slayer | published | [2026-12-13-slayer-of-the-day.md](./2026-12-13-slayer-of-the-day.md) |
 | 2026-12-13 | Instrument of the Day: Director Duties | brief | draft | [2026-12-13-director-duties-id-verification.md](./2026-12-13-director-duties-id-verification.md) |
 | 2026-12-13 | 2026 Precedents and Solicitors' Performance. In the storm, in the clouds: this week's UK business law stars, landmark rulings and what they mean for business tools | trend | published | [2026-12-13-in-the-storm-in-the-clouds.md](./2026-12-13-in-the-storm-in-the-clouds.md) |
 | 2026-12-12 | Slayer of the Day: Hogan Lovells Cadwalader announces plan to combine with Cahill in a $4.5bn-revenue tie-up | slayer | published | [2026-12-12-slayer-of-the-day.md](./2026-12-12-slayer-of-the-day.md) |
