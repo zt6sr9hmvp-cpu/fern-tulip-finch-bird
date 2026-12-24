@@ -19,7 +19,7 @@ tags:
   - market-news
   - full-profile
 profile_status: full
-last_updated: 2026-12-11
+last_updated: 2026-12-24
 ---
 
 # Latham & Watkins
@@ -61,6 +61,8 @@ last_updated: 2026-12-11
 
 ## Deals
 
+- 23 Dec 2026: Advised commercial bank lenders on Invenergy's inaugural US$2.079bn revolving construction warehouse credit facility to finance a near-term North American renewable energy asset pipeline ([Latham & Watkins, 23 Dec 2026](https://www.lw.com/en/news/2026/12/latham-watkins-advises-lenders-on-invenergy-revolving-credit-facility)).
+- 23 Dec 2026: Advised Apollo-managed funds on their US$1.46bn agreement to acquire Shell's entire equity interest in US independent power producer Silicon Ranch Corporation, making Apollo Funds the expected largest shareholder upon closing ([Latham & Watkins, 23 Dec 2026](https://www.lw.com/en/news/2026/12/latham-advises-apollo-in-acquisition-of-strategic-minority-interest-in-silicon-ranch); [Shell, 22 Dec 2026](https://www.shell.com/news-and-insights/newsroom/news-and-media-releases/2026/shell-signs-agreement-to-sell-shareholding-in-solar-developer-silicon-ranch-corporation.html)).
 - 10 Dec 2026: Advised the initial purchasers on Takko Fashion's €430m 8.25% senior secured notes due 2032 and the arrangers and lenders on new senior facilities; proceeds to redeem Takko's 10.25% notes due 2030 ([Legal Desire, 10 Dec 2026](https://legaldesire.com/latham-advises-banks-on-takko-fashions-e430-million-high-yield-bond-and-senior-facilities/)).
 - 8 Dec 2026: Advised AIMCo on its acquisition of an approximately 6% indirect equity interest in EWE AG, alongside an Ardian-managed vehicle taking a 20% indirect stake; closing expected H1 2027 ([Latham & Watkins, 8 Dec 2026](https://www.lw.com/en/news/2026/12/latham-advises-aimco-on-investment-in-ewe)).
 - 7 Dec 2026: Advising Bending Spoons on a US$1.3bn PIPE offering ([Law Week, 7 Dec 2026](https://www.law-week.com/latham-and-watkins-advises-bending-spoons-on-us-1-3-billion-pipe-offering/)).

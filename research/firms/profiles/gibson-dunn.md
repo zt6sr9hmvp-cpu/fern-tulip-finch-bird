@@ -19,7 +19,7 @@ tags:
   - market-news
   - full-profile
 profile_status: full
-last_updated: 2026-12-07
+last_updated: 2026-12-24
 ---
 
 # Gibson, Dunn & Crutcher
@@ -46,6 +46,7 @@ last_updated: 2026-12-07
 
 ## Recent news
 
+- 23 Dec 2026: Ranked #1 among all law firms in The AmLaw Litigation Daily's 2026 Litigator of the Week tally with seven wins, including two each for First Amendment and Free Expression Practice Group co-chairs Ted Boutrous and Katie Townsend ([Gibson Dunn, 23 Dec 2026](https://www.gibsondunn.com/gibson-dunn-ranks-1-for-litigator-of-the-week-wins-in-2026/)).
 - Late 2026: Gibson Dunn agreed to take a transatlantic private-funds team of more than 120 Weil lawyers, including 23 partners, from 1 Jan 2027, including Weil co-managing partner Jonathon Soler ([Gibson Dunn](https://www.gibsondunn.com/elite-transatlantic-private-funds-team-to-join-gibson-dunn/); [ABA Journal](https://www.abajournal.com/news/article/gibson-dunn-snags-120-lawyer-group-from-weil-including-firms-co-managing-partner)).
 
 ## Partner moves

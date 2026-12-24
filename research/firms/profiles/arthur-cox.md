@@ -17,7 +17,7 @@ tags:
   - market-news
   - skeleton
 profile_status: skeleton
-last_updated: 2026-12-11
+last_updated: 2026-12-24
 ---
 
 # Arthur Cox
@@ -49,7 +49,7 @@ _Empty. Filled by the firm news watch._
 
 ## Deals
 
-_Empty. Filled by the firm news watch._
+- 23 Dec 2026: Advised Macquarie (through its Commodities and Global Markets business) on its agreement to acquire renewables-focused energy trading and services company ElectroRoute from Mitsubishi Corporation ([Arthur Cox, 23 Dec 2026](https://www.arthurcox.com/arthur-cox-advises-macquarie-on-the-acquisition-of-electroroute-from-mitsubishi-corporation/)).
 
 ## AI adoption
 

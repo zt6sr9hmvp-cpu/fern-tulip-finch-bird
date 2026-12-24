@@ -19,7 +19,7 @@ tags:
   - magic-circle
   - full-profile
 profile_status: full
-last_updated: 2026-12-11
+last_updated: 2026-12-24
 ---
 
 # Freshfields (Freshfields Bruckhaus Deringer) (Magic Circle)
@@ -51,11 +51,13 @@ last_updated: 2026-12-11
 
 ## Partner moves
 
+- 23 Dec 2026: Leveraged finance and private credit partner Catalina Ford is leaving Freshfields' New York office to join Cahill Gordon & Reindel as a corporate partner in January 2027, ahead of Cahill's planned combination with Hogan Lovells Cadwalader ([Cahill Gordon & Reindel, 23 Dec 2026](https://www.cahill.com/news/firm-news/2026-12-23-catalina-ford-joins-cahill-as-corporate-partner); [Bloomberg Law, 24 Dec 2026](https://news.bloomberglaw.com/business-and-practice/cahill-lures-freshfields-finance-partner-ahead-of-hogan-merger)).
 - 8 Dec 2026: Private funds and secondaries co-head Tim Clark (joined from Goodwin in July 2023) has left for Sheppard Mullin, as US exits from the firm continue ([Legal Business, 8 Dec 2026](https://www.legalbusiness.co.uk/law-firms/freshfields-funds-co-head-exits-as-us-departures-continue/)).
 - Nov 2026: US hires included private-funds/secondaries partner Brett Bush in New York (from Debevoise), private capital M&A partner Daniel Cowan in Boston, and Weil litigation partners Robert Stern (Washington DC) and Adam Gershenson (Boston) ([Freshfields, Oct 2026](https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-strengthens-private-capital-practice-with-partner-brett-bush-in-new-york); [Freshfields, Nov 2026](https://www.freshfields.com/en/our-thinking/news/news-search/2026/11/freshfields-strengthens-u.s.-litigation-practice-with-partners-robert-stern-in-washington-dc-and-adam-gershenson-in-boston)).
 
 ## Deals
 
+- 23 Dec 2026: Advised Branicks Group AG on the comprehensive financial restructuring of approximately €580m in existing financial liabilities (€400m Green Bond amended under the German Bond Act and €180m in promissory and registered notes amended consensually) alongside €115m in new financing ([mandaco M&A Newsroom / Freshfields, 23 Dec 2026](https://newsroom.manda.co/freshfields-advises-branicks-on-comprehensive-financial-restructuring/); [Freshfields on X, 23 Dec 2026](https://x.com/Freshfields/status/2135729144612721013)).
 - 10 Dec 2026: Advised General Atlantic on its additional investment in Odoo alongside Summit Partners, part of a €300m follow-on secondary that values Odoo at €10bn ([Freshfields on X, 10 Dec 2026](https://x.com/Freshfields/status/2131077501946347665)).
 - 9 Dec 2026: Advised Takko Fashion and its majority shareholder, funds advised or managed by Silver Point Capital, on a full refinancing including a high yield bond offering and new credit facilities ([RWS Verlag, 9 Dec 2026](https://www.rws-verlag.de/news/newsticker-kanzleien/freshfields-advises-on-takko-s-high-yield-bond-offering-and-new-credit-facilities-87158/)).
 - 7 Dec 2026: Acting as global regulatory counsel to Clariant on its US$4.7bn acquisition of NYSE-listed Ashland and the US$957m disposal of its Adsorbents business to Minerals Technologies (published 7 Dec, after yesterday's digest cut-off) ([Freshfields, 7 Dec 2026](https://www.freshfields.com/en/our-thinking/news/news-search/2026/12/freshfields-advises-on-clariants-take-over-of-ashland-for-$4.7bn-and-adsorbents-divestment)).
