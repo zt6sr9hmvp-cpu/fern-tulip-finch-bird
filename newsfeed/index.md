@@ -6,6 +6,7 @@ Every item carries the short disclaimer and must never describe Intercity Law as
 
 | Date | Title | Type | Status | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-24 | Instrument of the Day: Late Payment Desk | brief | draft | [2026-12-24-late-payment-desk.md](./2026-12-24-late-payment-desk.md) |
 | 2026-12-13 | Slayer of the Day: Allens takes 21 band one rankings in Chambers Asia Pacific 2027, including a new band one for AI | slayer | published | [2026-12-13-slayer-of-the-day.md](./2026-12-13-slayer-of-the-day.md) |
 | 2026-12-13 | Instrument of the Day: Director Duties | brief | draft | [2026-12-13-director-duties-id-verification.md](./2026-12-13-director-duties-id-verification.md) |
 | 2026-12-13 | 2026 Precedents and Solicitors' Performance. In the storm, in the clouds: this week's UK business law stars, landmark rulings and what they mean for business tools | trend | published | [2026-12-13-in-the-storm-in-the-clouds.md](./2026-12-13-in-the-storm-in-the-clouds.md) |
