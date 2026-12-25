@@ -6,6 +6,7 @@ Every item carries the short disclaimer and must never describe Intercity Law as
 
 | Date | Title | Type | Status | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-25 | Instrument of the Day: Mutual NDA | brief | draft | [2026-12-25-mutual-nda.md](./2026-12-25-mutual-nda.md) |
 | 2026-12-24 | Slayer of the Day: Latham & Watkins lands over US$3.5bn in US energy mandates in a single day | slayer | published | [2026-12-24-slayer-of-the-day.md](./2026-12-24-slayer-of-the-day.md) |
 | 2026-12-24 | Instrument of the Day: Late Payment Desk | brief | draft | [2026-12-24-late-payment-desk.md](./2026-12-24-late-payment-desk.md) |
 | 2026-12-13 | Slayer of the Day: Allens takes 21 band one rankings in Chambers Asia Pacific 2027, including a new band one for AI | slayer | published | [2026-12-13-slayer-of-the-day.md](./2026-12-13-slayer-of-the-day.md) |
