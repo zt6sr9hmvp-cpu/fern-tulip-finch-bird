@@ -6,6 +6,7 @@ Every item carries the short disclaimer and must never describe Intercity Law as
 
 | Date | Title | Type | Status | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-26 | Slayer of the Day: Linklaters clears £19.67bn Thames Water convening hurdle and advises on INR 11bn India IPO | slayer | published | [2026-12-26-slayer-of-the-day.md](./2026-12-26-slayer-of-the-day.md) |
 | 2026-12-26 | Instrument of the Day: Letter Before Action | brief | draft | [2026-12-26-letter-before-action.md](./2026-12-26-letter-before-action.md) |
 | 2026-12-25 | Trend: ERA 2025 January 2027 timeline updated (workplace NDAs brought forward to 31 Jan) and Judiciary AI guidance for litigants in person | trend | draft | [2026-12-25-era-jan-2027-and-court-ai-guidance.md](./2026-12-25-era-jan-2027-and-court-ai-guidance.md) |
 | 2026-12-25 | Slayer of the Day: Simpson Thacher lands Frontier Model Forum AI governance mandate and quadruples D.C. footprint | slayer | published | [2026-12-25-slayer-of-the-day.md](./2026-12-25-slayer-of-the-day.md) |

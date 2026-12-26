@@ -12,6 +12,26 @@
   ],
   "items": [
     {
+      "id": "2026-12-26-slayer-of-the-day",
+      "url": "./2026-12-26-slayer-of-the-day.md",
+      "title": "Slayer of the Day: Linklaters clears £19.67bn Thames Water convening hurdle and advises on INR 11bn India IPO",
+      "summary": "Market news: Linklaters LLP acts on Thames Water Utilities Holdings Ltd's £19.67bn Part 26A convening win ([2026] EWHC 3476 (BP)) and advises the bookrunning lead managers on Anjali LabTech's INR 11bn India IPO; plus Foley & Lardner on the TaylorMade Golf acquisition, London lateral partner hiring cooling to 660 hires in 2026, and UK Bar and SRA year-end updates; three High Court rulings on Part 26A restructuring jurisdiction, Home Detention Curfew discretion, and the invalidity of remote deed witnessing over videolink. Information only, not legal advice.",
+      "date_published": "2026-12-26T08:00:00Z",
+      "tags": [
+        "slayer-of-the-day",
+        "legal-market-news",
+        "linklaters",
+        "restructuring",
+        "capital-markets",
+        "london-lateral-market",
+        "deeds-execution"
+      ],
+      "_intercity_law": {
+        "type": "slayer",
+        "status": "published"
+      }
+    },
+    {
       "id": "2026-12-26-letter-before-action",
       "url": "./2026-12-26-letter-before-action.md",
       "title": "Instrument of the Day: Letter Before Action",
