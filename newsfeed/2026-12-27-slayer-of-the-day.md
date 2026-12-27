@@ -1,0 +1,84 @@
+---
+title: "Slayer of the Day: Herbert Smith Freehills Kramer advises Reliance Worldwide on Brookfield's US$2.9bn take-private"
+date: 2026-12-27
+type: slayer
+tags:
+  - slayer-of-the-day
+  - legal-market-news
+  - herbert-smith-freehills-kramer
+  - baker-mckenzie
+  - dla-piper
+  - clifford-chance
+  - weil-dissolution
+  - arbitration
+  - unfair-prejudice
+  - sponsor-licences
+summary: "Market news: Herbert Smith Freehills Kramer advised Reliance Worldwide on its acquisition by Brookfield Capital Partners by scheme of arrangement at US$3.38 per share (enterprise value about US$2.9bn), implemented on 18 December 2026; plus Baker McKenzie on Lion Finance Group's €580m Citadele Banka deal and three further mandates, DLA Piper on PKF Littlejohn/PKF O'Connor Davies and POSCO's US$765m lithium joint venture stake, Clifford Chance on Colesco Capital's €800m+ debut credit fund, and Weil, Gotshal & Manges closing on 31 December; three rulings on challenging a bifurcated arbitration award out of time (Singapore), unfair prejudice in a family company share issue, and revocation of a care provider's sponsor licence. Information only, not legal advice."
+status: published
+---
+
+**Intercity Law Newsfeed | Slayer of the Day | Sunday 27 December 2026**
+
+*"A great lawyer is priceless and a good one is just expensive."* Intercity Law is an unregulated platform of business tools and instruments, inspired by elite international performing law firms, with no affiliation to any of them. Firms appear below as market news only; nothing here is legal advice.
+
+## Slayer of the Day
+
+**Herbert Smith Freehills Kramer (Australia).** On 23 December 2026, Herbert Smith Freehills Kramer announced that it had advised Reliance Worldwide Corporation Limited (Reliance) on its acquisition by Brookfield Capital Partners by way of scheme of arrangement at US$3.38 per share, representing an enterprise value of US$2.9 billion (~$4.1 billion). The firm described the transaction as one of the largest public M&A deals in Australia in 2026, and noted its use of a "go-shop" provision, uncommon in the Australian market, which allowed Reliance to run an international market-testing process over 31 days. The HSF Kramer team was led by partners Rodd Levy, Michael Ziegelaar and Kam Jamshidi, with Damien Devnarain and Michael Dardis, and support from David Fisher in New York. The partners said they were proud to have advised Reliance "since before its IPO in 2016 and now on its take-private in 2026". ([Legal Desire](https://legaldesire.com/herbert-smith-freehills-kramer-advises-reliance-worldwide-on-4-1-billion-acquisition-by-brookfield/))
+
+- **Deal record:** Reliance's 16 September 2026 announcement of the scheme implementation deed named Herbert Smith Freehills Kramer as its legal adviser, alongside Goldman Sachs and Oaktower Partnership as financial advisers, and set out the go-shop period running until 15 October 2026. ([Reliance Worldwide](https://www.rwc.com/news/rwc-enters-scheme-implementation-deed-brookfield))
+- **Court stage:** At the convening hearing on 30 October 2026, Beach J of the Federal Court of Australia ordered the scheme meeting, recording Herbert Smith Freehills Kramer as solicitor for Reliance; the reasons, *Reliance Worldwide Corporation Limited, in the matter of Reliance Worldwide Corporation Limited* [2026] FCA 1702, were published on 11 November 2026. ([Federal Court of Australia](https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1702))
+- **Completion:** Reliance announced that the scheme was implemented on Friday 18 December 2026, with shareholders paid US$3.38 cash per share, and that it had applied for removal from the ASX official list with effect from the close of trading on 21 December 2026. ([Listcorp / ASX announcement](https://www.listcorp.com/asx/rwc/reliance-worldwide-corporation-limited/news/scheme-implemented-3454292.html))
+
+Carrying a decade-long company relationship through to a completed take-private, on one of Australia's largest public deals of the year, makes Herbert Smith Freehills Kramer today's Slayer of the Day.
+
+## Market moves
+
+- **Baker McKenzie closes the week with a run of cross-border mandates (UK / Germany / Russia):** On 22 December 2026, Baker McKenzie announced it is advising FTSE 100 company Lion Finance Group plc and its subsidiary JSC Bank of Georgia on the proposed acquisition of up to 90% of Latvia's AS Citadele Banka from a consortium led by Ripplewood Advisors and the EBRD, for consideration of approximately €580 million, with TEGOS Legal as local counsel. ([Legal Desire](https://legaldesire.com/baker-mckenzie-advises-lion-finance-group-on-eur-580-million-acquisition-of-latvias-citadele-banka/)) The firm also announced that it advised AkzoNobel on the sale of its Russian subsidiaries, completing AkzoNobel's exit from Russia, with Melling Voitishkin & Partners as Russian counsel ([Legal Desire](https://legaldesire.com/baker-mckenzie-advises-akzonobel-on-its-exit-from-russia/); [AkzoNobel](https://www.akzonobel.com/en/media/media-releases/akzonobel-exits-from-russia)); advised the Sanecum Group on a €450 million refinancing arranged by a bank consortium led by Deutsche Bank ([Legal Desire](https://legaldesire.com/baker-mckenzie-advises-sanecum-group-on-eur-450-million-refinancing/)); and advised Crédit Agricole Leasing & Factoring on its agreement with Würth to acquire 100% of Würth Leasing, including Würth Truck Lease ([Legal Desire](https://legaldesire.com/baker-mckenzie-advises-credit-agricole-leasing-factoring-on-the-signing-of-an-agreement-to-acquire-wurth-leasings-german-business/)).
+- **DLA Piper advises on a UK–US accountancy combination and a US$765m lithium stake (UK / Australia):** On 22 December 2026, DLA Piper announced it advised PKF Littlejohn on its agreement to combine with PKF O'Connor Davies, a top 25 US accounting and advisory practice; the combination is expected to complete in early 2027, subject to final approvals. ([Legal Desire](https://legaldesire.com/dla-piper-advises-pkf-littlejohn-on-combination-with-pkf-oconnor-davies/)) DLA Piper also advised POSCO Holdings on its US$765 million acquisition of a 30% stake in Li Holdco, a joint venture holding 50% of Mineral Resources' interests in the Wodgina and Mt Marion lithium operations in Western Australia. ([Legal Desire](https://legaldesire.com/dla-piper-advises-posco-holdings-on-usd765-million-investment-in-australian-lithium-joint-venture/))
+- **Clifford Chance advises Colesco Capital on a €800m+ debut credit fund (Luxembourg / UK):** On 22 December 2026, Clifford Chance announced it advised Colesco Capital, a sustainability-led private credit specialist, on the formation and first close of Colesco Private Debt Opportunities Fund I, which raised more than €800 million, taking Colesco past €1.5 billion in assets under management. ([Clifford Chance](https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-colesco-capital-on-its-debut-credit-fund-as-the-firm-surpasses-15-billion-in-aum.html))
+- **Weil, Gotshal & Manges stops practising on 31 December (UK / US):** Reported on 26 December 2026, Weil stops practising law on 31 December after its partners voted on 10 November 2026 to dissolve the firm; its London office has about 200 lawyers, including some 45 partners, and more than 120 business services staff, and roughly 30 junior lawyers are part way through qualifying. ([Solicitor News](https://solicitornews.co.uk/law-firm-closure-qualifying-work-experience/))
+
+## New precedents
+
+1. ***South Pacific Oil Ltd v Pacific Islands Energy Pte Ltd* [2026] SGCA(I) 6** — *Grounds of decision dated 23 December 2026; appeal dismissed on 10 November 2026 (Court of Appeal of Singapore, appeal from the Singapore International Commercial Court; Ang Cheng Hock JCA, Hri Kumar Nair JCA and Robert French IJ).*
+   - **Plain-English holding:** Where an arbitration is split into liability and quantum stages, a party that disagrees with the liability award must challenge it within time. South Pacific Oil agreed to bifurcation, did not apply to set aside the partial award on liability, and later tried to argue in the quantum stage that the contract's liquidated damages clause was an unenforceable penalty. The Court of Appeal held that the arbitrator was *functus officio* on the penalty issue once the partial award had determined entitlement to liquidated damages, that causation had already been resolved in that award, and that a financially disproportionate outcome was not in itself contrary to public policy. It dismissed the appeal, observing that the courts will not rescue a party from its own deliberate choices, and ordered costs of $115,000 against the appellant. ([Singapore Courts](https://go.gov.sg/2026sgcai6))
+
+2. ***Ian Lewis Worman v Adrian Leslie Worman & Anor* [2026] EWHC 3414 (BP)** — *Handed down 21 December 2026 (High Court, Business and Property Division, Insolvency and Companies List; ICC Judge Prentis; re New City Heating Company Limited).*
+   - **Plain-English holding:** In an unfair prejudice petition under section 994 of the Companies Act 2006 between two brothers in a family company, the petitioner succeeded on one of four grounds: an April 2019 share issue designed to dilute him was both unfair and prejudicial. His complaints about his removal as a director, an erroneous PSC filing at Companies House, and the lack of AGMs and a second director failed. The judge held that merely describing a company as a quasi-partnership does not automatically give an excluded shareholder a right to be bought out; any such equitable understandings must be pleaded and proved. In principle, relief pointed to the other brother buying out the petitioner's shares on a present-day basis without a minority discount, with details left to a consequentials hearing. ([Find Case Law](https://caselaw.nationalarchives.gov.uk/ewhc/bp/2026/3414))
+
+3. ***R (Carerose Cares Limited) v Secretary of State for the Home Department* [2026] EWHC 3415 (Admin)** — *Listed as handed down 21 December 2026 (High Court, King's Bench Division, Administrative Court; Mr C. M. G. Ockelton sitting as a judge of the High Court).*
+   - **Plain-English holding:** A care provider challenged the Home Office's decision of 2 January 2026 to revoke its sponsor licence. After demand for its services fell, it had reduced the hours of sponsored workers and underpaid three of them across 14 individual months in the six months examined, while reporting only eight of those months. The court dismissed the judicial review: the Secretary of State had considered a lesser penalty and was entitled to treat the failures as serious, the finding of breach was not irrational, and she was under no obligation to consider the impact of revocation on the business or the wider care sector. ([Find Case Law](https://caselaw.nationalarchives.gov.uk/ewhc/admin/2026/3415))
+
+## What it means for businesses
+
+*Market observations only — not legal advice.*
+
+- **Deadlines in staged disputes are unforgiving:** *South Pacific Oil* [2026] SGCA(I) 6 shows that in a bifurcated arbitration, waiting to raise an objection until the damages stage can be too late. Businesses that use arbitration clauses, or that settle disputes in stages, benefit from diarising every challenge window as soon as a partial decision arrives.
+- **Share issues and board process in owner-managed companies:** *Worman* [2026] EWHC 3414 (BP) is a reminder that issuing new shares in a way that dilutes a fellow shareholder can be found unfairly prejudicial, and that informal family arrangements do not remove the value of clear records of decisions and understandings. Keeping board decisions, share changes and filings accurate and documented sits naturally with the checklists in the **Director Duties** tool on intercitylaw.com.
+- **Sponsor compliance is operational, not just paperwork:** *Carerose Cares* [2026] EWHC 3415 (Admin) shows how pay reductions and missed reports for sponsored workers can lead to loss of a sponsor licence, with the commercial impact on the business carrying little weight on review. Employers that sponsor overseas staff may want payroll and reporting checks built into their routine governance.
+- **Deal activity continues through the holidays:** With HSF Kramer closing out Reliance Worldwide's take-private, Baker McKenzie announcing four mandates across banking, sanctions-related exits and refinancing, and DLA Piper on both a professional-services combination and a lithium joint venture, year-end transaction flow has stayed busy. Deals of every size tend to start with confidentiality paperwork, which is where the **NDA** tool on intercitylaw.com fits.
+
+## Sources
+
+- Legal Desire, *Herbert Smith Freehills Kramer advises Reliance Worldwide on $4.1 billion acquisition by Brookfield*, 23 Dec 2026: https://legaldesire.com/herbert-smith-freehills-kramer-advises-reliance-worldwide-on-4-1-billion-acquisition-by-brookfield/
+- Reliance Worldwide Corporation, *RWC Enters Into Scheme Implementation Deed with Brookfield*, 16 Sep 2026: https://www.rwc.com/news/rwc-enters-scheme-implementation-deed-brookfield
+- Federal Court of Australia, *Reliance Worldwide Corporation Limited, in the matter of Reliance Worldwide Corporation Limited* [2026] FCA 1702: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1702
+- Listcorp, *Scheme implemented* (Reliance Worldwide ASX announcement), 21 Dec 2026: https://www.listcorp.com/asx/rwc/reliance-worldwide-corporation-limited/news/scheme-implemented-3454292.html
+- Legal Desire, *Baker McKenzie Advises Lion Finance Group on EUR 580 Million Acquisition of Latvia's Citadele Banka*, 22 Dec 2026: https://legaldesire.com/baker-mckenzie-advises-lion-finance-group-on-eur-580-million-acquisition-of-latvias-citadele-banka/
+- Legal Desire, *Baker McKenzie Advises AkzoNobel on its Exit from Russia*, 23 Dec 2026: https://legaldesire.com/baker-mckenzie-advises-akzonobel-on-its-exit-from-russia/
+- AkzoNobel, *AkzoNobel exits from Russia*, 18 Dec 2026: https://www.akzonobel.com/en/media/media-releases/akzonobel-exits-from-russia
+- Legal Desire, *Baker McKenzie advises Sanecum Group on EUR 450 million refinancing*, 23 Dec 2026: https://legaldesire.com/baker-mckenzie-advises-sanecum-group-on-eur-450-million-refinancing/
+- Legal Desire, *Baker McKenzie Advises Crédit Agricole Leasing & Factoring on the signing of an agreement to acquire Würth Leasing's German Business*, 23 Dec 2026: https://legaldesire.com/baker-mckenzie-advises-credit-agricole-leasing-factoring-on-the-signing-of-an-agreement-to-acquire-wurth-leasings-german-business/
+- Legal Desire, *DLA Piper advises PKF Littlejohn on combination with PKF O'Connor Davies*, 22 Dec 2026: https://legaldesire.com/dla-piper-advises-pkf-littlejohn-on-combination-with-pkf-oconnor-davies/
+- Legal Desire, *DLA Piper advises POSCO Holdings on USD765 million investment in Australian lithium joint venture*, 22 Dec 2026: https://legaldesire.com/dla-piper-advises-posco-holdings-on-usd765-million-investment-in-australian-lithium-joint-venture/
+- Clifford Chance, *Clifford Chance advises Colesco Capital on its debut credit fund as the firm surpasses €1.5 billion in AUM*, 22 Dec 2026: https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-colesco-capital-on-its-debut-credit-fund-as-the-firm-surpasses-15-billion-in-aum.html
+- Solicitor News, *Weil closes on Thursday. Who signs off its trainees' two years?*, 26 Dec 2026: https://solicitornews.co.uk/law-firm-closure-qualifying-work-experience/
+- Supreme Court of Singapore, *South Pacific Oil Ltd v Pacific Islands Energy Pte Ltd* [2026] SGCA(I) 6, 23 Dec 2026: https://go.gov.sg/2026sgcai6
+- The National Archives, Find Case Law, *Ian Lewis Worman v Adrian Leslie Worman & Anor* [2026] EWHC 3414 (BP), 21 Dec 2026: https://caselaw.nationalarchives.gov.uk/ewhc/bp/2026/3414
+- The National Archives, Find Case Law, *Carerose Cares Limited, R (on the application of) v Secretary of State for the Home Department* [2026] EWHC 3415 (Admin), 21 Dec 2026: https://caselaw.nationalarchives.gov.uk/ewhc/admin/2026/3415
+
+---
+
+*Intercity Law is an unregulated platform of business tools and information. It is not a law firm, is not regulated by the SRA or any other legal services regulator, and does not give legal advice. Using this site does not create a solicitor-client relationship. The tools are general information only, inspired by and modelled on recognised best practice; they are not written for your circumstances. For advice on your situation, take it from a qualified, regulated lawyer. Liability is excluded or limited to the fullest extent the law allows.*
+
+**Start with the £0 opening and explore the tools at [intercitylaw.com](https://intercitylaw.com/).**
