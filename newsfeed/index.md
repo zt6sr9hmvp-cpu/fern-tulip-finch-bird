@@ -6,6 +6,7 @@ Every item carries the short disclaimer and must never describe Intercity Law as
 
 | Date | Title | Type | Status | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | Slayer of the Day: Clifford Chance advises IFM Investors on €2.9bn deal for full ownership of Aqualia | slayer | published | [2026-12-28-slayer-of-the-day.md](./2026-12-28-slayer-of-the-day.md) |
 | 2026-12-28 | Instrument of the Day: Share Option Sketch | brief | draft | [2026-12-28-share-option-sketch.md](./2026-12-28-share-option-sketch.md) |
 | 2026-12-27 | Slayer of the Day: Herbert Smith Freehills Kramer advises Reliance Worldwide on Brookfield's US$2.9bn take-private | slayer | published | [2026-12-27-slayer-of-the-day.md](./2026-12-27-slayer-of-the-day.md) |
 | 2026-12-27 | Instrument of the Day: Witness Note | brief | draft | [2026-12-27-witness-note.md](./2026-12-27-witness-note.md) |
