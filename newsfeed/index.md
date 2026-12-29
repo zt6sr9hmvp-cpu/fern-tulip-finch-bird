@@ -6,6 +6,7 @@ Every item carries the short disclaimer and must never describe Intercity Law as
 
 | Date | Title | Type | Status | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-29 | Slayer of the Day: Latham & Watkins acts on Chile's approximately US$2.1bn green transmission financing | slayer | published | [2026-12-29-slayer-of-the-day.md](./2026-12-29-slayer-of-the-day.md) |
 | 2026-12-29 | Instrument of the Day: Settlement Range | brief | draft | [2026-12-29-settlement-range.md](./2026-12-29-settlement-range.md) |
 | 2026-12-28 | Slayer of the Day: Clifford Chance advises IFM Investors on €2.9bn deal for full ownership of Aqualia | slayer | published | [2026-12-28-slayer-of-the-day.md](./2026-12-28-slayer-of-the-day.md) |
 | 2026-12-28 | Instrument of the Day: Share Option Sketch | brief | draft | [2026-12-28-share-option-sketch.md](./2026-12-28-share-option-sketch.md) |
