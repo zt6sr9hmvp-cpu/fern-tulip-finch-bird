@@ -19,7 +19,7 @@ tags:
   - market-news
   - full-profile
 profile_status: full
-last_updated: 2026-12-24
+last_updated: 2026-12-29
 ---
 
 # Latham & Watkins
@@ -68,6 +68,8 @@ last_updated: 2026-12-24
 - 7 Dec 2026: Advising Bending Spoons on a US$1.3bn PIPE offering ([Law Week, 7 Dec 2026](https://www.law-week.com/latham-and-watkins-advises-bending-spoons-on-us-1-3-billion-pipe-offering/)).
 - 7 Dec 2026: Represented Patria Investments, with Linzor in Chile, on the acquisition of Banmédica's Chilean and Colombian operations, described as Patria's largest-ever private equity and healthcare investment ([Latham & Watkins, 7 Dec 2026](https://www.lw.com/en/news/2026/12/latham-watkins-advises-patria-and-linzor-in-acquisition-of-banmedica-chilean-colombian-operations)).
 - 7 Dec 2026: Advising Cognition, the applied AI lab behind the Devin software agents, on a US$3bn-plus fundraise at a reported US$78bn valuation ([Legal Desire, 7 Dec 2026](https://legaldesire.com/latham-watkins-advises-cognition-on-us3-billion-plus-fundraise/)).
+- 28 Dec 2026: Represented the lead arrangers and bookrunners (Banco Santander, Bank of China, Crédit Agricole CIB and MUFG) in approximately US$2.1bn of green project financing for Chile's Kimal-Lo Aguirre transmission line; the financing itself had been reported by other advisers before this window ([Latham & Watkins, 28 Dec 2026](https://www.lw.com/en/news/2026/12/latham-advises-on-landmark-green-project-financing-for-kimal-lo-aguirre-transmission-line)).
+- 28 Dec 2026: Represented Apex Clean Energy in US$692m of debt and tax equity financing for the Starling Solar project in Texas and the Coldwater Storage project in Michigan; Apex announced the financing on 17 Dec 2026 ([Latham & Watkins, 28 Dec 2026](https://www.lw.com/en/news/2026/12/latham-advises-on-apex-clean-energy-debt-and-tax-equity-transactions)).
 
 ## AI adoption
 

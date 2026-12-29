@@ -19,7 +19,7 @@ tags:
   - market-news
   - full-profile
 profile_status: full
-last_updated: 2026-12-11
+last_updated: 2026-12-29
 ---
 
 # DLA Piper
@@ -57,6 +57,7 @@ last_updated: 2026-12-11
 ## Deals
 
 - 10 Dec 2026: Announced it advised Mehler Systems, a portfolio company of German private equity firm DPE, on its agreement to acquire US body armour maker Armor Express (deal announced 1 Dec 2026) ([DLA Piper on X, 10 Dec 2026](https://x.com/DLA_Piper/status/2131029201599807569)).
+- 28 Dec 2026: Advised Argentine industrial company IMPSA on issuing US$74.97m of Class IX notes, due 2044, in exchange for all its outstanding Class VII notes under its out-of-court preventive restructuring; the exchange settled on 22 Dec 2026 ([DLA Piper, 28 Dec 2026](https://www.dlapiper.com/en/news/2026/12/dla-piper-advises-impsa-on-exchange-of-us7497-million-in-notes)).
 
 ## AI adoption
 

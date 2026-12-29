@@ -18,7 +18,7 @@ tags:
   - market-news
   - skeleton
 profile_status: skeleton
-last_updated: 2026-12-10
+last_updated: 2026-12-29
 ---
 
 # Baker McKenzie
@@ -52,7 +52,7 @@ _Empty. Filled by the firm news watch._
 ## Deals
 
 - 9 Dec 2026: Advised BayernLB on a pilot issuing and settling a tokenized bond under Germany's Electronic Securities Act (eWpG), with dwpbank and Cashlink ([Legal Desire, 9 Dec 2026](https://legaldesire.com/baker-mckenzie-advises-bayernlb-on-tokenized-bond-pilot-project/)).
-_Empty. Filled by the firm news watch._
+- 29 Dec 2026: Advised Bank SinoPac and a syndicate of Taiwanese lenders on US$121.24m of secured term loans for Vietnamese shipping and port operator Hai An, to finance two new container vessels; AD HOC NEWS reports that Baker McKenzie announced the transaction on 28 Dec 2026 ([Legal Desire, 29 Dec 2026](https://legaldesire.com/baker-mckenzie-advises-bank-sinopac-and-lenders-on-us121-24-million-vessel-financing-for-hai-an/)).
 
 ## AI adoption
 
