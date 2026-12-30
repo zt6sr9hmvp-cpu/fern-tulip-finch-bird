@@ -17,7 +17,7 @@ tags:
   - market-news
   - skeleton
 profile_status: skeleton
-last_updated: 2026-12-10
+last_updated: 2026-12-30
 ---
 
 # White & Case
@@ -50,6 +50,7 @@ _Empty. Filled by the firm news watch._
 ## Deals
 
 - 9 Dec 2026: Legal counsel to Nexans on its agreed cash acquisition of Viakable from Xignux at an enterprise value of US$4.4bn ([Nexans via GlobeNewswire, 9 Dec 2026](https://www.globenewswire.com/news-release/2026/12/09/3417977/0/en/nexans-to-acquire-viakable-powering-up-its-electrification-pure-play-strategy-in-north-america.html)).
+- 29 Dec 2026: Advised WhiteFiber on its subsidiary Enovum NC-1 Bidco's US$300m term loan facility for the construction of the first phase of its NC-1 data center in Madison, North Carolina; the credit agreement was entered into in November 2026 ([White & Case, 29 Dec 2026](https://www.whitecase.com/news/press-release/white-case-advises-whitefiber-us300-million-term-loan-credit-facility-north)).
 _Empty. Filled by the firm news watch._
 
 ## AI adoption

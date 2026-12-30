@@ -17,7 +17,7 @@ tags:
   - market-news
   - skeleton
 profile_status: skeleton
-last_updated: 2026-12-29
+last_updated: 2026-12-30
 ---
 
 # Ashurst (Ashurst Perkins Coie from June 2026)
@@ -50,6 +50,7 @@ _Empty. Filled by the firm news watch._
 ## Deals
 
 - 28 Dec 2026: Advised a subsidiary of Simon Property Group on its acquisition of University Village, a shopping and dining centre of roughly 600,000 square feet in Seattle; Simon first announced the agreement on 30 Oct 2026 ([The National Tribune, 28 Dec 2026](https://www.nationaltribune.com.au/ashurst-perkins-coie-advises-simon-property-group-on-its-acquisition-of-university-village-in-seattle/)).
+- 29 Dec 2026: Represented London-based carbon portfolio management and trading platform Carbonplace on its merger with Singapore-based environmental markets exchange Climate Impact X; the team was led from Singapore with support from London, and the two companies first announced the combination in August 2026 ([Mirage News, 29 Dec 2026](https://www.miragenews.com/ashurst-perkins-coie-advise-carbonplace-on-1800780/)).
 
 ## AI adoption
 
