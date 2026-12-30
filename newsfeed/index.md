@@ -6,6 +6,7 @@ Every item carries the short disclaimer and must never describe Intercity Law as
 
 | Date | Title | Type | Status | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-30 | Slayer of the Day: Kirkland & Ellis acts for Marelli as US court confirms restructuring plan cutting more than €4bn of debt | slayer | published | [2026-12-30-slayer-of-the-day.md](./2026-12-30-slayer-of-the-day.md) |
 | 2026-12-30 | Instrument of the Day: Term Sheet Desk | brief | draft | [2026-12-30-term-sheet-desk.md](./2026-12-30-term-sheet-desk.md) |
 | 2026-12-29 | Trend: Employment Tribunals issue AI guidance and prompts for litigants in person, days before the 1 January 2027 unfair dismissal changes | trend | draft | [2026-12-29-tribunal-ai-guidance-and-era-1-jan.md](./2026-12-29-tribunal-ai-guidance-and-era-1-jan.md) |
 | 2026-12-29 | Slayer of the Day: Latham & Watkins acts on Chile's approximately US$2.1bn green transmission financing | slayer | published | [2026-12-29-slayer-of-the-day.md](./2026-12-29-slayer-of-the-day.md) |
