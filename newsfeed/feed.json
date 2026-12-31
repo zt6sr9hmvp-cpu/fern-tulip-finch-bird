@@ -12,6 +12,28 @@
   ],
   "items": [
     {
+      "id": "2026-12-31-director-duties",
+      "url": "./2026-12-31-director-duties.md",
+      "title": "Instrument of the Day: Director Duties",
+      "summary": "Director Duties keeps a dated board note. Companies House reports around 90% of live companies have completed identity verification a year on, and expects all to be compliant or on an enforcement pathway by end of March 2027. Tools, not legal advice.",
+      "content_text": "## Instrument of the Day: Director Duties — a year-end check on Companies House identity verification\n\n\"A great lawyer is priceless and a good one is just expensive.\"\n\nDirector Duties is a business tool for keeping a short, dated board note: who the directors are, what was decided, and how the general duties in sections 171 to 177 of the Companies Act 2006 were kept in mind. It is a record-keeping aid, not confirmation that any duty has been met.\n\nThe timing: Companies House reports that, one year after mandatory identity verification began on 18 November 2025, around 90% of live companies have complied and more than 12 million appointments have been verified ([GOV.UK, 18 Nov 2026](https://www.gov.uk/government/news/identity-verification-is-making-the-uks-company-register-more-trustworthy)). It says that by the end of March 2027 all companies will have met the requirements linked to their confirmation statement or be on a pathway to compliance or enforcement, and that enforcement so far has included financial penalties, prosecutions and director disqualifications. It also plans to note on the public register where verification was not completed by the legal deadline, with details still to be published. **Verification is already required, not a proposal.**\n\n**How to use the tool before your next confirmation statement**\n\n- **List every director and PSC.** Add a column showing whether each has verified, through GOV.UK One Login or an Authorised Corporate Service Provider.\n- **Note the date.** Record when the next confirmation statement is due so nobody is chasing it in the final week.\n- **Minute it.** Log the check as a board item, with a named person to follow up any gaps.\n- **Check the official guidance.** Companies House guidance sets the actual deadline for each person.\n\n**Start free.** Open your £0 opening at intercitylaw.com and run a first Director Duties note.\n\n*Intercity Law is an unregulated platform of business tools and information. It is not a law firm, is not regulated by the SRA or any other legal services regulator, and does not give legal advice. Using this site does not create a solicitor-client relationship. The tools are general information only, inspired by and modelled on recognised best practice; they are not written for your circumstances. For advice on your situation, take it from a qualified, regulated lawyer. Liability is excluded or limited to the fullest extent the law allows.*",
+      "date_published": "2026-12-31T07:20:00+00:00",
+      "tags": [
+        "director-duties",
+        "instrument-of-the-day",
+        "companies-house",
+        "identity-verification",
+        "governance"
+      ],
+      "authors": [
+        {
+          "name": "Intercity Law Desk"
+        }
+      ],
+      "_type": "brief",
+      "_status": "draft"
+    },
+    {
       "id": "2026-12-30-slayer-of-the-day",
       "url": "./2026-12-30-slayer-of-the-day.md",
       "title": "Slayer of the Day: Kirkland & Ellis acts for Marelli as US court confirms restructuring plan cutting more than €4bn of debt",
