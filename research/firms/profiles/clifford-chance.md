@@ -19,7 +19,7 @@ tags:
   - magic-circle
   - full-profile
 profile_status: full
-last_updated: 2026-12-29
+last_updated: 2026-12-31
 ---
 
 # Clifford Chance (Magic Circle)
@@ -62,6 +62,7 @@ last_updated: 2026-12-29
 - The firm said it had advised on M&A and PE transactions totalling US 300bn year-to-date (as written in the release), including seven USD 10bn+ deals (Mergermarket) ([Clifford Chance](https://www.cliffordchance.com/news/news/2026/07/clifford-chance-reports-record-financial-performance.html)).
 - 29 Dec 2026: Advised Shanghai Huahong (Group) Co. on aspects of compliance with the Hong Kong Takeovers Code, including a whitewash waiver application, in Hua Hong Semiconductor's RMB8.27bn acquisition of approximately 97.5% of Shanghai Huali Microelectronics; the transaction completed in September 2026 ([Clifford Chance, 29 Dec 2026](https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-huahong-group-on-rmb827-billion-semiconductor-transaction.html)).
 - 28 Dec 2026: Advised ABS on its acquisition, through ABSG Consulting, of a majority stake in German inland navigation training institution River Academy GmbH; ABS announced the acquisition on 10 Dec 2026 ([Clifford Chance, 28 Dec 2026](https://www.cliffordchance.com/news/news/2026/12/clifford-chance-has-advised-absg-on-the-acquisition-of-a-majority-stake-in-river-academy.html)).
+- 30 Dec 2026: Advised Crédit Agricole CIB on the financing of Air India's first Airbus A350-1000 aircraft, arranged through AI Fleet Services IFSC under a finance lease; the transaction was completed on 7 Dec 2026 ([Clifford Chance, 30 Dec 2026](https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-crdit-agricole-cib-on-financing-of-air-indias-first-airbus-a350-1000-aircraft.html)).
 
 ## AI adoption
 

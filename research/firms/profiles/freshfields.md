@@ -19,7 +19,7 @@ tags:
   - magic-circle
   - full-profile
 profile_status: full
-last_updated: 2026-12-24
+last_updated: 2026-12-31
 ---
 
 # Freshfields (Freshfields Bruckhaus Deringer) (Magic Circle)
@@ -48,6 +48,7 @@ last_updated: 2026-12-24
 
 - 13 Jul 2026: FT report (published by the Irish Times) said Freshfields forced out partners and cut equity points for others after a pay overhaul at the end of 2025, and added a non-equity partner tier; the firm declined to comment ([Irish Times](https://www.irishtimes.com/business/2026/07/13/freshfields-culls-partners-after-pay-overhaul/)).
 - 15 Oct 2026: leaked emails reported by the FT showed senior partners discussing spinning out Freshfields Lab, its AI/legaltech unit, and possibly an IPO; described as 'very early stage' ([Global Legal Post, 15 Oct 2026](https://www.globallegalpost.com/news/freshfields-partners-consider-spinning-out-legaltech-unit-worth-billions-1984245159)).
+- 30 Dec 2026: Freshfields partner Annette Byron was named a CBE in the New Year Honours 2027 for services to diversity, inclusion and social mobility ([Solicitor News, 30 Dec 2026](https://solicitornews.co.uk/new-year-honours-2027-lawyers/)).
 
 ## Partner moves
 
@@ -61,6 +62,7 @@ last_updated: 2026-12-24
 - 10 Dec 2026: Advised General Atlantic on its additional investment in Odoo alongside Summit Partners, part of a €300m follow-on secondary that values Odoo at €10bn ([Freshfields on X, 10 Dec 2026](https://x.com/Freshfields/status/2131077501946347665)).
 - 9 Dec 2026: Advised Takko Fashion and its majority shareholder, funds advised or managed by Silver Point Capital, on a full refinancing including a high yield bond offering and new credit facilities ([RWS Verlag, 9 Dec 2026](https://www.rws-verlag.de/news/newsticker-kanzleien/freshfields-advises-on-takko-s-high-yield-bond-offering-and-new-credit-facilities-87158/)).
 - 7 Dec 2026: Acting as global regulatory counsel to Clariant on its US$4.7bn acquisition of NYSE-listed Ashland and the US$957m disposal of its Adsorbents business to Minerals Technologies (published 7 Dec, after yesterday's digest cut-off) ([Freshfields, 7 Dec 2026](https://www.freshfields.com/en/our-thinking/news/news-search/2026/12/freshfields-advises-on-clariants-take-over-of-ashland-for-$4.7bn-and-adsorbents-divestment)).
+- 30 Dec 2026: Advised SMS group and Altor Fund V on the sale of their jointly held 50% stake in German industrial services provider Kaefer to the Kaefer shareholder family and funds managed by Apollo; Altor announced the agreement on 28 Dec 2026 ([Freshfields, 30 Dec 2026](https://www.freshfields.com/en/our-thinking/news/news-search/2026/12/freshfields-advises-sms-and-altor-on-their-exit-from-kaefer)).
 
 ## AI adoption
 

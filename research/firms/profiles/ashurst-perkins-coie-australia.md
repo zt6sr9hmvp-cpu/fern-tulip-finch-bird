@@ -17,7 +17,7 @@ tags:
   - market-news
   - skeleton
 profile_status: skeleton
-last_updated: 2026-12-10
+last_updated: 2026-12-31
 ---
 
 # Ashurst Perkins Coie (Australia)
@@ -50,6 +50,7 @@ _Empty. Filled by the firm news watch._
 
 ## Deals
 
+- 30 Dec 2026: Advised memory chip provider XTX Technology as international sanctions counsel on its H-share listing on the Main Board of the Hong Kong Stock Exchange on 30 Dec 2026, including on export controls, US outbound investment rules and tariffs ([The National Tribune, 30 Dec 2026](https://www.nationaltribune.com.au/ashurst-perkins-coie-acts-as-sanctions-counsel-to-xtx-technology-on-its-hong-kong-ipo/)).
 _Empty. Filled by the firm news watch._
 
 ## AI adoption

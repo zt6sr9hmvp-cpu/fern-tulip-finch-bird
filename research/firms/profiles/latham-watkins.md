@@ -19,7 +19,7 @@ tags:
   - market-news
   - full-profile
 profile_status: full
-last_updated: 2026-12-29
+last_updated: 2026-12-31
 ---
 
 # Latham & Watkins
@@ -70,6 +70,7 @@ last_updated: 2026-12-29
 - 7 Dec 2026: Advising Cognition, the applied AI lab behind the Devin software agents, on a US$3bn-plus fundraise at a reported US$78bn valuation ([Legal Desire, 7 Dec 2026](https://legaldesire.com/latham-watkins-advises-cognition-on-us3-billion-plus-fundraise/)).
 - 28 Dec 2026: Represented the lead arrangers and bookrunners (Banco Santander, Bank of China, Crédit Agricole CIB and MUFG) in approximately US$2.1bn of green project financing for Chile's Kimal-Lo Aguirre transmission line; the financing itself had been reported by other advisers before this window ([Latham & Watkins, 28 Dec 2026](https://www.lw.com/en/news/2026/12/latham-advises-on-landmark-green-project-financing-for-kimal-lo-aguirre-transmission-line)).
 - 28 Dec 2026: Represented Apex Clean Energy in US$692m of debt and tax equity financing for the Starling Solar project in Texas and the Coldwater Storage project in Michigan; Apex announced the financing on 17 Dec 2026 ([Latham & Watkins, 28 Dec 2026](https://www.lw.com/en/news/2026/12/latham-advises-on-apex-clean-energy-debt-and-tax-equity-transactions)).
+- 30 Dec 2026: Represented Sound Point Capital Management on a receivables sale facility for Conduent providing up to US$225m in committed capacity through December 2029, replacing Conduent's existing US$60m uncommitted programme ([Latham & Watkins, 30 Dec 2026](https://www.lw.com/en/news/2026/12/latham-watkins-advises-sound-point-capital-management-on-receivables-sale-facility-for-conduent)).
 
 ## AI adoption
 

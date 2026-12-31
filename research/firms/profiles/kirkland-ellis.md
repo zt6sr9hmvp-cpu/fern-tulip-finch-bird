@@ -19,7 +19,7 @@ tags:
   - market-news
   - full-profile
 profile_status: full
-last_updated: 2026-12-11
+last_updated: 2026-12-31
 ---
 
 # Kirkland & Ellis
@@ -64,6 +64,7 @@ last_updated: 2026-12-11
 - 8 Dec 2026: Advised Ardian on its partnership with AIMCo to invest in German utility EWE AG (Latham & Watkins acted for AIMCo) ([Kirkland & Ellis, 8 Dec 2026](https://www.kirkland.com/news/press-release/2026/12/kirkland-advises-ardian-in-partnership-with-aimco-on-investment-in-ewe)).
 - 8 Dec 2026: Advised Eli Lilly on the exclusive licence of worldwide development and commercial rights to the oncology candidate crelosidenib to Khora Therapeutics ([Kirkland & Ellis, 8 Dec 2026](https://www.kirkland.com/news/press-release/2026/12/kirkland-advises-lilly-on-exclusive-license-of-worldwide-rights-to-crelosidenib)).
 - 7 Dec 2026: Advising Securonix on its agreement to buy OpenText's small, medium and consumer cybersecurity business lines (Webroot, Carbonite, Zix/AppRiver, BrightCloud) for a base price of US$800m; closing expected H1 2027 ([Kirkland & Ellis, 7 Dec 2026](https://www.kirkland.com/news/press-release/2026/12/kirkland-advises-securonix-on-800-m-acquisition-of-small-medium-and-c-cybersecurity-businesses)).
+- 30 Dec 2026: Advised Primavera Capital Group on the Hong Kong law aspects of establishing a US$1bn multi-asset continuation vehicle for its third flagship fund; a wholly owned subsidiary of the Abu Dhabi Investment Authority is leading the transaction, with Coller EQT as co-lead investor, and Primavera announced the vehicle on 22 Dec 2026 ([Kirkland & Ellis, 30 Dec 2026](https://www.kirkland.com/news/press-release/2026/12/kirkland-represents-primavera-capital-group-on-multi-asset-continuation-vehicle)).
 
 ## AI adoption
 
