@@ -6,6 +6,7 @@ Every item carries the short disclaimer and must never describe Intercity Law as
 
 | Date | Title | Type | Status | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-31 | Slayer of the Day: Freshfields advises SMS and Altor on sale of their 50% stake in Kaefer | slayer | published | [2026-12-31-slayer-of-the-day.md](./2026-12-31-slayer-of-the-day.md) |
 | 2026-12-31 | Instrument of the Day: Director Duties | brief | draft | [2026-12-31-director-duties.md](./2026-12-31-director-duties.md) |
 | 2026-12-30 | Slayer of the Day: Kirkland & Ellis acts for Marelli as US court confirms restructuring plan cutting more than €4bn of debt | slayer | published | [2026-12-30-slayer-of-the-day.md](./2026-12-30-slayer-of-the-day.md) |
 | 2026-12-30 | Instrument of the Day: Term Sheet Desk | brief | draft | [2026-12-30-term-sheet-desk.md](./2026-12-30-term-sheet-desk.md) |
