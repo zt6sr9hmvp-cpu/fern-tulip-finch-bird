@@ -19,7 +19,7 @@ tags:
   - market-news
   - full-profile
 profile_status: full
-last_updated: 2026-12-31
+last_updated: 2027-01-01
 ---
 
 # Kirkland & Ellis
@@ -65,6 +65,7 @@ last_updated: 2026-12-31
 - 8 Dec 2026: Advised Eli Lilly on the exclusive licence of worldwide development and commercial rights to the oncology candidate crelosidenib to Khora Therapeutics ([Kirkland & Ellis, 8 Dec 2026](https://www.kirkland.com/news/press-release/2026/12/kirkland-advises-lilly-on-exclusive-license-of-worldwide-rights-to-crelosidenib)).
 - 7 Dec 2026: Advising Securonix on its agreement to buy OpenText's small, medium and consumer cybersecurity business lines (Webroot, Carbonite, Zix/AppRiver, BrightCloud) for a base price of US$800m; closing expected H1 2027 ([Kirkland & Ellis, 7 Dec 2026](https://www.kirkland.com/news/press-release/2026/12/kirkland-advises-securonix-on-800-m-acquisition-of-small-medium-and-c-cybersecurity-businesses)).
 - 30 Dec 2026: Advised Primavera Capital Group on the Hong Kong law aspects of establishing a US$1bn multi-asset continuation vehicle for its third flagship fund; a wholly owned subsidiary of the Abu Dhabi Investment Authority is leading the transaction, with Coller EQT as co-lead investor, and Primavera announced the vehicle on 22 Dec 2026 ([Kirkland & Ellis, 30 Dec 2026](https://www.kirkland.com/news/press-release/2026/12/kirkland-represents-primavera-capital-group-on-multi-asset-continuation-vehicle)).
+- 31 Dec 2026: Petroecuador, Ecuador's state oil company, contracted the firm on 16 Sep 2026 to prepare for a possible initial public offering, according to a 31 Dec 2026 report; the first, 12-month phase is worth US$18m before taxes, and further phases described in the report cover restructuring and seeking private investment ([Radio Pichincha, 31 Dec 2026](https://www.radiopichincha.com/petroecuador-contrato-18-millones-capital-privado/)).
 
 ## AI adoption
 

@@ -19,7 +19,7 @@ tags:
   - market-news
   - full-profile
 profile_status: full
-last_updated: 2026-12-31
+last_updated: 2027-01-01
 ---
 
 # Latham & Watkins
@@ -51,6 +51,7 @@ last_updated: 2026-12-31
 - 9 Dec 2026: Won two FT Innovative Lawyers North America awards (Capital Strategies Practice, Innovation in Practice Management; Environment, Land & Resources, Innovative Lawyers in Sustainability); AI practice chair Michael Rubin was an Intrapreneur finalist ([Latham & Watkins, 9 Dec 2026](https://www.lw.com/en/news/2026/12/latham-recognized-for-innovation-across-corporate-and-litigation-practices-by-financial-times)).
 - Late 2026: Latham was among the firms hiring teams from Weil after Weil's partners voted to wind the firm down ([Global Legal Post](https://www.globallegalpost.com/news/latham-white-case-secure-weil-partner-groups-across-us-128459810)).
 - November 2026: Law.com reported that AI-fluent junior associates prompted Latham to revamp its training playbook ([Law.com, 12 Nov 2026](https://www.law.com/americanlawyer/2026/11/12/lathams-ai-fluent-junior-associates-prompt-firm-to-revamp-training-playbook/)).
+- 31 Dec 2026: Ranked first in the Fashion & Luxury Deals Report 2026 from Fashion Law Journal, Legal Desire and DealDatabase, having been named on 10 of 85 fashion, luxury and beauty deals announced from 1 Jan to 26 Dec 2026; Kirkland & Ellis was tied for fourth with four deals, and Freshfields was among the firms with three ([Legal Desire, 31 Dec 2026](https://legaldesire.com/fashion-law-firm-index-2026-latham-watkins/)).
 
 ## Partner moves
 
@@ -71,6 +72,8 @@ last_updated: 2026-12-31
 - 28 Dec 2026: Represented the lead arrangers and bookrunners (Banco Santander, Bank of China, Crédit Agricole CIB and MUFG) in approximately US$2.1bn of green project financing for Chile's Kimal-Lo Aguirre transmission line; the financing itself had been reported by other advisers before this window ([Latham & Watkins, 28 Dec 2026](https://www.lw.com/en/news/2026/12/latham-advises-on-landmark-green-project-financing-for-kimal-lo-aguirre-transmission-line)).
 - 28 Dec 2026: Represented Apex Clean Energy in US$692m of debt and tax equity financing for the Starling Solar project in Texas and the Coldwater Storage project in Michigan; Apex announced the financing on 17 Dec 2026 ([Latham & Watkins, 28 Dec 2026](https://www.lw.com/en/news/2026/12/latham-advises-on-apex-clean-energy-debt-and-tax-equity-transactions)).
 - 30 Dec 2026: Represented Sound Point Capital Management on a receivables sale facility for Conduent providing up to US$225m in committed capacity through December 2029, replacing Conduent's existing US$60m uncommitted programme ([Latham & Watkins, 30 Dec 2026](https://www.lw.com/en/news/2026/12/latham-watkins-advises-sound-point-capital-management-on-receivables-sale-facility-for-conduent)).
+- 31 Dec 2026: Represented Oaktree Capital Management as anchor investor in a US$330m strategic financing for Sharon AI, involving shares or pre-funded warrants and accompanying five-year warrants; Sharon AI announced the financing on 30 Dec 2026, with closing expected in early January 2027 ([Latham & Watkins, 31 Dec 2026](https://www.lw.com/en/news/2026/12/latham-watkins-advises-oaktree-capital-management-on-strategic-financing-for-sharon-ai)).
+- 31 Dec 2026: Represented Oaktree Capital Management in connection with up to US$280m of private placements by Stark Focus Group to develop the Albury Technology Park in New South Wales, Australia, including US$100m of conditional convertible senior notes from Oaktree-managed funds and accounts; Stark Focus Group announced the agreements on 30 Dec 2026 ([Latham & Watkins, 31 Dec 2026](https://www.lw.com/en/news/2026/12/latham-watkins-advises-oaktree-capital-management-on-financing-of-up-to-for-stark-focus-group)).
 
 ## AI adoption
 

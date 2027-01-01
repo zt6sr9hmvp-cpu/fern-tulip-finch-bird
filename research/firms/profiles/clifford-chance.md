@@ -19,7 +19,7 @@ tags:
   - magic-circle
   - full-profile
 profile_status: full
-last_updated: 2026-12-31
+last_updated: 2027-01-01
 ---
 
 # Clifford Chance (Magic Circle)
@@ -46,6 +46,7 @@ last_updated: 2026-12-31
 ## Recent news
 
 - 22 Jul 2026: record results announced by Global Managing Partner Charles Adams ([Clifford Chance](https://www.cliffordchance.com/news/news/2026/07/clifford-chance-reports-record-financial-performance.html)).
+- 31 Dec 2026: Financial News reported that the firm's highest-paid partner received £8m in the financial year to the end of April 2026, up from £7.2m the previous year, according to its filings with Companies House ([Financial News, 31 Dec 2026](https://www.fnlondon.com/articles/clifford-chances-best-paid-partner-takes-home-8m-46eb3266)).
 
 ## Partner moves
 
