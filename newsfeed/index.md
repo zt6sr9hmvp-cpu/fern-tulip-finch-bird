@@ -6,6 +6,7 @@ Every item carries the short disclaimer and must never describe Intercity Law as
 
 | Date | Title | Type | Status | File |
 | --- | --- | --- | --- | --- |
+| 2027-01-02 | Instrument of the Day: Late Payment Desk | brief | draft | [2027-01-02-late-payment-desk.md](./2027-01-02-late-payment-desk.md) |
 | 2027-01-01 | Slayer of the Day: Latham & Watkins closes 2026 with two Oaktree financings worth up to US$610m and tops the Fashion Law Firm Index | slayer | published | [2027-01-01-slayer-of-the-day.md](./2027-01-01-slayer-of-the-day.md) |
 | 2027-01-01 | Instrument of the Day: subscription contract rules | brief | draft | [2027-01-01-subscription-contract-rules.md](./2027-01-01-subscription-contract-rules.md) |
 | 2026-12-31 | Slayer of the Day: Freshfields advises SMS and Altor on sale of their 50% stake in Kaefer | slayer | published | [2026-12-31-slayer-of-the-day.md](./2026-12-31-slayer-of-the-day.md) |
