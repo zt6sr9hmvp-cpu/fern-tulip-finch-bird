@@ -6,6 +6,7 @@ Every item carries the short disclaimer and must never describe Intercity Law as
 
 | Date | Title | Type | Status | File |
 | --- | --- | --- | --- | --- |
+| 2027-01-02 | Slayer of the Day: Simpson Thacher acts for Getty Images as US court approves restructuring with up to US$533m of new equity | slayer | published | [2027-01-02-slayer-of-the-day.md](./2027-01-02-slayer-of-the-day.md) |
 | 2027-01-02 | Instrument of the Day: Late Payment Desk | brief | draft | [2027-01-02-late-payment-desk.md](./2027-01-02-late-payment-desk.md) |
 | 2027-01-01 | Slayer of the Day: Latham & Watkins closes 2026 with two Oaktree financings worth up to US$610m and tops the Fashion Law Firm Index | slayer | published | [2027-01-01-slayer-of-the-day.md](./2027-01-01-slayer-of-the-day.md) |
 | 2027-01-01 | Instrument of the Day: subscription contract rules | brief | draft | [2027-01-01-subscription-contract-rules.md](./2027-01-01-subscription-contract-rules.md) |
